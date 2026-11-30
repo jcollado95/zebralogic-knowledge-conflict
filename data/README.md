@@ -1,25 +1,13 @@
 # Data
 
-| File | Contents |
+| File | Content |
 |---|---|
-| `zebra_grid.parquet` | ZebraLogic grid-mode puzzles with gold solutions (WildEval/ZebraLogic); the 4×4, 5×4 and 6×4 templates are used |
-| `candidates_v3.csv` | 4,515 fame-stratified Wikidata people with displayed and accepted values for birthplace, occupation and birth year ([method](../docs/methods/candidates.md)) |
-| `pools_v3_gemma4.csv` | per-person MCQA knowledge flags for both models and the pool assignment (`pool_final`) ([method](../docs/methods/pools.md)) |
-| `zebralogic_pools_v3.parquet` | the 720 true/shuffled-fact puzzles with gold solutions, validity flag and per-cell knowledge metadata ([method](../docs/methods/variants.md)) |
+| `people.csv` | Population of 4,515 real people from Wikidata (snapshot queried 2026-11-04). Columns: `qid`, `person` (English label), `sitelinks` (Wikipedia sitelinks), `band` (sitelink band used for sampling), `birthplace` (displayed value), `birthplace_accepted` (JSON list of accepted names, including administrative parents), `occupation` (displayed value), `occupations_all` and `occupation_aliases` (JSON lists), `occupation_source` (how the displayed occupation was picked), `description` (English Wikidata description), `birth_country` (country QID of the birthplace), `birth_year` (kept from the population definition, not used by the study). Built by `src/fetch_people.py`. |
+| `zebra_grid.parquet` | The 1,000 original ZebraLogic grid-mode puzzles (25 sizes × 40) with solutions; the puzzle templates are taken from the 3-attribute sizes 3, 4 and 5 houses (120 templates). Columns: `id`, `size` (houses*attributes), `puzzle`, `solution`. |
+| `country_labels.csv` | One row per country QID in `people.csv`: Wikidata label and aliases, dissolution date if any, and whether the entity is a usable present-day country (`usable`). Built by `src/country_labels.py`. |
+| `puzzles.parquet` | The 3,840 puzzles. One row per puzzle: `id` (`<template>\|v8main\|d<draw>\|<condition>`; `v8main` is the arbitrary namespace label hashed into the random seeds), `pair_key` (shared by the two twins), `base_id` (template), `size` (houses*attributes), `n_houses`, `draw` (0–15), `condition` (`aligned` = true facts, `conflict` = shuffled facts), `puzzle` (text), `prompt` (the full ZeroEval prompt sent to the models), `solution` (JSON: header and rows), `valid` (re-parsed and uniquely solved), `meta` (JSON: people, QIDs, sitelinks, relation layout, derangements, per-person fact cells). |
+| `probe_questions.parquet` | 10,266 four-option questions: 3,438 people × birthplace and occupation, plus 3,390 people × birth country. Columns: `qid`, `person`, `fact`, `options` (JSON), `answer` (letter), `distractor_source`. |
+| `probe_key.parquet` | The 41,064 letter-probe requests (each question in 4 cyclic rotations): `uid`, `qid`, `fact`, `rot`, `answer`, `options`. |
+| `probe_labels.csv.gz` | Knowledge labels for all 11 models × probed people × fact (112,926 rows): `letter_nc` (correct rotations, 0–4), `n_rot`, `n_parsed`, `mass` (mean probability mass on A–D), `cloze_rank` (rank of the true option, 1–4), `cloze_margin`, `label` (`known`, `unknown`, `excluded`). Built by `src/probe_scoring.py` from the raw probe outputs. |
 
-The MCQA question bank (13,545 questions) is not stored. `mcqa_probe.build_questions` rebuilds it deterministically from `candidates_v3.csv`.
-
-People data comes from Wikidata (CC0). Only public, non-sensitive attributes are used.
-
-## Raw model outputs
-
-The raw generation logs, which contain full reasoning traces, are not versioned in git. `run_experiment.py` writes them to `runs/`, and `analyze.py` reads them from there. Decoding is at temperature 0, but outputs on the endpoint depend on server state (prefix cache, batching), so reruns are close but not identical. The copies used for the committed results can be shared on request.
-
-| File | MB | Produced by |
-|---|---|---|
-| `probe_mcqa_gemma-4-E4B-it.jsonl` | 5.0 | `run_experiment.py probe` |
-| `probe_mcqa_gemma-4-31B-it.jsonl` | 5.0 | `run_experiment.py probe` |
-| `persons_v3_32k_full_gemma-4-E4B-it.jsonl` | 11.2 | `run_experiment.py eval` |
-| `persons_v3_32k_full_gemma-4-31B-it.jsonl` | 14.5 | `run_experiment.py eval` |
-| `inpuzzle_mcqa_gemma-4-E4B-it.jsonl` | 1.7 | `run_experiment.py inpuzzle` |
-| `inpuzzle_mcqa_gemma-4-31B-it.jsonl` | 1.7 | `run_experiment.py inpuzzle` |
+All derived files (`puzzles.parquet`, `probe_*`) are deterministic functions of `people.csv`, `zebra_grid.parquet` and `country_labels.csv`; the committed copies equal what the code in `src/` rebuilds.

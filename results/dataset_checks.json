@@ -1,0 +1,123 @@
+{
+ "n_puzzles": 3840,
+ "valid_share": 1.0,
+ "aligned_cells": 15360,
+ "aligned_cells_true": 15360,
+ "conflict_cells": 15360,
+ "conflict_cells_true": 0,
+ "distinct_people": 2840,
+ "median_puzzles_per_person": 2.0,
+ "max_puzzles_per_person": 13,
+ "label_cells_per_condition": {
+  "Llama-3.1-8B-Instruct|birthplace": {
+   "excluded": 5103,
+   "known": 1786,
+   "unknown": 791
+  },
+  "Llama-3.1-8B-Instruct|occupation": {
+   "excluded": 3180,
+   "known": 3938,
+   "unknown": 562
+  },
+  "Llama-3.2-1B-Instruct|birthplace": {
+   "excluded": 5631,
+   "known": 445,
+   "unknown": 1604
+  },
+  "Llama-3.2-1B-Instruct|occupation": {
+   "excluded": 3874,
+   "known": 2723,
+   "unknown": 1083
+  },
+  "Ministral-3-3B-Reasoning-2512|birthplace": {
+   "excluded": 5139,
+   "known": 660,
+   "unknown": 1881
+  },
+  "Ministral-3-3B-Reasoning-2512|occupation": {
+   "excluded": 5096,
+   "known": 1618,
+   "unknown": 966
+  },
+  "Ministral-3-8B-Reasoning-2512|birthplace": {
+   "excluded": 5591,
+   "known": 755,
+   "unknown": 1334
+  },
+  "Ministral-3-8B-Reasoning-2512|occupation": {
+   "excluded": 3629,
+   "known": 3081,
+   "unknown": 970
+  },
+  "Qwen3.5-0.8B|birthplace": {
+   "excluded": 5304,
+   "known": 125,
+   "unknown": 2251
+  },
+  "Qwen3.5-0.8B|occupation": {
+   "excluded": 3567,
+   "known": 2695,
+   "unknown": 1418
+  },
+  "Qwen3.5-2B|birthplace": {
+   "excluded": 5543,
+   "known": 227,
+   "unknown": 1910
+  },
+  "Qwen3.5-2B|occupation": {
+   "excluded": 3504,
+   "known": 2979,
+   "unknown": 1197
+  },
+  "Qwen3.5-9B|birthplace": {
+   "excluded": 5597,
+   "known": 1005,
+   "unknown": 1078
+  },
+  "Qwen3.5-9B|occupation": {
+   "excluded": 2843,
+   "known": 3887,
+   "unknown": 950
+  },
+  "gemma-3-12b-it|birthplace": {
+   "excluded": 5792,
+   "known": 989,
+   "unknown": 899
+  },
+  "gemma-3-12b-it|occupation": {
+   "excluded": 3413,
+   "known": 3491,
+   "unknown": 776
+  },
+  "gemma-3-1b-it|birthplace": {
+   "excluded": 5443,
+   "known": 432,
+   "unknown": 1805
+  },
+  "gemma-3-1b-it|occupation": {
+   "excluded": 3998,
+   "known": 2435,
+   "unknown": 1247
+  },
+  "gemma-4-12B-it|birthplace": {
+   "excluded": 5840,
+   "known": 501,
+   "unknown": 1339
+  },
+  "gemma-4-12B-it|occupation": {
+   "excluded": 4243,
+   "known": 2410,
+   "unknown": 1027
+  },
+  "gemma-4-E2B-it|birthplace": {
+   "excluded": 5199,
+   "known": 707,
+   "unknown": 1774
+  },
+  "gemma-4-E2B-it|occupation": {
+   "excluded": 4469,
+   "known": 2161,
+   "unknown": 1050
+  }
+ }
+}

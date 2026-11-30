@@ -4,6 +4,8 @@ __pycache__/
 .env
 .venv/
 runs/
+logs/
+server_*.log
 *.jsonl
 .DS_Store
 Thumbs.db

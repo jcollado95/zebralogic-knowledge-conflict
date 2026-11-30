@@ -1,0 +1,17 @@
+{
+ "n": 3840,
+ "solved_primary": 0.8427083333333333,
+ "solved_duplicate": 0.8489583333333334,
+ "agree": 0.8479166666666667,
+ "identical_answer_text": 0.19609375,
+ "by_cond": {
+  "aligned": {
+   "primary": 0.8489583333333334,
+   "duplicate": 0.8645833333333334
+  },
+  "conflict": {
+   "primary": 0.8364583333333333,
+   "duplicate": 0.8333333333333334
+  }
+ }
+}

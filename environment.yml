@@ -1,4 +1,4 @@
-name: zebralogic
+name: zebralogic-knowledge
 channels:
   - conda-forge
 dependencies:
@@ -7,3 +7,4 @@ dependencies:
   - pyarrow>=14
   - numpy>=1.24
   - matplotlib>=3.7
+  - requests>=2.31
