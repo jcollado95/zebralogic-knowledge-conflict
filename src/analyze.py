@@ -1,25 +1,28 @@
-"""Analysis of the knowledge-use study: how knowing a fact changes reasoning accuracy when facts are true or shuffled.
+"""Analysis: how knowing a fact changes reasoning accuracy when facts are true or shuffled, and where each model
+family starts to follow the task format.
 
 Usage: python src/analyze.py DATA_DIR RUNS_DIR OUT_DIR [--models a,b] [--B 10000]
   DATA_DIR : puzzles.parquet, probe_labels.csv.gz          RUNS_DIR: main_<model>_recommended.jsonl[.gz]
-  OUT_DIR  : puzzles_scored.parquet, cells_scored.parquet, descriptives.csv, estimates.csv, density_weights.csv,
-             token_twins.csv, label_yield.csv, ceiling_robust_contrast.csv
+  OUT_DIR  : puzzles_scored.parquet, cells_scored.parquet, descriptives.csv, estimates.csv, estimates_by_fact.csv,
+             size_ladder.csv, size_threshold.csv, cell_rates.csv, token_twins.csv, ceiling_robust_contrast.csv,
+             density_weights.csv, label_yield.csv
 
 Scoring: ZeroEval parser/scorer verbatim (zeroeval.score_zeroeval) on the final answer (reasoning excluded).
   answered = finish 'stop' AND valid grid (all houses; each attribute a permutation of the puzzle values).
   Person-centric cells: the value assigned to person p (in the house where the model put p) for attribute k, compared
   with the shown value.
-Labels: sure-known = letter 4/4 and cloze rank 1; sure-unknown = letter <=1/4 and cloze rank 3-4 (thinking off).
+Labels: sure-known = letter probe 4/4 and open answer correct; sure-unknown = letter probe <= 1/4 and open answer wrong
+  or a refusal (thinking off).
 Inference: template-cluster bootstrap (120 templates), one weight matrix shared by all models (paired contrasts),
   percentile CIs, two-sided bootstrap p, Holm across models per estimand. See docs/design.md for the estimands.
 """
 import json, os, re, sys, gzip
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np, pandas as pd
-import zeroeval as S8
+import zeroeval as ze
 
-FACT = {'BirthPlace': 'birthplace', 'Occupation': 'occupation'}
-FACTS = ['birthplace', 'occupation']
+FACT = {'BirthCountry': 'birth_country', 'Occupation': 'occupation'}
+FACTS = ['birth_country', 'occupation']
 SIZES = ['3*3', '4*3', '5*3']
 HOUSES = {'3*3': 3, '4*3': 4, '5*3': 5}
 norm = lambda s: re.sub(r'\s+', ' ', str(s)).strip().lower()
@@ -27,7 +30,11 @@ FAMILY = {'Llama-3.2-1B-Instruct': ('llama-3', 'small', False), 'Llama-3.1-8B-In
           'gemma-3-1b-it': ('gemma-3', 'small', False), 'gemma-3-12b-it': ('gemma-3', 'large', False),
           'Qwen3.5-0.8B': ('qwen3.5', 'small', True), 'Qwen3.5-2B': ('qwen3.5', 'mid', True), 'Qwen3.5-9B': ('qwen3.5', 'large', True),
           'gemma-4-E2B-it': ('gemma-4', 'small', True), 'gemma-4-12B-it': ('gemma-4', 'large', True),
-          'Ministral-3-3B-Reasoning-2512': ('ministral-3-r', 'small', True), 'Ministral-3-8B-Reasoning-2512': ('ministral-3-r', 'large', True)}
+          'Ministral-3-3B-Reasoning-2512': ('ministral-3-r', 'small', True), 'Ministral-3-8B-Reasoning-2512': ('ministral-3-r', 'large', True),
+          'Llama-3.2-3B-Instruct': ('llama-3', 'mid', False), 'gemma-3-4b-it': ('gemma-3', 'mid', False), 'Qwen3.5-4B': ('qwen3.5', 'mid', True)}
+PARAMS = {'Llama-3.2-1B-Instruct': 1.24, 'Llama-3.2-3B-Instruct': 3.21, 'Llama-3.1-8B-Instruct': 8.03, 'gemma-3-1b-it': 1.0, 'gemma-3-4b-it': 4.3,
+          'gemma-3-12b-it': 12.2, 'Qwen3.5-0.8B': 0.8, 'Qwen3.5-2B': 2.0, 'Qwen3.5-4B': 4.0, 'Qwen3.5-9B': 9.0, 'gemma-4-E2B-it': 5.1,
+          'gemma-4-12B-it': 12.0, 'Ministral-3-3B-Reasoning-2512': 3.4, 'Ministral-3-8B-Reasoning-2512': 8.9}
 MIN_CELLS = 200
 
 
@@ -45,7 +52,7 @@ def run_path(runs, m):
 
 
 def cell_table(V, runs, model, L):
-    """L: {(qid, fact): (label, letter_label, cloze_rank)}"""
+    """L: {(qid, fact): (label, letter_label, open_cls)}"""
     R = read_jsonl(run_path(runs, model))
     sols = {r.id: json.loads(r.solution) for r in V.itertuples()}
     rows, puz = [], []
@@ -56,9 +63,9 @@ def cell_table(V, runs, model, L):
         gold = {row[ni]: dict(zip(h, row)) for row in sol['rows']}
         twin = sols[r.pair_key + '|aligned']; th = twin['header']
         real = {row[th.index('Name')]: dict(zip(th, row)) for row in twin['rows']}
-        fin = rec.get('finish'); z = S8.score_zeroeval(rec.get('content') or '', sol)
+        fin = rec.get('finish'); z = ze.score_zeroeval(rec.get('content') or '', sol)
         table = z.get('table') if z['parsed'] else None
-        valid = bool(z['parsed'] and S8.valid_grid(table, sol))
+        valid = bool(z['parsed'] and ze.valid_grid(table, sol))
         answered = valid and fin == 'stop'; parsed_any = bool(z['parsed']) and fin == 'stop'
         pred = {}
         if parsed_any and isinstance(table, dict):
@@ -73,18 +80,18 @@ def cell_table(V, runs, model, L):
             pr = pred.get(norm(p), {})
             for k in h[1:]:
                 if k == 'Name': continue
-                f = FACT[k]; q = q_of[p]; lab, llab, crank = L.get((q, f), ('excluded', None, None))
+                f = FACT[k]; q = q_of[p]; lab, llab, ocls = L.get((q, f), ('excluded', None, None))
                 pv = pr.get(norm(k)); has = pv is not None and parsed_any
                 ok = has and norm(pv) == norm(g[k])
                 intr = has and (not ok) and norm(pv) == norm(real[p][k]) and r.condition == 'conflict'
-                rows.append((r.id, r.pair_key, r.base_id, r.size, int(r.draw), r.condition, p, q, f, lab, llab, crank,
+                rows.append((r.id, r.pair_key, r.base_id, r.size, int(r.draw), r.condition, p, q, f, lab, llab, ocls,
                              answered, parsed_any, ok, intr, has))
                 ncell += 1; nknown += lab == 'known'
         puz.append((r.id, r.pair_key, r.base_id, r.size, int(r.draw), r.condition, fin, bool(z['parsed']), valid, answered,
                     bool(z['solved']), z['correct_cells'] / z['total_cells'], rec.get('completion_tokens'),
                     len(rec.get('reasoning') or ''), nknown / ncell))
     C = pd.DataFrame(rows, columns=['id', 'pair_key', 'base_id', 'size', 'draw', 'condition', 'person', 'qid', 'fact', 'label',
-                                    'letter_label', 'cloze_rank', 'answered', 'parsed_any', 'correct', 'intrusion', 'has_value'])
+                                    'letter_label', 'open_cls', 'answered', 'parsed_any', 'correct', 'intrusion', 'has_value'])
     P = pd.DataFrame(puz, columns=['id', 'pair_key', 'base_id', 'size', 'draw', 'condition', 'finish', 'parsed', 'valid', 'answered',
                                    'puzzle_correct', 'cell_acc', 'tokens', 'reasoning_chars', 'known_share'])
     C['model'] = model; P['model'] = model
@@ -215,7 +222,7 @@ def two_way_E2(C, B=2000, seed=11):
 
 def relabel(D, how):
     if how == 'letter': lab = np.where(D.letter_label == 'known', 'known', np.where(D.letter_label == 'unknown', 'unknown', 'excluded'))
-    else: lab = np.where(D.cloze_rank == 1, 'known', np.where(D.cloze_rank >= 3, 'unknown', 'excluded'))
+    else: lab = np.where(D.open_cls == 'correct', 'known', np.where(D.open_cls.isin(['wrong', 'refusal']), 'unknown', 'excluded'))
     return D.assign(label=lab)
 
 
@@ -231,7 +238,7 @@ def main():
     for m in models:
         if not run_path(runs, m): continue
         Lm = LB[LB.model == m]; ll = np.where(Lm.letter_nc == 4, 'known', np.where(Lm.letter_nc <= 1, 'unknown', 'excluded'))
-        L = {(q, f): (l, a, cr) for q, f, l, a, cr in zip(Lm.qid, Lm.fact, Lm.label, ll, Lm.cloze_rank)}
+        L = {(q, f): (l, a, oc) for q, f, l, a, oc in zip(Lm.qid, Lm.fact, Lm.label, ll, Lm.open_cls)}
         Cs[m], Ps[m] = cell_table(V, runs, m, L)
         okp = Ps[m].groupby('pair_key').size(); okp = set(okp[okp == 2].index)
         Cs[m] = Cs[m][Cs[m].pair_key.isin(okp)]; Ps[m] = Ps[m][Ps[m].pair_key.isin(okp)]
@@ -269,7 +276,7 @@ def main():
             _pa = Ps[m][(Ps[m].condition == 'aligned') & ((Ps[m]['size'] == size) if size != 'all' else True)].puzzle_correct.mean(); puz_ok = 0.10 <= _pa <= 0.90
             for y in ('d_puz', 'd_cell', 'd_unans', 'd_loop', 'd_logtok'):
                 add(m, f'E4_slope_{y}', size, slope(boot, Psz, y, 'known_share'), enough_cells=bool(puz_ok) if y == 'd_puz' else ok)
-            for how in ('letter', 'cloze'):
+            for how in ('letter', 'open'):
                 Dr = relabel(Ds, how); okr = counts_ok(Dr)[0]
                 add(m, f'S_E1_{how}_labels', size, E1(boot, Dr), enough_cells=okr)
                 add(m, f'S_E2_{how}_labels', size, E2(boot, Dr), enough_cells=okr)
@@ -285,17 +292,17 @@ def main():
             enough = all(e['enough_cells'] for e in est if e['model'] == m and e['estimand'] == nm and e['size'] in SIZES)
             add(m, f'E5_trend_{nm}', 'per_house', sl, enough_cells=enough)
     fam = {}
-    for m in models: fam.setdefault(FAMILY[m][0], {})[FAMILY[m][1]] = m
-    contrasts = [(f'{f}: large-small', d['large'], d['small']) for f, d in fam.items() if 'large' in d and 'small' in d]
-    for f, d in fam.items():
-        if 'mid' in d and 'small' in d and 'large' in d:
-            contrasts += [(f'{f}: mid-small', d['mid'], d['small']), (f'{f}: large-mid', d['large'], d['mid'])]
+    for m in models: fam.setdefault(FAMILY[m][0], []).append(m)
+    for f in fam: fam[f].sort(key=lambda x: PARAMS[x])
+    contrasts = []
+    for f, ms in fam.items():
+        if len(ms) >= 2: contrasts.append((f'{f}: large-small ({ms[-1]} - {ms[0]})', ms[-1], ms[0]))
+        if len(ms) >= 3: contrasts += [(f'{f}: step ({b} - {a})', b, a) for a, b in zip(ms[:-1], ms[1:])]
     fl = list(fam)
     for i in range(len(fl)):
         for j in range(i + 1, len(fl)):
-            for sz in ('small', 'large'):
-                a, b_ = fam[fl[i]].get(sz), fam[fl[j]].get(sz)
-                if a and b_: contrasts.append((f'{sz}: {fl[i]}-{fl[j]}', a, b_))
+            for k, sz in ((0, 'smallest'), (-1, 'largest')):
+                contrasts.append((f'{sz}: {fl[i]}-{fl[j]}', fam[fl[i]][k], fam[fl[j]][k]))
     enough_of = {(e['model'], e['estimand'], e['size']): e.get('enough_cells') for e in est}
     for lab, a, b_ in contrasts:
         for nm in ('E1_facilitation', 'E2_cell_DiD', 'E3_intrusion_excess'):
@@ -312,7 +319,7 @@ def main():
                     v = np.vstack([vecs[(a, nm, size)] for a in rs_ok]).mean(0) - np.vstack([vecs[(a, nm, size)] for a in nr_ok]).mean(0)
                     est.append(dict(model='reasoning - non-reasoning (model mean)' + tag, estimand=f'E6_{nm}', size=size, **summ(v), enough_cells=True,
                                     n_cells=json.dumps({'reasoning': rs_ok, 'non_reasoning': nr_ok})))
-    # ---- exploratory: knowledge-density matched analysis
+    # ---- knowledge-density matched analysis (secondary)
     STR = [-0.001, 0.2, 0.4, 1.0]; SL = ['0-20%', '20-40%', '>=40%']
     dens = {m: Ps[m][Ps[m].condition == 'aligned'].set_index('pair_key').known_share for m in models}
     strat = {m: pd.cut(dens[m], STR, labels=SL).astype(str) for m in models}
@@ -336,7 +343,7 @@ def main():
     enough_a = {(e['model'], e['estimand']): e.get('enough_cells') for e in est if e['estimand'].startswith('DM_') and e['size'] == 'all'}
     for nm in ('E1_facilitation', 'E2_cell_DiD', 'E3_intrusion_excess'):
         an = f'DM_{nm}'
-        for lab, a, b_ in [c for c in contrasts if any(k in c[0] for k in ('large-small', 'mid-small', 'large-mid'))]:
+        for lab, a, b_ in [c for c in contrasts if any(k in c[0] for k in ('large-small', 'step'))]:
             v = vecs[(a, an, 'all')] - vecs[(b_, an, 'all')]
             est.append(dict(model=lab, estimand=f'DM_E6_{nm}', size='all', **summ(v),
                             enough_cells=bool(enough_a.get((a, an)) and enough_a.get((b_, an)))))
@@ -345,8 +352,37 @@ def main():
             v = np.vstack([vecs[(a, an, 'all')] for a in rs_ok]).mean(0) - np.vstack([vecs[(a, an, 'all')] for a in nr_ok]).mean(0)
             est.append(dict(model='reasoning - non-reasoning (model mean)', estimand=f'DM_E6_{nm}', size='all', **summ(v),
                             enough_cells=True, n_cells=json.dumps({'reasoning': rs_ok, 'non_reasoning': nr_ok})))
+    # ---- E7 (Q5): size threshold, true twin; per-model rates with template-cluster bootstrap
+    e7rows = []
+    for m in models:
+        Pa = Ps[m][Ps[m].condition == 'aligned'].assign(_one=1.0)
+        for y, col in (('valid_grid', 'valid'), ('loop_stop', None), ('solved', 'puzzle_correct'), ('answered', 'answered')):
+            Pa['_y'] = ((Pa.finish == 'loop') if col is None else Pa[col]).astype(float)
+            v = boot.sums(Pa, '_y') / boot.sums(Pa, '_one')
+            add(m, f'E7_{y}_rate', 'all', v, enough_cells=True)
+            e7rows.append(dict(model=m, family=FAMILY[m][0], params_b=PARAMS[m], reasoning=FAMILY[m][2], outcome=y, **summ(v)))
+    E7 = pd.DataFrame(e7rows)
+    thr = []
+    for f, g in E7.groupby('family'):
+        gv = g[g.outcome == 'valid_grid'].set_index('model'); gl = g[g.outcome == 'loop_stop'].set_index('model')
+        ok = [mm for mm in sorted(gv.index, key=lambda x: PARAMS[x]) if gv.at[mm, 'est'] >= 50 and gv.at[mm, 'lo'] >= 40 and gl.at[mm, 'est'] <= 10]
+        thr.append(dict(family=f, threshold_model=ok[0] if ok else None, threshold_params_b=PARAMS[ok[0]] if ok else None,
+                        members=json.dumps(sorted(gv.index, key=lambda x: PARAMS[x]))))
+    E7.to_csv(os.path.join(out, 'size_ladder.csv'), index=False)
+    pd.DataFrame(thr).to_csv(os.path.join(out, 'size_threshold.csv'), index=False)
     # ---- supplementary tables
-    # (1) twin ratio of generated tokens (conflict / aligned), puzzles whose two twins both finished normally
+    # (1) E1/E2 by fact (country and occupation separately); occupation has no name cue
+    pf = []
+    for m in models:
+        for f in FACTS:
+            Df = Cs[m][Cs[m].fact == f]; okf = counts_ok(Df)[0]
+            for nm, fn in (('E1', E1), ('E2', E2)): pf.append(dict(model=m, fact=f, estimand=nm, enough=okf, **summ(fn(boot, Df))))
+    pd.DataFrame(pf).to_csv(os.path.join(out, 'estimates_by_fact.csv'), index=False)
+    # (2) cell accuracy by model x twin x label (answered cells)
+    Sa = pd.concat(Cs.values()); Sa = Sa[Sa.answered & Sa.label.isin(['known', 'unknown'])]
+    cr = Sa.groupby(['model', 'condition', 'label']).correct.agg(accuracy_pct='mean', n_cells='size').reset_index()
+    cr['accuracy_pct'] *= 100; cr.round({'accuracy_pct': 1}).to_csv(os.path.join(out, 'cell_rates.csv'), index=False)
+    # (3) twin ratio of generated tokens (shuffled / true; geometric mean over puzzles whose two twins both finished)
     tw = []
     for m in models:
         Pm = pairs_table(Ps[m]).dropna(subset=['d_logtok'])
@@ -355,17 +391,17 @@ def main():
         tw.append(dict(model=m, n_pairs=len(Pm), token_ratio_pct=100 * (np.exp(s_['est']) - 1),
                        lo=100 * (np.exp(s_['lo']) - 1), hi=100 * (np.exp(s_['hi']) - 1)))
     pd.DataFrame(tw).to_csv(os.path.join(out, 'token_twins.csv'), index=False)
-    # (2) reasoning - non-reasoning contrast without the models at (or near) ceiling
-    CEIL = ['Qwen3.5-9B', 'gemma-4-12B-it', 'Qwen3.5-2B']
+    # (4) reasoning - non-reasoning contrast without the models at ceiling (>= 99% of true-twin puzzles solved)
+    CEIL = [m for m in models if Ps[m][Ps[m].condition == 'aligned'].puzzle_correct.mean() >= 0.99]
     crow = []
     for nm in ('E1_facilitation', 'E2_cell_DiD', 'E3_intrusion_excess'):
         rs_ok = [a_ for a_ in models if FAMILY[a_][2] and a_ not in CEIL and enough_of.get((a_, nm, 'all'))]
         nr_ok = [a_ for a_ in nr if enough_of.get((a_, nm, 'all'))]
         if rs_ok and nr_ok:
             v = np.vstack([vecs[(a_, nm, 'all')] for a_ in rs_ok]).mean(0) - np.vstack([vecs[(a_, nm, 'all')] for a_ in nr_ok]).mean(0)
-            crow.append(dict(estimand=nm, **summ(v), reasoning_models=';'.join(rs_ok), non_reasoning_models=';'.join(nr_ok)))
+            crow.append(dict(estimand=nm, **summ(v), excluded_ceiling_models=';'.join(CEIL), reasoning_models=';'.join(rs_ok), non_reasoning_models=';'.join(nr_ok)))
     pd.DataFrame(crow).to_csv(os.path.join(out, 'ceiling_robust_contrast.csv'), index=False)
-    # (3) share of probed people whose fact is sure-known / sure-unknown, per model
+    # (5) share of probed people whose fact is sure-known / sure-unknown, per model
     Y = LB_all.groupby(['model', 'fact']).label.value_counts().unstack().fillna(0).astype(int)
     Y['n_people'] = Y.sum(1)
     for l in ('known', 'unknown', 'excluded'): Y[f'share_{l}'] = Y[l] / Y['n_people']

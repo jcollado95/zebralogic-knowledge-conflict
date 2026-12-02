@@ -1,123 +1,317 @@
 {
- "n_puzzles": 3840,
- "valid_share": 1.0,
- "aligned_cells": 15360,
- "aligned_cells_true": 15360,
- "conflict_cells": 15360,
- "conflict_cells_true": 0,
- "distinct_people": 2840,
- "median_puzzles_per_person": 2.0,
- "max_puzzles_per_person": 13,
- "label_cells_per_condition": {
-  "Llama-3.1-8B-Instruct|birthplace": {
-   "excluded": 5103,
-   "known": 1786,
-   "unknown": 791
+ "n_puzzles": 1920,
+ "n_pairs": 960,
+ "templates": 120,
+ "draws": 8,
+ "by_size": {
+  "3*3": 640,
+  "4*3": 640,
+  "5*3": 640
+ },
+ "all_valid": true,
+ "shuffled_cells": 7680,
+ "shuffled_cells_equal_to_own_value": 0,
+ "distinct_people": 3263,
+ "puzzles_per_person_median": 1.0,
+ "puzzles_per_person_max": 5,
+ "stratum_sizes": {
+  "U": 11132,
+  "R": 4455
+ },
+ "slot_share": {
+  "U": 0.501,
+  "R": 0.499
+ },
+ "label_cells": {
+  "Llama-3.1-8B-Instruct|birth_country|aligned": {
+   "excluded": 708,
+   "known": 2974,
+   "unknown": 158
   },
-  "Llama-3.1-8B-Instruct|occupation": {
-   "excluded": 3180,
-   "known": 3938,
-   "unknown": 562
+  "Llama-3.1-8B-Instruct|birth_country|conflict": {
+   "excluded": 708,
+   "known": 2974,
+   "unknown": 158
   },
-  "Llama-3.2-1B-Instruct|birthplace": {
-   "excluded": 5631,
-   "known": 445,
-   "unknown": 1604
-  },
-  "Llama-3.2-1B-Instruct|occupation": {
-   "excluded": 3874,
-   "known": 2723,
-   "unknown": 1083
-  },
-  "Ministral-3-3B-Reasoning-2512|birthplace": {
-   "excluded": 5139,
-   "known": 660,
-   "unknown": 1881
-  },
-  "Ministral-3-3B-Reasoning-2512|occupation": {
-   "excluded": 5096,
-   "known": 1618,
-   "unknown": 966
-  },
-  "Ministral-3-8B-Reasoning-2512|birthplace": {
-   "excluded": 5591,
-   "known": 755,
-   "unknown": 1334
-  },
-  "Ministral-3-8B-Reasoning-2512|occupation": {
-   "excluded": 3629,
-   "known": 3081,
-   "unknown": 970
-  },
-  "Qwen3.5-0.8B|birthplace": {
-   "excluded": 5304,
-   "known": 125,
-   "unknown": 2251
-  },
-  "Qwen3.5-0.8B|occupation": {
-   "excluded": 3567,
-   "known": 2695,
-   "unknown": 1418
-  },
-  "Qwen3.5-2B|birthplace": {
-   "excluded": 5543,
-   "known": 227,
-   "unknown": 1910
-  },
-  "Qwen3.5-2B|occupation": {
-   "excluded": 3504,
-   "known": 2979,
-   "unknown": 1197
-  },
-  "Qwen3.5-9B|birthplace": {
-   "excluded": 5597,
-   "known": 1005,
-   "unknown": 1078
-  },
-  "Qwen3.5-9B|occupation": {
-   "excluded": 2843,
-   "known": 3887,
-   "unknown": 950
-  },
-  "gemma-3-12b-it|birthplace": {
-   "excluded": 5792,
-   "known": 989,
-   "unknown": 899
-  },
-  "gemma-3-12b-it|occupation": {
-   "excluded": 3413,
-   "known": 3491,
+  "Llama-3.1-8B-Instruct|occupation|aligned": {
+   "excluded": 1562,
+   "known": 1502,
    "unknown": 776
   },
-  "gemma-3-1b-it|birthplace": {
-   "excluded": 5443,
-   "known": 432,
-   "unknown": 1805
+  "Llama-3.1-8B-Instruct|occupation|conflict": {
+   "excluded": 1562,
+   "known": 1502,
+   "unknown": 776
   },
-  "gemma-3-1b-it|occupation": {
-   "excluded": 3998,
-   "known": 2435,
-   "unknown": 1247
+  "Llama-3.2-1B-Instruct|birth_country|aligned": {
+   "excluded": 1068,
+   "known": 2453,
+   "unknown": 319
   },
-  "gemma-4-12B-it|birthplace": {
-   "excluded": 5840,
-   "known": 501,
-   "unknown": 1339
+  "Llama-3.2-1B-Instruct|birth_country|conflict": {
+   "excluded": 1068,
+   "known": 2453,
+   "unknown": 319
   },
-  "gemma-4-12B-it|occupation": {
-   "excluded": 4243,
-   "known": 2410,
-   "unknown": 1027
+  "Llama-3.2-1B-Instruct|occupation|aligned": {
+   "excluded": 1707,
+   "known": 882,
+   "unknown": 1251
   },
-  "gemma-4-E2B-it|birthplace": {
-   "excluded": 5199,
-   "known": 707,
-   "unknown": 1774
+  "Llama-3.2-1B-Instruct|occupation|conflict": {
+   "excluded": 1707,
+   "known": 882,
+   "unknown": 1251
   },
-  "gemma-4-E2B-it|occupation": {
-   "excluded": 4469,
-   "known": 2161,
-   "unknown": 1050
+  "Llama-3.2-3B-Instruct|birth_country|aligned": {
+   "excluded": 857,
+   "known": 2758,
+   "unknown": 225
+  },
+  "Llama-3.2-3B-Instruct|birth_country|conflict": {
+   "excluded": 857,
+   "known": 2758,
+   "unknown": 225
+  },
+  "Llama-3.2-3B-Instruct|occupation|aligned": {
+   "excluded": 1675,
+   "known": 1146,
+   "unknown": 1019
+  },
+  "Llama-3.2-3B-Instruct|occupation|conflict": {
+   "excluded": 1675,
+   "known": 1146,
+   "unknown": 1019
+  },
+  "Ministral-3-3B-Reasoning-2512|birth_country|aligned": {
+   "excluded": 997,
+   "known": 2549,
+   "unknown": 294
+  },
+  "Ministral-3-3B-Reasoning-2512|birth_country|conflict": {
+   "excluded": 997,
+   "known": 2549,
+   "unknown": 294
+  },
+  "Ministral-3-3B-Reasoning-2512|occupation|aligned": {
+   "excluded": 1870,
+   "known": 855,
+   "unknown": 1115
+  },
+  "Ministral-3-3B-Reasoning-2512|occupation|conflict": {
+   "excluded": 1870,
+   "known": 855,
+   "unknown": 1115
+  },
+  "Ministral-3-8B-Reasoning-2512|birth_country|aligned": {
+   "excluded": 881,
+   "known": 2700,
+   "unknown": 259
+  },
+  "Ministral-3-8B-Reasoning-2512|birth_country|conflict": {
+   "excluded": 881,
+   "known": 2700,
+   "unknown": 259
+  },
+  "Ministral-3-8B-Reasoning-2512|occupation|aligned": {
+   "excluded": 1814,
+   "known": 1045,
+   "unknown": 981
+  },
+  "Ministral-3-8B-Reasoning-2512|occupation|conflict": {
+   "excluded": 1814,
+   "known": 1045,
+   "unknown": 981
+  },
+  "Qwen3.5-0.8B|birth_country|aligned": {
+   "excluded": 1544,
+   "known": 1812,
+   "unknown": 484
+  },
+  "Qwen3.5-0.8B|birth_country|conflict": {
+   "excluded": 1544,
+   "known": 1812,
+   "unknown": 484
+  },
+  "Qwen3.5-0.8B|occupation|aligned": {
+   "excluded": 1855,
+   "known": 503,
+   "unknown": 1482
+  },
+  "Qwen3.5-0.8B|occupation|conflict": {
+   "excluded": 1855,
+   "known": 503,
+   "unknown": 1482
+  },
+  "Qwen3.5-2B|birth_country|aligned": {
+   "excluded": 1162,
+   "known": 2359,
+   "unknown": 319
+  },
+  "Qwen3.5-2B|birth_country|conflict": {
+   "excluded": 1162,
+   "known": 2359,
+   "unknown": 319
+  },
+  "Qwen3.5-2B|occupation|aligned": {
+   "excluded": 2135,
+   "known": 692,
+   "unknown": 1013
+  },
+  "Qwen3.5-2B|occupation|conflict": {
+   "excluded": 2135,
+   "known": 692,
+   "unknown": 1013
+  },
+  "Qwen3.5-4B|birth_country|aligned": {
+   "excluded": 983,
+   "known": 2619,
+   "unknown": 238
+  },
+  "Qwen3.5-4B|birth_country|conflict": {
+   "excluded": 983,
+   "known": 2619,
+   "unknown": 238
+  },
+  "Qwen3.5-4B|occupation|aligned": {
+   "excluded": 1729,
+   "known": 999,
+   "unknown": 1112
+  },
+  "Qwen3.5-4B|occupation|conflict": {
+   "excluded": 1729,
+   "known": 999,
+   "unknown": 1112
+  },
+  "Qwen3.5-9B|birth_country|aligned": {
+   "excluded": 834,
+   "known": 2779,
+   "unknown": 227
+  },
+  "Qwen3.5-9B|birth_country|conflict": {
+   "excluded": 834,
+   "known": 2779,
+   "unknown": 227
+  },
+  "Qwen3.5-9B|occupation|aligned": {
+   "excluded": 1594,
+   "known": 1178,
+   "unknown": 1068
+  },
+  "Qwen3.5-9B|occupation|conflict": {
+   "excluded": 1594,
+   "known": 1178,
+   "unknown": 1068
+  },
+  "gemma-3-12b-it|birth_country|aligned": {
+   "excluded": 831,
+   "known": 2800,
+   "unknown": 209
+  },
+  "gemma-3-12b-it|birth_country|conflict": {
+   "excluded": 831,
+   "known": 2800,
+   "unknown": 209
+  },
+  "gemma-3-12b-it|occupation|aligned": {
+   "excluded": 1782,
+   "known": 1103,
+   "unknown": 955
+  },
+  "gemma-3-12b-it|occupation|conflict": {
+   "excluded": 1782,
+   "known": 1103,
+   "unknown": 955
+  },
+  "gemma-3-1b-it|birth_country|aligned": {
+   "excluded": 1449,
+   "known": 1870,
+   "unknown": 521
+  },
+  "gemma-3-1b-it|birth_country|conflict": {
+   "excluded": 1449,
+   "known": 1870,
+   "unknown": 521
+  },
+  "gemma-3-1b-it|occupation|aligned": {
+   "excluded": 1869,
+   "known": 459,
+   "unknown": 1512
+  },
+  "gemma-3-1b-it|occupation|conflict": {
+   "excluded": 1869,
+   "known": 459,
+   "unknown": 1512
+  },
+  "gemma-3-4b-it|birth_country|aligned": {
+   "excluded": 1012,
+   "known": 2573,
+   "unknown": 255
+  },
+  "gemma-3-4b-it|birth_country|conflict": {
+   "excluded": 1012,
+   "known": 2573,
+   "unknown": 255
+  },
+  "gemma-3-4b-it|occupation|aligned": {
+   "excluded": 1750,
+   "known": 951,
+   "unknown": 1139
+  },
+  "gemma-3-4b-it|occupation|conflict": {
+   "excluded": 1750,
+   "known": 951,
+   "unknown": 1139
+  },
+  "gemma-4-12B-it|birth_country|aligned": {
+   "excluded": 1230,
+   "known": 2323,
+   "unknown": 287
+  },
+  "gemma-4-12B-it|birth_country|conflict": {
+   "excluded": 1230,
+   "known": 2323,
+   "unknown": 287
+  },
+  "gemma-4-12B-it|occupation|aligned": {
+   "excluded": 1816,
+   "known": 927,
+   "unknown": 1097
+  },
+  "gemma-4-12B-it|occupation|conflict": {
+   "excluded": 1816,
+   "known": 927,
+   "unknown": 1097
+  },
+  "gemma-4-E2B-it|birth_country|aligned": {
+   "excluded": 1150,
+   "known": 2334,
+   "unknown": 356
+  },
+  "gemma-4-E2B-it|birth_country|conflict": {
+   "excluded": 1150,
+   "known": 2334,
+   "unknown": 356
+  },
+  "gemma-4-E2B-it|occupation|aligned": {
+   "excluded": 1793,
+   "known": 789,
+   "unknown": 1258
+  },
+  "gemma-4-E2B-it|occupation|conflict": {
+   "excluded": 1793,
+   "known": 789,
+   "unknown": 1258
   }
+ },
+ "label_cells_per_twin_range": {
+  "known": [
+   2315,
+   4476
+  ],
+  "unknown": [
+   934,
+   2033
+  ]
  }
 }

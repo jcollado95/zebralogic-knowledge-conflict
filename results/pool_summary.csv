@@ -1,0 +1,43 @@
+table,value,n
+batch,recent_sample,7841
+batch,band_sample,4445
+batch,topup_low_sitelinks,1826
+batch,topup_high_sitelinks,1475
+sitelinks band (sampling only),3-10,9696
+sitelinks band (sampling only),11-25,1794
+sitelinks band (sampling only),26-69,1063
+sitelinks band (sampling only),70+,2601
+top countries,United States,2356
+top countries,United Kingdom,1310
+top countries,Germany,910
+top countries,France,836
+top countries,Italy,689
+top countries,Russia,565
+top countries,Japan,506
+top countries,Spain,481
+top countries,Canada,435
+top countries,India,383
+top countries,Poland,310
+top countries,Brazil,302
+top countries,Ukraine,286
+top countries,Australia,255
+top countries,Netherlands,250
+top occupations,association football player,2256
+top occupations,politician,1972
+top occupations,actor,1166
+top occupations,writer,589
+top occupations,singer,457
+top occupations,journalist,263
+top occupations,ice hockey player,248
+top occupations,basketball player,248
+top occupations,composer,217
+top occupations,film director,195
+top occupations,painter,182
+top occupations,sport cyclist,179
+top occupations,cricketer,177
+top occupations,athletics competitor,170
+top occupations,American football player,162
+occupation source,description,10495
+occupation source,description (synonym),2538
+occupation source,most frequent,2268
+occupation source,description (office/title),286

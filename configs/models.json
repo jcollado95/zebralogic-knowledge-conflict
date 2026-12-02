@@ -8,15 +8,35 @@
   "step": 6000,
   "thr": 0.12
  },
- "software": "vLLM 0.32.0 (CUDA 12.9 build), transformers 5.19.0, torch 2.13.0, bf16",
+ "software": "vLLM 0.32.0 (CUDA 12.9 build), transformers 5.19.0, torch 2.13.0, mistral_common 1.12.0, bf16",
  "note": "Native thinking is on wherever the model has a switch (Qwen3.5, Gemma-4); Ministral-3 Reasoning always reasons. Knowledge probes are closed-book likelihood measurements run with the thinking switch off (probe_chat_kwargs); the Ministral-3 Reasoning models have no switch and use the same \"Answer:\" prefill. The loop stop applies to reasoning plus answer.",
  "models": [
   {
    "name": "Llama-3.2-1B-Instruct",
    "hf_id": "meta-llama/Llama-3.2-1B-Instruct",
    "family": "llama",
-   "size": "small",
    "params_b": 1.24,
+   "native_thinking": false,
+   "chat_kwargs": null,
+   "server_args": null,
+   "mm_off": false,
+   "mm_limits": null,
+   "system_prompt_file": null,
+   "sampling": {
+    "recommended": {
+     "temperature": 0.6,
+     "top_p": 0.9
+    }
+   },
+   "sampling_source": "generation_config.json",
+   "probe_chat_kwargs": null
+  },
+  {
+   "name": "Llama-3.2-3B-Instruct",
+   "hf_id": "meta-llama/Llama-3.2-3B-Instruct",
+   "family": "llama",
+   "params_b": 3.21,
+   "params_note": "approximate (model card)",
    "native_thinking": false,
    "chat_kwargs": null,
    "server_args": null,
@@ -36,7 +56,6 @@
    "name": "Llama-3.1-8B-Instruct",
    "hf_id": "meta-llama/Llama-3.1-8B-Instruct",
    "family": "llama",
-   "size": "large",
    "params_b": 8.03,
    "native_thinking": false,
    "chat_kwargs": null,
@@ -57,7 +76,6 @@
    "name": "gemma-3-1b-it",
    "hf_id": "google/gemma-3-1b-it",
    "family": "gemma-3",
-   "size": "small",
    "params_b": 1.0,
    "native_thinking": false,
    "chat_kwargs": null,
@@ -76,10 +94,31 @@
    "probe_chat_kwargs": null
   },
   {
+   "name": "gemma-3-4b-it",
+   "hf_id": "google/gemma-3-4b-it",
+   "family": "gemma-3",
+   "params_b": 4.3,
+   "params_note": "approximate (model card)",
+   "native_thinking": false,
+   "chat_kwargs": null,
+   "server_args": null,
+   "mm_off": true,
+   "mm_limits": null,
+   "system_prompt_file": null,
+   "sampling": {
+    "recommended": {
+     "temperature": 1.0,
+     "top_k": 64,
+     "top_p": 0.95
+    }
+   },
+   "sampling_source": "generation_config.json",
+   "probe_chat_kwargs": null
+  },
+  {
    "name": "gemma-3-12b-it",
    "hf_id": "google/gemma-3-12b-it",
    "family": "gemma-3",
-   "size": "large",
    "params_b": 12.2,
    "native_thinking": false,
    "chat_kwargs": null,
@@ -101,7 +140,6 @@
    "name": "Qwen3.5-0.8B",
    "hf_id": "Qwen/Qwen3.5-0.8B",
    "family": "qwen3.5",
-   "size": "small",
    "params_b": 0.8,
    "native_thinking": true,
    "chat_kwargs": {
@@ -132,7 +170,6 @@
    "name": "Qwen3.5-2B",
    "hf_id": "Qwen/Qwen3.5-2B",
    "family": "qwen3.5",
-   "size": "mid",
    "params_b": 2.0,
    "native_thinking": true,
    "chat_kwargs": {
@@ -160,10 +197,40 @@
    }
   },
   {
+   "name": "Qwen3.5-4B",
+   "hf_id": "Qwen/Qwen3.5-4B",
+   "family": "qwen3.5",
+   "params_b": 4.0,
+   "params_note": "approximate (model card)",
+   "native_thinking": true,
+   "chat_kwargs": {
+    "enable_thinking": true
+   },
+   "server_args": [
+    "--reasoning-parser",
+    "qwen3"
+   ],
+   "mm_off": true,
+   "mm_limits": null,
+   "system_prompt_file": null,
+   "sampling": {
+    "recommended": {
+     "temperature": 1.0,
+     "top_p": 0.95,
+     "top_k": 20,
+     "min_p": 0.0,
+     "presence_penalty": 1.5
+    }
+   },
+   "sampling_source": "README: thinking mode, general tasks",
+   "probe_chat_kwargs": {
+    "enable_thinking": false
+   }
+  },
+  {
    "name": "Qwen3.5-9B",
    "hf_id": "Qwen/Qwen3.5-9B",
    "family": "qwen3.5",
-   "size": "large",
    "params_b": 9.0,
    "native_thinking": true,
    "chat_kwargs": {
@@ -194,7 +261,6 @@
    "name": "gemma-4-E2B-it",
    "hf_id": "google/gemma-4-E2B-it",
    "family": "gemma-4",
-   "size": "small",
    "params_b": 5.1,
    "native_thinking": true,
    "chat_kwargs": {
@@ -227,7 +293,6 @@
    "name": "gemma-4-12B-it",
    "hf_id": "google/gemma-4-12B-it",
    "family": "gemma-4",
-   "size": "large",
    "params_b": 12.0,
    "native_thinking": true,
    "chat_kwargs": {
@@ -260,7 +325,6 @@
    "name": "Ministral-3-3B-Reasoning-2512",
    "hf_id": "mistralai/Ministral-3-3B-Reasoning-2512",
    "family": "ministral-3-reasoning",
-   "size": "small",
    "params_b": 3.4,
    "native_thinking": true,
    "chat_kwargs": null,
@@ -290,7 +354,6 @@
    "name": "Ministral-3-8B-Reasoning-2512",
    "hf_id": "mistralai/Ministral-3-8B-Reasoning-2512",
    "family": "ministral-3-reasoning",
-   "size": "large",
    "params_b": 8.9,
    "native_thinking": true,
    "chat_kwargs": null,

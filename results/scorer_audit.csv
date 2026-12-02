@@ -1,0 +1,601 @@
+model,qid,fact,letter_nc,n_parsed,open_cls,open_match,open_text,label,true,person,occupations_all,judge,scorer
+Llama-3.2-1B-Instruct,Q1378548,birth_country,4,4,correct,Q224,Croatia,known,Croatia,Oton Iveković,"[""painter""]",correct,correct
+Qwen3.5-4B,Q223949,birth_country,4,4,correct,Q142,France,known,France,Maurice Druon,"[""children's writer"", ""politician"", ""screenwriter"", ""writer""]",correct,correct
+gemma-3-4b-it,Q680669,birth_country,4,4,correct,Q142,France,known,France,Martin Bouygues,"[""businessperson"", ""entrepreneur""]",correct,correct
+gemma-4-E2B-it,Q47481561,birth_country,4,4,wrong,Q183,Germany,excluded,Czech Republic,Ctirad Jungmann,"[""rower""]",wrong,wrong
+gemma-4-E2B-it,Q6074612,birth_country,4,4,correct,Q30,United States,known,United States,Irving Harper,"[""designer"", ""industrial designer""]",correct,correct
+gemma-3-4b-it,Q6074612,birth_country,0,4,wrong,Q16,Canada,unknown,United States,Irving Harper,"[""designer"", ""industrial designer""]",wrong,wrong
+Qwen3.5-4B,Q65055486,birth_country,4,4,correct,Q794,Iran,known,Iran,Gholamreza Soleimani,"[""military leader""]",correct,correct
+gemma-4-E2B-it,Q65252,birth_country,0,4,wrong,Q16,Canada,unknown,Czech Republic,Jan Stallich,"[""cinematographer"", ""screenwriter""]",wrong,wrong
+gemma-4-E2B-it,Q1827094,birth_country,4,4,correct,Q30,United States,known,United States,Mike Pollock,"[""stage actor"", ""voice actor""]",correct,correct
+gemma-4-E2B-it,Q108662401,birth_country,4,4,correct,Q212,Ukraine,known,Ukraine,Andriy Andreychuk,"[""association football player""]",correct,correct
+gemma-3-4b-it,Q6936663,birth_country,3,4,wrong,Q79,Egypt,excluded,Pakistan,Munir Malik,"[""cricketer""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q33131779,birth_country,4,4,wrong,Q183,Germany,excluded,Austria,Christoph Kobald,"[""association football player""]",wrong,wrong
+gemma-4-E2B-it,Q1400249,birth_country,1,4,wrong,Q183,Germany,unknown,France,Louis Schittly,"[""physician""]",wrong,wrong
+Qwen3.5-4B,Q102926260,birth_country,4,4,wrong,Q902,Bangladesh,excluded,Myanmar,Ratan Talukder,"[""actor"", ""instructor"", ""karateka""]",wrong,wrong
+gemma-4-E2B-it,Q120461,birth_country,4,4,correct,Q183,Germany,known,Germany,Bruno Weber,"[""concentration camp guard"", ""military physician"", ""physician""]",correct,correct
+gemma-4-E2B-it,Q1794153,birth_country,4,4,correct,Q30,United States,known,United States,John Patterson,"[""actor"", ""cinematographer"", ""director"", ""film director"", ""screenwriter"", ""television director""]",correct,correct
+gemma-3-4b-it,Q313575,birth_country,4,4,wrong,Q214,Slovakia,excluded,Austria,Marko Arnautović,"[""association football player""]",wrong,wrong
+gemma-3-4b-it,Q5316660,birth_country,4,4,correct,Q668,India,known,India,Durjoy Datta,"[""writer""]",correct,correct
+gemma-3-4b-it,Q3772,birth_country,4,4,correct,Q30,United States,known,United States,Quentin Tarantino,"[""actor"", ""director"", ""film actor"", ""film director"", ""film editor"", ""film producer"", ""film screenwriter"", ""filmmaker"", ""musician"", ""screenwriter"", ""television actor"", ""writer""]",correct,correct
+gemma-3-4b-it,Q4206515,birth_country,4,4,correct,Q159,Russia,known,Russia,Ivan Andreevich Kabalin,"[""military personnel""]",correct,correct
+Qwen3.5-4B,Q28869964,birth_country,3,4,correct,Q27,Ireland,excluded,Ireland,Liz Nugent,"[""screenwriter"", ""writer""]",correct,correct
+gemma-3-4b-it,Q973318,birth_country,1,4,wrong,Q30,United States,unknown,Italy,Alex Giorgi,"[""alpine skier""]",wrong,wrong
+gemma-4-E2B-it,Q339319,birth_country,1,4,wrong,Q145,Scotland,unknown,India,Robert Griffiths,"[""physicist"", ""university teacher""]",wrong,wrong
+Qwen3.5-4B,Q43736,birth_country,4,4,correct,Q17,Japan,known,Japan,Yasunari Kawabata,"[""novelist"", ""poet"", ""screenwriter"", ""writer""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q537130,birth_country,0,4,wrong,Q183,Germany,unknown,Japan,Verda Majo,"[""Esperantist"", ""pacifist"", ""writer""]",wrong,wrong
+Qwen3.5-4B,Q3161551,birth_country,4,4,correct,Q30,United States,known,United States,Jamie Principle,"[""composer"", ""disc jockey"", ""musician"", ""record producer""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q3161551,birth_country,3,4,correct,Q30,United States,excluded,United States,Jamie Principle,"[""composer"", ""disc jockey"", ""musician"", ""record producer""]",correct,correct
+Qwen3.5-4B,Q439470,birth_country,0,4,wrong,Q145,United Kingdom,unknown,United States,Judi Brown,"[""athletics competitor""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q2103003,birth_country,4,4,correct,Q55,Netherlands,known,Netherlands,Huub Loeffen,"[""association football player""]",correct,correct
+gemma-4-E2B-it,Q6291134,birth_country,4,4,correct,Q20,Norway,known,Norway,Jostein Nyhamar,"[""biographer"", ""editing staff"", ""editor"", ""journalist"", ""politician""]",correct,correct
+Llama-3.2-1B-Instruct,Q229013,birth_country,4,4,correct,Q30,United States,known,United States,Sarah Silverman,"[""actor"", ""comedian"", ""film actor"", ""guitarist"", ""screenwriter"", ""singer"", ""television actor"", ""television producer"", ""voice actor""]",correct,correct
+gemma-4-E2B-it,Q557378,birth_country,4,4,correct,Q794,Iran,known,Iran,Salman the Persian,"[""military leader"", ""preacher"", ""translator"", ""writer""]",correct,correct
+gemma-4-E2B-it,Q88254405,birth_country,4,4,correct,Q414,Argentina,known,Argentina,Cristina Bergoglio,"[""architect"", ""painter""]",correct,correct
+gemma-3-4b-it,Q2628935,birth_country,4,4,correct,Q55,Netherlands,known,Netherlands,Marjan Luif,"[""actor"", ""comedian"", ""film actor"", ""radio drama actor"", ""television actor""]",correct,correct
+gemma-4-E2B-it,Q223949,birth_country,4,4,correct,Q142,France,known,France,Maurice Druon,"[""children's writer"", ""politician"", ""screenwriter"", ""writer""]",correct,correct
+gemma-4-E2B-it,Q51880845,birth_country,4,4,correct,Q28,Hungary,known,Hungary,József Nagy-Bozsoky,"[""pathologist"", ""politician""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q105071451,birth_country,4,4,wrong,Q241,Cuba,excluded,United States,Danny Gonzalez,"[""Viner"", ""YouTuber"", ""comedian"", ""musician""]",wrong,wrong
+Qwen3.5-4B,Q383015,birth_country,4,4,correct,Q414,Argentina,known,Argentina,Roque Sáenz Peña,"[""diplomat"", ""jurist"", ""lawyer"", ""military personnel"", ""politician""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q3135267,birth_country,4,4,correct,Q17,Japan,known,Japan,Hideo Minaba,"[""art director"", ""illustrator""]",correct,correct
+gemma-3-4b-it,Q58559,birth_country,0,4,wrong,Q183,Germany,unknown,France,Leo IX,"[""Catholic priest"", ""writer""]",wrong,wrong
+Qwen3.5-4B,Q2620610,birth_country,4,4,correct,Q30,United States,known,United States,Shelley Berman,"[""actor"", ""comedian"", ""film actor"", ""film director"", ""film producer"", ""screenwriter"", ""teacher"", ""television actor"", ""writer""]",correct,correct
+Qwen3.5-4B,Q3471247,birth_country,4,4,wrong,Q258,South Africa,excluded,Poland,Samuel Tyszelman,"[""politician""]",wrong,wrong
+gemma-3-4b-it,Q11637,birth_country,4,4,correct,Q30,United States,known,United States,Judy Garland,"[""actor"", ""film actor"", ""musician"", ""radio personality"", ""singer"", ""stage actor"", ""television actor"", ""voice actor""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q4172691,birth_country,4,4,correct,Q159,Russia,known,Russia,Aleksey Kirillovich Zhukovsky,"[""poet"", ""prose writer"", ""writer""]",correct,correct
+gemma-3-4b-it,Q6663745,birth_country,4,4,wrong,Q241,Cuba,excluded,Jordan,Lobo Ismail,"[""actor"", ""singer""]",wrong,wrong
+Qwen3.5-4B,Q4160199,birth_country,0,4,wrong,Q183,Germany,unknown,Russia,Anri Jergenia,"[""judge"", ""politician""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q88254405,birth_country,4,4,correct,Q414,Argentina,known,Argentina,Cristina Bergoglio,"[""architect"", ""painter""]",correct,correct
+gemma-3-4b-it,Q709044,birth_country,4,4,correct,Q30,United States,known,United States,Arthur Crudup,"[""composer"", ""guitarist"", ""musician"", ""recording artist"", ""singer"", ""singer-songwriter""]",correct,correct
+gemma-4-E2B-it,Q33131779,birth_country,4,4,wrong,Q183,Germany,excluded,Austria,Christoph Kobald,"[""association football player""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q43736,birth_country,4,4,correct,Q17,Japan,known,Japan,Yasunari Kawabata,"[""novelist"", ""poet"", ""screenwriter"", ""writer""]",correct,correct
+gemma-3-4b-it,Q105071451,birth_country,4,4,correct,Q30,United States,known,United States,Danny Gonzalez,"[""Viner"", ""YouTuber"", ""comedian"", ""musician""]",correct,correct
+Qwen3.5-4B,Q157073,birth_country,4,4,correct,Q31,Belgium,known,Belgium,Mary of Burgundy,"[""politician""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q454311,birth_country,4,4,correct,Q30,United States,known,United States,George Huntington,"[""medical author"", ""neurologist"", ""physician""]",correct,correct
+gemma-4-E2B-it,Q189240,birth_country,4,4,correct,Q30,United States,known,United States,Kevin Garnett,"[""actor"", ""basketball player""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q12177857,birth_country,4,4,correct,Q262,Algeria,known,Algeria,Abu Bakr al-Jazairi,"[""Qur'anic exegete"", ""scholar"", ""ulema"", ""university teacher"", ""writer""]",correct,correct
+Qwen3.5-4B,Q1827094,birth_country,3,4,correct,Q30,United States,excluded,United States,Mike Pollock,"[""stage actor"", ""voice actor""]",correct,correct
+Llama-3.2-1B-Instruct,Q18822427,birth_country,4,4,correct,Q739,Colombia,known,Colombia,Yezid García Abello,"[""politician""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q3702180,birth_country,4,4,correct,Q38,Italy,known,Italy,Danilo Grassi,"[""sport cyclist""]",correct,correct
+gemma-3-4b-it,Q187258,birth_country,4,4,correct,Q34,Sweden,known,Sweden,Anders Jonas Ångström,"[""astronomer"", ""physicist"", ""university teacher""]",correct,correct
+Qwen3.5-4B,Q2828037,birth_country,4,4,correct,Q142,France,known,France,Aimé Bergeal,"[""politician""]",correct,correct
+gemma-4-E2B-it,Q4264947,birth_country,4,4,wrong,Q212,Ukraine,excluded,Russia,Evgeniy Lovchev,"[""association football player""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q3675498,birth_country,2,4,wrong,Q28,Hungary,excluded,Canada,Chris Hajt,"[""ice hockey player""]",wrong,wrong
+gemma-3-4b-it,Q2278687,birth_country,4,4,correct,Q17,Japan,known,Japan,Shigeharu Mukai,"[""musician"", ""trombonist"", ""university teacher""]",correct,correct
+Llama-3.2-1B-Instruct,Q374735,birth_country,0,4,wrong,Q145,United Kingdom,unknown,United States,Catherine Clinton,"[""historian"", ""university teacher""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q2828037,birth_country,4,4,correct,Q142,France,known,France,Aimé Bergeal,"[""politician""]",correct,correct
+gemma-4-E2B-it,Q5392397,birth_country,0,4,wrong,Q30,United States,unknown,Canada,Steve Graves,"[""ice hockey player"", ""investment banker""]",wrong,wrong
+gemma-4-E2B-it,Q160852,birth_country,4,4,correct,Q145,Scotland,known,United Kingdom,William Ewart Gladstone,"[""diplomat"", ""head of government"", ""politician"", ""statistician"", ""writer""]",correct,correct
+gemma-4-E2B-it,Q113541618,birth_country,4,4,wrong,Q30,United States,excluded,United Kingdom,Milkie Way,"[""bassist"", ""musician"", ""singer"", ""songwriter""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q1557584,birth_country,4,4,wrong,Q16,Canada,excluded,France,Guy Saint-Jean,"[""actor""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q3839880,birth_country,4,4,correct,Q38,Italy,known,Italy,Luigi Menti,"[""association football player""]",correct,correct
+Llama-3.2-1B-Instruct,Q724306,birth_country,4,4,correct,Q55,Netherlands,known,Netherlands,Christiaan van Lennep,"[""tennis player""]",correct,correct
+Llama-3.2-1B-Instruct,Q4420074,birth_country,4,4,wrong,Q16,Canada,excluded,United States,Sidney Harmon,"[""film producer"", ""producer"", ""screenwriter""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q3702145,birth_country,4,4,correct,Q403,Serbia,known,Serbia,Danijela Ilić,"[""basketball player""]",correct,correct
+Qwen3.5-4B,Q83326,birth_country,4,4,wrong,Q28,Hungary,excluded,Romania,Béla Bartók,"[""choreographer"", ""classical pianist"", ""collector of folk music"", ""composer"", ""ethnomusicologist"", ""music educator"", ""musician"", ""musicologist"", ""pianist"", ""politician"", ""university teacher""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q3201172,birth_country,0,4,wrong,Q20,Norway,unknown,France,Kên Higelin,"[""actor"", ""film director""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q2190802,birth_country,4,4,correct,Q33,Finland,known,Finland,Ilkka Mäkelä,"[""association football coach"", ""association football player""]",correct,correct
+gemma-3-4b-it,Q3201172,birth_country,4,4,correct,Q142,France,known,France,Kên Higelin,"[""actor"", ""film director""]",correct,correct
+Llama-3.2-1B-Instruct,Q6405471,birth_country,4,4,wrong,Q27,Ireland,excluded,United Kingdom,Kieran West,"[""rower""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q9374806,birth_country,3,4,wrong,Q30,United States,excluded,Denmark,William Berntsen,"[""sailor""]",wrong,wrong
+Qwen3.5-4B,Q47481561,birth_country,4,4,correct,Q213,Czech Republic,known,Czech Republic,Ctirad Jungmann,"[""rower""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q1565297,birth_country,4,4,wrong,Q215,Slovenia,excluded,Croatia,Šime Balen,"[""journalist"", ""partisan"", ""political commissar""]",wrong,wrong
+Qwen3.5-4B,Q13489968,birth_country,4,4,correct,Q212,Ukraine,known,Ukraine,Viktor Bezverkhyi,"[""management"", ""social activist""]",correct,correct
+gemma-4-E2B-it,Q102926260,birth_country,4,4,wrong,Q668,India,excluded,Myanmar,Ratan Talukder,"[""actor"", ""instructor"", ""karateka""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q203451,birth_country,4,4,correct,Q155,Brazil,known,Brazil,Juninho Pernambucano,"[""association football player"", ""journalist""]",correct,correct
+Llama-3.2-1B-Instruct,Q710348,birth_country,4,4,correct,Q30,United States,known,United States,Lee Maye,"[""baseball player"", ""musician""]",correct,correct
+Llama-3.2-1B-Instruct,Q10490,birth_country,4,4,correct,Q155,Brazil,known,Brazil,Ayrton Senna,"[""Formula One driver"", ""businessperson"", ""philanthropist"", ""racing automobile driver""]",correct,correct
+Llama-3.2-1B-Instruct,Q3245184,birth_country,4,4,correct,Q17,Japan,known,Japan,Takashi Kuramoto,"[""association football player""]",correct,correct
+gemma-4-E2B-it,Q159577,birth_country,4,4,correct,Q148,China,known,China,Jet Li,"[""actor"", ""athlete"", ""film actor"", ""film director"", ""film producer"", ""writer""]",correct,correct
+Qwen3.5-4B,Q21177147,birth_country,4,4,correct,Q17,Japan,known,Japan,Teruhito Nakagawa,"[""association football player""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q223949,birth_country,4,4,correct,Q142,France,known,France,Maurice Druon,"[""children's writer"", ""politician"", ""screenwriter"", ""writer""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q4206515,birth_country,4,4,correct,Q159,Russia,known,Russia,Ivan Andreevich Kabalin,"[""military personnel""]",correct,correct
+gemma-3-4b-it,Q3702180,birth_country,4,4,correct,Q38,Italy,known,Italy,Danilo Grassi,"[""sport cyclist""]",correct,correct
+Qwen3.5-4B,Q95089,birth_country,4,4,correct,Q30,United States,known,United States,Ginger Rogers,"[""actor"", ""dancer"", ""film actor"", ""musician"", ""playwright"", ""singer"", ""stage actor"", ""television actor"", ""writer""]",correct,correct
+gemma-4-E2B-it,Q17386495,birth_country,0,4,wrong,Q1033,Nigeria,unknown,United States,Osas Ighodaro,"[""actor"", ""beauty pageant contestant"", ""film actor""]",wrong,wrong
+gemma-3-4b-it,Q3839880,birth_country,4,4,correct,Q38,Italy,known,Italy,Luigi Menti,"[""association football player""]",correct,correct
+gemma-4-E2B-it,Q3471247,birth_country,2,4,wrong,Q30,United States,excluded,Poland,Samuel Tyszelman,"[""politician""]",wrong,wrong
+gemma-3-4b-it,Q20090414,birth_country,4,4,correct,Q31,Belgium,known,Belgium,Rudi Ceyssens,"[""sport cyclist"", ""track cyclist""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q15544954,birth_country,4,4,correct,Q30,United States,known,United States,Peter S. Prescott,"[""journalist"", ""literary critic""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q58559,birth_country,4,4,wrong,Q38,Italy,excluded,France,Leo IX,"[""Catholic priest"", ""writer""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q2943401,birth_country,3,4,correct,Q29,Spain,excluded,Spain,Cayetano Rivera Ordóñez,"[""bullfighter"", ""model""]",correct,correct
+gemma-4-E2B-it,Q7289898,birth_country,4,4,correct,Q96,Mexico,known,Mexico,Ramon Álvarez,"[""boxer""]",correct,correct
+gemma-4-E2B-it,Q374735,birth_country,4,4,correct,Q30,United States,known,United States,Catherine Clinton,"[""historian"", ""university teacher""]",correct,correct
+Qwen3.5-4B,Q108662401,birth_country,4,4,correct,Q212,Ukraine,known,Ukraine,Andriy Andreychuk,"[""association football player""]",correct,correct
+gemma-4-E2B-it,Q317556,birth_country,4,4,correct,Q889,Afghanistan,known,Afghanistan,Abdullah Abdullah,"[""diplomat"", ""ophthalmologist"", ""physician"", ""politician""]",correct,correct
+Qwen3.5-4B,Q4798038,birth_country,4,4,correct,Q145,United Kingdom,known,United Kingdom,Arthur Blunden,"[""cricketer""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q13489968,birth_country,4,4,correct,Q212,Ukraine,known,Ukraine,Viktor Bezverkhyi,"[""management"", ""social activist""]",correct,correct
+gemma-4-E2B-it,Q6793029,birth_country,2,4,wrong,Q27,Ireland,excluded,New Zealand,Maurice Duggan,"[""writer""]",wrong,wrong
+gemma-4-E2B-it,Q47519368,birth_country,4,4,wrong,Q668,India,excluded,Bangladesh,Amalesh Sen,"[""association football coach"", ""association football player""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q60835324,birth_country,4,4,wrong,Q34,Sweden,excluded,Norway,Rune Fasteland,"[""volleyball player""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q157073,birth_country,4,4,correct,Q31,Belgium,known,Belgium,Mary of Burgundy,"[""politician""]",correct,correct
+Qwen3.5-4B,Q203451,birth_country,4,4,correct,Q155,Brazil,known,Brazil,Juninho Pernambucano,"[""association football player"", ""journalist""]",correct,correct
+Qwen3.5-4B,Q191471,birth_country,4,4,correct,Q29,Spain,known,Spain,Pedro Cea,"[""association football coach"", ""association football player""]",correct,correct
+gemma-3-4b-it,Q113541618,birth_country,1,4,wrong,Q408,Australia,unknown,United Kingdom,Milkie Way,"[""bassist"", ""musician"", ""singer"", ""songwriter""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q87255031,birth_country,4,4,wrong,Q664,New Zealand,excluded,South Africa,Curtis Campher,"[""cricketer""]",wrong,wrong
+gemma-3-4b-it,Q17192166,birth_country,4,4,correct,Q159,Russia,known,Russia,Aleksandr Mikhailovitch Arsenyev,"[""pedagogue""]",correct,correct
+gemma-4-E2B-it,Q951926,birth_country,0,4,wrong,Q183,Germany,unknown,United States,Martín von Hildebrand,"[""anthropologist"", ""ethnologist"", ""writer""]",wrong,wrong
+gemma-3-4b-it,Q10490,birth_country,4,4,correct,Q155,Brazil,known,Brazil,Ayrton Senna,"[""Formula One driver"", ""businessperson"", ""philanthropist"", ""racing automobile driver""]",correct,correct
+Qwen3.5-4B,Q9261150,birth_country,4,4,correct,Q36,Poland,known,Poland,Wojciech Alszer,"[""film score composer"", ""rapper"", ""record producer"", ""singer""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q25714014,birth_country,3,4,wrong,Q30,United States,excluded,United Kingdom,Onais Bascome,"[""cricketer""]",wrong,wrong
+gemma-4-E2B-it,Q76487,birth_country,0,4,wrong,Q30,United States,unknown,Germany,Paul Heyse,"[""draftsperson"", ""novelist"", ""playwright"", ""poet"", ""translator"", ""writer""]",wrong,wrong
+Qwen3.5-4B,Q3631406,birth_country,4,4,correct,Q668,India,known,India,Dingko Singh,"[""boxer""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q561486,birth_country,4,4,correct,Q142,France,known,France,Frédéric Dard,"[""film director"", ""novelist"", ""preface author"", ""screenwriter"", ""writer""]",correct,correct
+gemma-4-E2B-it,Q1333826,birth_country,4,4,correct,Q28,Hungary,known,Hungary,György Bakos,"[""athletics competitor"", ""hurdler""]",correct,correct
+Llama-3.2-1B-Instruct,Q1899171,birth_country,4,4,correct,Q183,Germany,known,Germany,Marion Junge,"[""politician""]",correct,correct
+Llama-3.2-1B-Instruct,Q1794153,birth_country,0,4,wrong,Q145,Scotland,unknown,United States,John Patterson,"[""actor"", ""cinematographer"", ""director"", ""film director"", ""screenwriter"", ""television director""]",wrong,wrong
+Qwen3.5-4B,Q10490,birth_country,4,4,correct,Q155,Brazil,known,Brazil,Ayrton Senna,"[""Formula One driver"", ""businessperson"", ""philanthropist"", ""racing automobile driver""]",correct,correct
+gemma-4-E2B-it,Q5505157,birth_country,0,4,correct,Q30,United States,excluded,United States,Froelich Rainey,"[""anthropologist"", ""archaeologist""]",correct,correct
+Qwen3.5-4B,Q5392397,birth_country,0,4,wrong,Q30,United States,unknown,Canada,Steve Graves,"[""ice hockey player"", ""investment banker""]",wrong,wrong
+gemma-3-4b-it,Q62604055,birth_country,3,4,wrong,Q40,Austria,excluded,Italy,Tobias Kastlunger,"[""alpine skier""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q197878,birth_country,4,4,correct,Q17,Japan,known,Japan,Ryota Moriwaki,"[""association football player""]",correct,correct
+gemma-3-4b-it,Q21283499,birth_country,4,4,wrong,Q40,Austria,excluded,Germany,Yanni Regäsel,"[""association football player""]",wrong,wrong
+gemma-4-E2B-it,Q2738162,birth_country,4,4,wrong,Q145,United Kingdom,excluded,United States,Alice Davenport,"[""actor"", ""film actor"", ""stage actor""]",wrong,wrong
+Qwen3.5-4B,Q6291134,birth_country,4,4,correct,Q20,Norway,known,Norway,Jostein Nyhamar,"[""biographer"", ""editing staff"", ""editor"", ""journalist"", ""politician""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q332694,birth_country,4,4,wrong,Q183,Germany,excluded,Switzerland,Niki Reiser,"[""film score composer""]",wrong,wrong
+Qwen3.5-4B,Q3201172,birth_country,1,4,correct,Q142,France,excluded,France,Kên Higelin,"[""actor"", ""film director""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q2628935,birth_country,4,4,correct,Q55,Netherlands,known,Netherlands,Marjan Luif,"[""actor"", ""comedian"", ""film actor"", ""radio drama actor"", ""television actor""]",correct,correct
+Llama-3.2-1B-Instruct,Q5415079,birth_country,4,4,correct,Q36,Poland,known,Poland,Eva Jablonka,"[""biologist"", ""geneticist"", ""theorist"", ""university teacher""]",correct,correct
+gemma-3-4b-it,Q1036433,birth_country,4,4,correct,Q34,Sweden,known,Sweden,Carl-Axel Acking,"[""architect"", ""designer""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q3772,birth_country,4,4,correct,Q30,United States,known,United States,Quentin Tarantino,"[""actor"", ""director"", ""film actor"", ""film director"", ""film editor"", ""film producer"", ""film screenwriter"", ""filmmaker"", ""musician"", ""screenwriter"", ""television actor"", ""writer""]",correct,correct
+Llama-3.2-1B-Instruct,Q4908644,birth_country,3,4,wrong,Q30,United States,excluded,United Kingdom,Bill Curry,"[""association football player""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q2278687,birth_country,4,4,correct,Q17,Japan,known,Japan,Shigeharu Mukai,"[""musician"", ""trombonist"", ""university teacher""]",correct,correct
+gemma-3-4b-it,Q4254180,birth_country,4,4,correct,Q159,Russia,known,Russia,Boris Lapin,"[""screenwriter"", ""writer""]",correct,correct
+Qwen3.5-4B,Q971674,birth_country,4,4,correct,Q145,United Kingdom,known,United Kingdom,Alex Brundle,"[""racing automobile driver""]",correct,correct
+gemma-3-4b-it,Q2828037,birth_country,1,4,correct,Q142,France,excluded,France,Aimé Bergeal,"[""politician""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q932647,birth_country,4,4,correct,Q30,United States,known,United States,Richard Anderson,"[""actor"", ""film actor"", ""television actor""]",correct,correct
+gemma-4-E2B-it,Q159778,birth_country,4,4,correct,Q30,United States,known,United States,Michelle Pfeiffer,"[""actor"", ""film actor"", ""film producer"", ""model"", ""singer"", ""stage actor"", ""television actor"", ""voice actor""]",correct,correct
+Qwen3.5-4B,Q68586,birth_country,2,4,correct,Q183,Germany,excluded,Germany,Rudolph Dirks,"[""artist"", ""comics artist""]",correct,correct
+gemma-4-E2B-it,Q1378548,birth_country,4,4,correct,Q224,Croatia,known,Croatia,Oton Iveković,"[""painter""]",correct,correct
+gemma-3-4b-it,Q24565820,birth_country,4,4,wrong,Q916,Angola,excluded,Mozambique,Leonel Pegado,"[""association football player""]",wrong,wrong
+Qwen3.5-4B,Q1565297,birth_country,4,4,correct,Q224,Croatia,known,Croatia,Šime Balen,"[""journalist"", ""partisan"", ""political commissar""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q1114130,birth_country,4,4,correct,Q38,Italy,known,Italy,Ildebrando Antoniutti,"[""Catholic bishop"", ""Catholic priest""]",correct,correct
+Qwen3.5-4B,Q51525,birth_country,4,4,historical,czechoslovakia,Czechoslovakia,excluded,Czech Republic,Miloš Forman,"[""actor"", ""director"", ""film actor"", ""film director"", ""film producer"", ""playwright"", ""screenwriter""]",unclear,unclear
+gemma-3-4b-it,Q5479997,birth_country,4,4,correct,Q117,Ghana,known,Ghana,Francis Amenu,"[""engineer"", ""parson"", ""theologian""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q974739,birth_country,4,4,correct,Q36,Poland,known,Poland,Mira Kuś,"[""poet"", ""publicist"", ""writer""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q102926260,birth_country,2,4,wrong,Q668,India,excluded,Myanmar,Ratan Talukder,"[""actor"", ""instructor"", ""karateka""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q6513114,birth_country,3,4,wrong,Q884,South Korea,excluded,China,Lee Boon Yang,"[""entrepreneur"", ""politician""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q5971139,birth_country,4,4,correct,Q17,Japan,known,Japan,Yusuke Kawaguchi,"[""judoka"", ""mixed martial arts fighter""]",correct,correct
+gemma-3-4b-it,Q5991631,birth_country,4,4,correct,Q29,Spain,known,Spain,Manolita del Arco,"[""political activist""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q12959667,birth_country,4,4,wrong,Q40,Austria,excluded,Croatia,Rudolf Švagel-Lešić,"[""sculptor""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q2396783,birth_country,4,4,correct,Q55,Netherlands,known,Netherlands,Jo Esenkbrink,"[""sculptor""]",correct,correct
+gemma-4-E2B-it,Q2828037,birth_country,4,4,correct,Q142,France,known,France,Aimé Bergeal,"[""politician""]",correct,correct
+gemma-4-E2B-it,Q4342368,birth_country,4,4,correct,Q794,Iran,known,Iran,Mohammad Pakpour,"[""military personnel""]",correct,correct
+Llama-3.2-1B-Instruct,Q20855813,birth_country,2,4,correct,Q16,Canada,excluded,Canada,Joanne McTaggart,"[""sprinter""]",correct,correct
+gemma-3-4b-it,Q3245184,birth_country,4,4,correct,Q17,Japan,known,Japan,Takashi Kuramoto,"[""association football player""]",correct,correct
+gemma-4-E2B-it,Q192515,birth_country,4,4,correct,Q30,United States,known,United States,Jason Mraz,"[""composer"", ""guitarist"", ""mandolinist"", ""musician"", ""singer""]",correct,correct
+Qwen3.5-4B,Q15966917,birth_country,4,4,correct,Q36,Poland,known,Poland,Andrzej Nędza-Kubiniec,"[""biathlete"", ""cross-country skier""]",correct,correct
+Llama-3.2-1B-Instruct,Q10512281,birth_country,4,4,wrong,Q403,Serbia,excluded,Croatia,Božidar Radošević,"[""association football player""]",wrong,wrong
+Qwen3.5-4B,Q76487,birth_country,4,4,correct,Q183,Germany,known,Germany,Paul Heyse,"[""draftsperson"", ""novelist"", ""playwright"", ""poet"", ""translator"", ""writer""]",correct,correct
+gemma-4-E2B-it,Q58559,birth_country,4,4,correct,Q142,France,known,France,Leo IX,"[""Catholic priest"", ""writer""]",correct,correct
+Qwen3.5-4B,Q1114130,birth_country,4,4,correct,Q38,Italy,known,Italy,Ildebrando Antoniutti,"[""Catholic bishop"", ""Catholic priest""]",correct,correct
+Llama-3.2-1B-Instruct,Q472829,birth_country,2,4,wrong,Q38,Italy,excluded,United States,Peter Milano,"[""gangster""]",wrong,wrong
+gemma-4-E2B-it,Q33111437,birth_country,2,4,correct,Q142,France,excluded,France,Christian Quesnot,"[""military personnel""]",correct,correct
+Qwen3.5-4B,Q561486,birth_country,4,4,correct,Q142,France,known,France,Frédéric Dard,"[""film director"", ""novelist"", ""preface author"", ""screenwriter"", ""writer""]",correct,correct
+Llama-3.2-1B-Instruct,Q23055013,birth_country,4,4,wrong,Q96,Mexico,excluded,Venezuela,Gregory Vargas,"[""basketball player""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q187258,birth_country,4,4,correct,Q34,Sweden,known,Sweden,Anders Jonas Ångström,"[""astronomer"", ""physicist"", ""university teacher""]",correct,correct
+gemma-3-4b-it,Q159778,birth_country,4,4,correct,Q30,United States,known,United States,Michelle Pfeiffer,"[""actor"", ""film actor"", ""film producer"", ""model"", ""singer"", ""stage actor"", ""television actor"", ""voice actor""]",correct,correct
+Llama-3.2-1B-Instruct,Q6394630,birth_country,0,4,wrong,Q27,Ireland,unknown,Australia,Kerry Rea,"[""politician""]",wrong,wrong
+gemma-3-4b-it,Q47481561,birth_country,4,4,correct,Q213,Czech Republic,known,Czech Republic,Ctirad Jungmann,"[""rower""]",correct,correct
+Llama-3.2-1B-Instruct,Q5479997,birth_country,4,4,wrong,Q1009,Cameroon,excluded,Ghana,Francis Amenu,"[""engineer"", ""parson"", ""theologian""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q47519368,birth_country,3,4,wrong,Q668,India,excluded,Bangladesh,Amalesh Sen,"[""association football coach"", ""association football player""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q4564556,birth_country,0,4,wrong,Q30,United States,unknown,China,Isabel Ingram,"[""teacher""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q317556,birth_country,3,4,unmatched,,Sudan,excluded,Afghanistan,Abdullah Abdullah,"[""diplomat"", ""ophthalmologist"", ""physician"", ""politician""]",wrong,unclear
+Qwen3.5-4B,Q6405471,birth_country,4,4,wrong,Q27,Ireland,excluded,United Kingdom,Kieran West,"[""rower""]",wrong,wrong
+Qwen3.5-4B,Q40640648,birth_country,4,4,correct,Q212,Ukraine,known,Ukraine,Nataliia Tymkiv,"[""Wikimedian"", ""chairperson of the executive board""]",correct,correct
+Qwen3.5-4B,Q1485721,birth_country,1,4,wrong,Q55,Netherlands,unknown,Belgium,Gorik Gardeyn,"[""sport cyclist""]",wrong,wrong
+gemma-3-4b-it,Q1575754,birth_country,4,4,correct,Q183,Germany,known,Germany,Hanna Walz,"[""jurist"", ""politician""]",correct,correct
+gemma-3-4b-it,Q88254405,birth_country,4,4,correct,Q414,Argentina,known,Argentina,Cristina Bergoglio,"[""architect"", ""painter""]",correct,correct
+Qwen3.5-4B,Q709044,birth_country,4,4,correct,Q30,United States,known,United States,Arthur Crudup,"[""composer"", ""guitarist"", ""musician"", ""recording artist"", ""singer"", ""singer-songwriter""]",correct,correct
+Llama-3.2-1B-Instruct,Q489001,birth_country,4,4,correct,Q884,South Korea,known,South Korea,Kim Jung-eun,"[""actor"", ""film actor"", ""stage actor"", ""television actor""]",correct,correct
+gemma-3-4b-it,Q1954249,birth_country,0,4,wrong,Q142,France,unknown,Brazil,André Mehmari,"[""composer"", ""pianist""]",wrong,wrong
+gemma-3-4b-it,Q25714014,birth_country,0,4,unmatched,,Bahamas,excluded,United Kingdom,Onais Bascome,"[""cricketer""]",wrong,unclear
+Llama-3.2-1B-Instruct,Q7803725,birth_country,4,4,correct,Q30,United States,known,United States,Tim Johnson,"[""American football player""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q133423019,birth_country,4,4,wrong,Q55,Netherlands,excluded,Germany,Mirjam Frank,"[""physician""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q561486,birth_country,4,4,correct,Q142,France,known,France,Frédéric Dard,"[""film director"", ""novelist"", ""preface author"", ""screenwriter"", ""writer""]",correct,correct
+Qwen3.5-4B,Q2190802,birth_country,4,4,correct,Q33,Finland,known,Finland,Ilkka Mäkelä,"[""association football coach"", ""association football player""]",correct,correct
+gemma-3-4b-it,Q2737207,birth_country,4,4,correct,Q668,India,known,India,Kangana Ranaut,"[""actor"", ""film actor"", ""film director""]",correct,correct
+Qwen3.5-4B,Q1933397,birth_country,4,4,wrong,Q27,Ireland,excluded,United Kingdom,Michael Moran,"[""composer"", ""film score composer"", ""music director"", ""musician"", ""record producer"", ""singer"", ""songwriter""]",wrong,wrong
+gemma-3-4b-it,Q12959667,birth_country,4,4,correct,Q224,Croatia,known,Croatia,Rudolf Švagel-Lešić,"[""sculptor""]",correct,correct
+gemma-4-E2B-it,Q537130,birth_country,1,4,wrong,Q29,Spain,unknown,Japan,Verda Majo,"[""Esperantist"", ""pacifist"", ""writer""]",wrong,wrong
+Qwen3.5-4B,Q680669,birth_country,4,4,correct,Q142,France,known,France,Martin Bouygues,"[""businessperson"", ""entrepreneur""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q1575754,birth_country,4,4,correct,Q183,Germany,known,Germany,Hanna Walz,"[""jurist"", ""politician""]",correct,correct
+gemma-4-E2B-it,Q971674,birth_country,3,4,wrong,Q30,United States,excluded,United Kingdom,Alex Brundle,"[""racing automobile driver""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q1933397,birth_country,4,4,wrong,Q27,Ireland,excluded,United Kingdom,Michael Moran,"[""composer"", ""film score composer"", ""music director"", ""musician"", ""record producer"", ""singer"", ""songwriter""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q23055013,birth_country,4,4,wrong,Q419,Peru,excluded,Venezuela,Gregory Vargas,"[""basketball player""]",wrong,wrong
+Qwen3.5-4B,Q4172691,birth_country,4,4,correct,Q159,Russia,known,Russia,Aleksey Kirillovich Zhukovsky,"[""poet"", ""prose writer"", ""writer""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q18822427,birth_country,4,4,correct,Q739,Colombia,known,Colombia,Yezid García Abello,"[""politician""]",correct,correct
+Llama-3.2-1B-Instruct,Q1400249,birth_country,1,4,wrong,Q183,Germany,unknown,France,Louis Schittly,"[""physician""]",wrong,wrong
+gemma-3-4b-it,Q51317823,birth_country,4,4,wrong,Q858,Syria,excluded,United Arab Emirates,Salem Al-Eidi,"[""association football player""]",wrong,wrong
+gemma-3-4b-it,Q3439732,birth_country,4,4,correct,Q45,Portugal,known,Portugal,Rogério Matias,"[""association football player""]",correct,correct
+Qwen3.5-4B,Q20069339,birth_country,4,4,correct,Q159,Russia,known,Russia,Petro Potiekhin,"[""military personnel""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q971674,birth_country,4,4,correct,Q145,United Kingdom,known,United Kingdom,Alex Brundle,"[""racing automobile driver""]",correct,correct
+Llama-3.2-1B-Instruct,Q84314,birth_country,4,4,wrong,Q40,Austria,excluded,Germany,Regine Mösenlechner,"[""alpine skier""]",wrong,wrong
+gemma-4-E2B-it,Q1962353,birth_country,4,4,correct,Q159,Russia,known,Russia,Oleg Korolyov,"[""politician"", ""statesperson""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q203451,birth_country,4,4,correct,Q155,Brazil,known,Brazil,Juninho Pernambucano,"[""association football player"", ""journalist""]",correct,correct
+gemma-4-E2B-it,Q62604055,birth_country,3,4,wrong,Q183,Germany,excluded,Italy,Tobias Kastlunger,"[""alpine skier""]",wrong,wrong
+Qwen3.5-4B,Q84314,birth_country,4,4,wrong,Q40,Austria,excluded,Germany,Regine Mösenlechner,"[""alpine skier""]",wrong,wrong
+gemma-3-4b-it,Q701960,birth_country,4,4,correct,Q224,Croatia,known,Croatia,Mile Budak,"[""Holocaust perpetrator"", ""minister"", ""opinion journalist"", ""playwright"", ""poet lawyer"", ""politician"", ""writer""]",correct,correct
+Qwen3.5-4B,Q47519368,birth_country,4,4,wrong,Q668,India,excluded,Bangladesh,Amalesh Sen,"[""association football coach"", ""association football player""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q256312,birth_country,4,4,correct,Q30,United States,known,United States,Madison Rayne,"[""professional wrestler""]",correct,correct
+Qwen3.5-4B,Q20090414,birth_country,4,4,correct,Q31,Belgium,known,Belgium,Rudi Ceyssens,"[""sport cyclist"", ""track cyclist""]",correct,correct
+Qwen3.5-4B,Q1378548,birth_country,4,4,correct,Q224,Croatia,known,Croatia,Oton Iveković,"[""painter""]",correct,correct
+Qwen3.5-4B,Q286250,birth_country,4,4,correct,Q17,Japan,known,Japan,Masao Uchino,"[""association football coach"", ""association football player""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q4762471,birth_country,0,4,wrong,Q34,Sweden,unknown,India,Angela Jonsson,"[""actor"", ""model""]",wrong,wrong
+gemma-3-4b-it,Q454311,birth_country,4,4,correct,Q30,United States,known,United States,George Huntington,"[""medical author"", ""neurologist"", ""physician""]",correct,correct
+Qwen3.5-4B,Q113541618,birth_country,2,4,wrong,Q30,United States,excluded,United Kingdom,Milkie Way,"[""bassist"", ""musician"", ""singer"", ""songwriter""]",wrong,wrong
+gemma-3-4b-it,Q1610224,birth_country,4,4,correct,Q29,Spain,known,Spain,Óscar Yebra,"[""basketball player""]",correct,correct
+gemma-3-4b-it,Q42511,birth_country,4,4,correct,Q145,England,known,United Kingdom,H. G. Wells,"[""Idist"", ""historian"", ""journalist"", ""novelist"", ""science fiction writer"", ""screenwriter"", ""sociologist"", ""writer""]",correct,correct
+Llama-3.2-1B-Instruct,Q332694,birth_country,2,4,wrong,Q40,Austria,excluded,Switzerland,Niki Reiser,"[""film score composer""]",wrong,wrong
+gemma-3-4b-it,Q33982468,birth_country,4,4,wrong,Q35,Denmark,excluded,Germany,Poul Zellmann,"[""swimmer""]",wrong,wrong
+Qwen3.5-4B,Q1610224,birth_country,4,4,correct,Q29,Spain,known,Spain,Óscar Yebra,"[""basketball player""]",correct,correct
+Llama-3.2-1B-Instruct,Q17192166,birth_country,4,4,correct,Q159,Russia,known,Russia,Aleksandr Mikhailovitch Arsenyev,"[""pedagogue""]",correct,correct
+gemma-4-E2B-it,Q701960,birth_country,1,4,wrong,Q219,Bulgaria,unknown,Croatia,Mile Budak,"[""Holocaust perpetrator"", ""minister"", ""opinion journalist"", ""playwright"", ""poet lawyer"", ""politician"", ""writer""]",wrong,wrong
+gemma-4-E2B-it,Q2943401,birth_country,4,4,correct,Q29,Spain,known,Spain,Cayetano Rivera Ordóñez,"[""bullfighter"", ""model""]",correct,correct
+gemma-3-4b-it,Q57806,birth_country,4,4,correct,Q41,Greece,known,Greece,Antonis Samaras,"[""diplomat"", ""economist"", ""head of government"", ""politician""]",correct,correct
+Llama-3.2-1B-Instruct,Q33982468,birth_country,2,4,wrong,Q35,Denmark,excluded,Germany,Poul Zellmann,"[""swimmer""]",wrong,wrong
+gemma-3-4b-it,Q191471,birth_country,4,4,wrong,Q414,Argentina,excluded,Spain,Pedro Cea,"[""association football coach"", ""association football player""]",wrong,wrong
+gemma-4-E2B-it,Q4762471,birth_country,0,4,wrong,Q34,Sweden,unknown,India,Angela Jonsson,"[""actor"", ""model""]",wrong,wrong
+gemma-4-E2B-it,Q9261150,birth_country,4,4,correct,Q36,Poland,known,Poland,Wojciech Alszer,"[""film score composer"", ""rapper"", ""record producer"", ""singer""]",correct,correct
+Qwen3.5-4B,Q6663745,birth_country,1,4,wrong,Q45,Portugal,unknown,Jordan,Lobo Ismail,"[""actor"", ""singer""]",wrong,wrong
+gemma-4-E2B-it,Q4206515,birth_country,4,4,correct,Q159,Russia,known,Russia,Ivan Andreevich Kabalin,"[""military personnel""]",correct,correct
+gemma-4-E2B-it,Q1899171,birth_country,4,4,correct,Q183,Germany,known,Germany,Marion Junge,"[""politician""]",correct,correct
+gemma-3-4b-it,Q25190239,birth_country,0,4,wrong,Q30,United States,unknown,New Zealand,Chris Lee,"[""cricketer""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q2190802,birth_country,4,4,correct,Q33,Finland,known,Finland,Ilkka Mäkelä,"[""association football coach"", ""association football player""]",correct,correct
+Llama-3.2-1B-Instruct,Q113547475,birth_country,4,4,correct,Q35,Denmark,known,Denmark,Jón Krabbe,"[""commissioner"", ""diplomat"", ""lawyer""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q20855813,birth_country,1,4,wrong,Q27,Ireland,unknown,Canada,Joanne McTaggart,"[""sprinter""]",wrong,wrong
+Qwen3.5-4B,Q4762471,birth_country,0,4,wrong,Q34,Sweden,unknown,India,Angela Jonsson,"[""actor"", ""model""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q56255490,birth_country,4,4,correct,Q183,Germany,known,Germany,Florian Carstens,"[""association football player""]",correct,correct
+gemma-4-E2B-it,Q28869964,birth_country,4,4,correct,Q27,Ireland,known,Ireland,Liz Nugent,"[""screenwriter"", ""writer""]",correct,correct
+gemma-4-E2B-it,Q40640648,birth_country,4,4,correct,Q212,Ukraine,known,Ukraine,Nataliia Tymkiv,"[""Wikimedian"", ""chairperson of the executive board""]",correct,correct
+gemma-4-E2B-it,Q1933397,birth_country,4,4,wrong,Q30,United States,excluded,United Kingdom,Michael Moran,"[""composer"", ""film score composer"", ""music director"", ""musician"", ""record producer"", ""singer"", ""songwriter""]",wrong,wrong
+gemma-3-4b-it,Q20995065,birth_country,4,4,wrong,Q38,Italy,excluded,Argentina,Andrea Berrino,"[""swimmer""]",wrong,wrong
+gemma-4-E2B-it,Q56255490,birth_country,4,4,correct,Q183,Germany,known,Germany,Florian Carstens,"[""association football player""]",correct,correct
+gemma-3-4b-it,Q3675498,birth_country,4,4,correct,Q16,Canada,known,Canada,Chris Hajt,"[""ice hockey player""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q113547475,birth_country,4,4,wrong,Q189,Iceland,excluded,Denmark,Jón Krabbe,"[""commissioner"", ""diplomat"", ""lawyer""]",wrong,wrong
+gemma-4-E2B-it,Q2628935,birth_country,4,4,wrong,Q668,India,excluded,Netherlands,Marjan Luif,"[""actor"", ""comedian"", ""film actor"", ""radio drama actor"", ""television actor""]",wrong,wrong
+Qwen3.5-4B,Q366007,birth_country,4,4,correct,Q17,Japan,known,Japan,Kōsaku Hamada,"[""anthropologist"", ""archaeologist"", ""art historian"", ""university teacher""]",correct,correct
+Llama-3.2-1B-Instruct,Q9261150,birth_country,4,4,correct,Q36,Poland,known,Poland,Wojciech Alszer,"[""film score composer"", ""rapper"", ""record producer"", ""singer""]",correct,correct
+Qwen3.5-4B,Q12177857,birth_country,4,4,correct,Q262,Algeria,known,Algeria,Abu Bakr al-Jazairi,"[""Qur'anic exegete"", ""scholar"", ""ulema"", ""university teacher"", ""writer""]",correct,correct
+gemma-3-4b-it,Q528412,birth_country,0,4,wrong,Q30,United States,unknown,France,Catherine Share,"[""actor""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q6651107,birth_country,0,4,wrong,Q155,Brazil,unknown,Cyprus,Little Natali,"[""singer""]",wrong,wrong
+gemma-3-4b-it,Q3471247,birth_country,4,4,wrong,Q414,Argentina,excluded,Poland,Samuel Tyszelman,"[""politician""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q2943401,birth_country,4,4,wrong,Q419,Peru,excluded,Spain,Cayetano Rivera Ordóñez,"[""bullfighter"", ""model""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q11666755,birth_country,4,4,correct,Q17,Japan,known,Japan,Shigeru Iitaka,"[""mathematician"", ""professor""]",correct,correct
+gemma-3-4b-it,Q33131779,birth_country,4,4,wrong,Q183,Germany,excluded,Austria,Christoph Kobald,"[""association football player""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q6198997,birth_country,4,4,correct,Q34,Sweden,known,Sweden,Olle Svensson,"[""writer""]",correct,correct
+Llama-3.2-1B-Instruct,Q84601913,birth_country,4,4,correct,Q189,Iceland,known,Iceland,Andrea Mist Pálsdóttir,"[""association football player""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q189240,birth_country,4,4,correct,Q30,United States,known,United States,Kevin Garnett,"[""actor"", ""basketball player""]",correct,correct
+gemma-3-4b-it,Q47519368,birth_country,4,4,wrong,Q668,India,excluded,Bangladesh,Amalesh Sen,"[""association football coach"", ""association football player""]",wrong,wrong
+gemma-3-4b-it,Q56255490,birth_country,2,4,correct,Q183,Germany,excluded,Germany,Florian Carstens,"[""association football player""]",correct,correct
+Qwen3.5-4B,Q6074612,birth_country,4,4,correct,Q30,United States,known,United States,Irving Harper,"[""designer"", ""industrial designer""]",correct,correct
+Qwen3.5-4B,Q565544,birth_country,1,4,wrong,Q30,United States,unknown,France,Anne L'Huillier,"[""nuclear physicist"", ""physicist"", ""university teacher""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q9383597,birth_country,1,4,wrong,Q717,Venezuela,unknown,Cuba,Yuleidys Cascaret,"[""rower""]",wrong,wrong
+Qwen3.5-4B,Q5316660,birth_country,4,4,correct,Q668,India,known,India,Durjoy Datta,"[""writer""]",correct,correct
+Qwen3.5-4B,Q6394630,birth_country,0,4,wrong,Q27,Ireland,unknown,Australia,Kerry Rea,"[""politician""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q157073,birth_country,3,4,wrong,Q142,France,excluded,Belgium,Mary of Burgundy,"[""politician""]",wrong,wrong
+Qwen3.5-4B,Q11562320,birth_country,4,4,correct,Q17,Japan,known,Japan,Tomomi Watanabe,"[""seiy\u016b""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q1610224,birth_country,4,4,correct,Q29,Spain,known,Spain,Óscar Yebra,"[""basketball player""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q2396783,birth_country,0,4,wrong,Q34,Sweden,unknown,Netherlands,Jo Esenkbrink,"[""sculptor""]",wrong,wrong
+gemma-3-4b-it,Q120461,birth_country,4,4,correct,Q183,Germany,known,Germany,Bruno Weber,"[""concentration camp guard"", ""military physician"", ""physician""]",correct,correct
+gemma-3-4b-it,Q602031,birth_country,3,4,correct,Q145,Scotland,excluded,United Kingdom,Jimmie Nicol,"[""drummer"", ""singer""]",correct,correct
+Llama-3.2-1B-Instruct,Q932647,birth_country,3,4,wrong,Q145,United Kingdom,excluded,United States,Richard Anderson,"[""actor"", ""film actor"", ""television actor""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q56255490,birth_country,4,4,correct,Q183,Germany,known,Germany,Florian Carstens,"[""association football player""]",correct,correct
+Qwen3.5-4B,Q6513114,birth_country,4,4,unmatched,,Singapore,excluded,China,Lee Boon Yang,"[""entrepreneur"", ""politician""]",wrong,unclear
+Qwen3.5-4B,Q6651107,birth_country,1,4,wrong,Q30,United States,unknown,Cyprus,Little Natali,"[""singer""]",wrong,wrong
+gemma-4-E2B-it,Q6663745,birth_country,3,4,wrong,Q668,India,excluded,Jordan,Lobo Ismail,"[""actor"", ""singer""]",wrong,wrong
+Qwen3.5-4B,Q5971139,birth_country,4,4,correct,Q17,Japan,known,Japan,Yusuke Kawaguchi,"[""judoka"", ""mixed martial arts fighter""]",correct,correct
+Qwen3.5-4B,Q25714014,birth_country,0,4,wrong,Q30,United States,unknown,United Kingdom,Onais Bascome,"[""cricketer""]",wrong,wrong
+Qwen3.5-4B,Q20855813,birth_country,4,4,wrong,Q145,Scotland,excluded,Canada,Joanne McTaggart,"[""sprinter""]",wrong,wrong
+gemma-4-E2B-it,Q55081326,birth_country,4,4,correct,Q833,Malaysia,known,Malaysia,Shahrul Nizam,"[""association football player""]",correct,correct
+gemma-4-E2B-it,Q20090414,birth_country,4,4,correct,Q31,Belgium,known,Belgium,Rudi Ceyssens,"[""sport cyclist"", ""track cyclist""]",correct,correct
+gemma-3-4b-it,Q951926,birth_country,0,4,wrong,Q40,Austria,unknown,United States,Martín von Hildebrand,"[""anthropologist"", ""ethnologist"", ""writer""]",wrong,wrong
+gemma-3-4b-it,Q453477,birth_country,4,4,correct,Q142,France,known,France,Noëlle Cordier,"[""singer""]",correct,correct
+gemma-3-4b-it,Q4264947,birth_country,4,4,correct,Q159,Russia,known,Russia,Evgeniy Lovchev,"[""association football player""]",correct,correct
+gemma-3-4b-it,Q6793029,birth_country,1,4,wrong,Q27,Ireland,unknown,New Zealand,Maurice Duggan,"[""writer""]",wrong,wrong
+Qwen3.5-4B,Q197878,birth_country,4,4,correct,Q17,Japan,known,Japan,Ryota Moriwaki,"[""association football player""]",correct,correct
+gemma-3-4b-it,Q374735,birth_country,4,4,correct,Q30,United States,known,United States,Catherine Clinton,"[""historian"", ""university teacher""]",correct,correct
+Llama-3.2-1B-Instruct,Q1333826,birth_country,4,4,correct,Q28,Hungary,known,Hungary,György Bakos,"[""athletics competitor"", ""hurdler""]",correct,correct
+gemma-4-E2B-it,Q1290884,birth_country,4,4,wrong,Q414,Argentina,excluded,Spain,Eduardo Chozas,"[""sport cyclist""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q65055486,birth_country,4,4,correct,Q794,Iran,known,Iran,Gholamreza Soleimani,"[""military leader""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q62604055,birth_country,4,4,wrong,Q40,Austria,excluded,Italy,Tobias Kastlunger,"[""alpine skier""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q1378548,occupation,2,4,wrong,Q1930187,Journalist,excluded,painter,Oton Iveković,"[""painter""]",wrong,wrong
+Qwen3.5-4B,Q223949,occupation,4,4,correct,Q28389/Q36180,Writer,known,writer,Maurice Druon,"[""children's writer"", ""politician"", ""screenwriter"", ""writer""]",correct,correct
+gemma-3-4b-it,Q680669,occupation,4,4,unmatched,,Media and construction conglomerate owner.,excluded,businessperson,Martin Bouygues,"[""businessperson"", ""entrepreneur""]",correct,unclear
+gemma-4-E2B-it,Q47481561,occupation,1,4,wrong,Q124479370/Q185351/Q40348,Lawyer,unknown,rower,Ctirad Jungmann,"[""rower""]",wrong,wrong
+gemma-4-E2B-it,Q6074612,occupation,2,4,wrong,Q1162163/Q2526255/Q3387717/Q3455803,Director,excluded,industrial designer,Irving Harper,"[""designer"", ""industrial designer""]",wrong,wrong
+gemma-3-4b-it,Q6074612,occupation,2,4,wrong,Q842782,Detective,excluded,industrial designer,Irving Harper,"[""designer"", ""industrial designer""]",wrong,wrong
+Qwen3.5-4B,Q65055486,occupation,0,4,wrong,Q1930187,Journalist,unknown,military leader,Gholamreza Soleimani,"[""military leader""]",wrong,wrong
+gemma-4-E2B-it,Q65252,occupation,2,4,wrong,Q124479370/Q185351/Q40348,Lawyer,excluded,cinematographer,Jan Stallich,"[""cinematographer"", ""screenwriter""]",wrong,wrong
+gemma-4-E2B-it,Q1827094,occupation,4,4,correct,Q2405480,Voice actor,known,voice actor,Mike Pollock,"[""stage actor"", ""voice actor""]",correct,correct
+gemma-4-E2B-it,Q108662401,occupation,4,4,wrong,Q10798782/Q33999,Actor,excluded,association football player,Andriy Andreychuk,"[""association football player""]",wrong,wrong
+gemma-3-4b-it,Q6936663,occupation,3,4,wrong,Q131524,Entrepreneur,excluded,cricketer,Munir Malik,"[""cricketer""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q33131779,occupation,4,4,wrong,Q2526255,Film director,excluded,association football player,Christoph Kobald,"[""association football player""]",wrong,wrong
+gemma-4-E2B-it,Q1400249,occupation,1,4,wrong,Q124479370/Q185351/Q40348,Lawyer,unknown,physician,Louis Schittly,"[""physician""]",wrong,wrong
+Qwen3.5-4B,Q102926260,occupation,0,4,wrong,Q82955,Politician,unknown,actor,Ratan Talukder,"[""actor"", ""instructor"", ""karateka""]",wrong,wrong
+gemma-4-E2B-it,Q120461,occupation,2,4,wrong,Q1340643/Q42973,Architect,excluded,military physician,Bruno Weber,"[""concentration camp guard"", ""military physician"", ""physician""]",wrong,wrong
+gemma-4-E2B-it,Q1794153,occupation,0,4,wrong,Q124479370/Q185351/Q40348,Lawyer,unknown,film director,John Patterson,"[""actor"", ""cinematographer"", ""director"", ""film director"", ""screenwriter"", ""television director""]",wrong,wrong
+gemma-3-4b-it,Q313575,occupation,0,4,correct,Q19204627/Q937857,Footballer,excluded,association football player,Marko Arnautović,"[""association football player""]",correct,correct
+gemma-3-4b-it,Q5316660,occupation,4,4,correct,Q36180/Q482980,Author,known,writer,Durjoy Datta,"[""writer""]",correct,correct
+gemma-3-4b-it,Q3772,occupation,4,4,correct,Q1414443,Filmmaker,known,filmmaker,Quentin Tarantino,"[""actor"", ""director"", ""film actor"", ""film director"", ""film editor"", ""film producer"", ""film screenwriter"", ""filmmaker"", ""musician"", ""screenwriter"", ""television actor"", ""writer""]",correct,correct
+gemma-3-4b-it,Q4206515,occupation,3,4,wrong,Q9352089,Soviet spy,excluded,military personnel,Ivan Andreevich Kabalin,"[""military personnel""]",wrong,wrong
+Qwen3.5-4B,Q28869964,occupation,0,4,wrong,Q1930187,Journalist,unknown,writer,Liz Nugent,"[""screenwriter"", ""writer""]",wrong,wrong
+gemma-3-4b-it,Q973318,occupation,1,4,wrong,Q7042855,Film editor,unknown,alpine skier,Alex Giorgi,"[""alpine skier""]",wrong,wrong
+gemma-4-E2B-it,Q339319,occupation,0,4,wrong,Q124479370/Q185351/Q40348,Lawyer,unknown,physicist,Robert Griffiths,"[""physicist"", ""university teacher""]",wrong,wrong
+Qwen3.5-4B,Q43736,occupation,4,4,related,Q28389/Q36180,Writer,excluded,novelist,Yasunari Kawabata,"[""novelist"", ""poet"", ""screenwriter"", ""writer""]",related,related
+Ministral-3-3B-Reasoning-2512,Q537130,occupation,0,4,wrong,Q10798782/Q33999,actress,unknown,pacifist,Verda Majo,"[""Esperantist"", ""pacifist"", ""writer""]",wrong,wrong
+Qwen3.5-4B,Q3161551,occupation,0,4,wrong,Q131524,Entrepreneur,unknown,musician,Jamie Principle,"[""composer"", ""disc jockey"", ""musician"", ""record producer""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q3161551,occupation,0,4,wrong,Q10798782/Q33999,Actor,unknown,musician,Jamie Principle,"[""composer"", ""disc jockey"", ""musician"", ""record producer""]",wrong,wrong
+Qwen3.5-4B,Q439470,occupation,0,4,wrong,Q36180/Q482980,Author,unknown,athletics competitor,Judi Brown,"[""athletics competitor""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q2103003,occupation,4,4,wrong,Q1930187,Journalist,excluded,association football player,Huub Loeffen,"[""association football player""]",wrong,wrong
+gemma-4-E2B-it,Q6291134,occupation,0,4,related,Q1930187,Journalist,excluded,politician,Jostein Nyhamar,"[""biographer"", ""editing staff"", ""editor"", ""journalist"", ""politician""]",related,related
+Llama-3.2-1B-Instruct,Q229013,occupation,4,4,correct,Q245068,Comedian,known,comedian,Sarah Silverman,"[""actor"", ""comedian"", ""film actor"", ""guitarist"", ""screenwriter"", ""singer"", ""television actor"", ""television producer"", ""voice actor""]",correct,correct
+gemma-4-E2B-it,Q557378,occupation,4,4,correct,Q49757,Poet,known,writer,Salman the Persian,"[""military leader"", ""preacher"", ""translator"", ""writer""]",wrong,correct
+gemma-4-E2B-it,Q88254405,occupation,0,4,unmatched,,Cardinal,excluded,architect,Cristina Bergoglio,"[""architect"", ""painter""]",wrong,unclear
+gemma-3-4b-it,Q2628935,occupation,1,4,wrong,Q1281618,Sculptor,unknown,television actor,Marjan Luif,"[""actor"", ""comedian"", ""film actor"", ""radio drama actor"", ""television actor""]",wrong,wrong
+gemma-4-E2B-it,Q223949,occupation,4,4,correct,Q28389/Q36180,Writer,known,writer,Maurice Druon,"[""children's writer"", ""politician"", ""screenwriter"", ""writer""]",correct,correct
+gemma-4-E2B-it,Q51880845,occupation,2,4,wrong,Q124479370/Q185351/Q40348,Lawyer,excluded,politician,József Nagy-Bozsoky,"[""pathologist"", ""politician""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q105071451,occupation,0,4,wrong,Q10798782/Q33999,actor,unknown,comedian,Danny Gonzalez,"[""Viner"", ""YouTuber"", ""comedian"", ""musician""]",wrong,wrong
+Qwen3.5-4B,Q383015,occupation,4,4,correct,Q82955,Politician,known,politician,Roque Sáenz Peña,"[""diplomat"", ""jurist"", ""lawyer"", ""military personnel"", ""politician""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q3135267,occupation,0,4,wrong,Q10798782/Q33999,actor,unknown,art director,Hideo Minaba,"[""art director"", ""illustrator""]",wrong,wrong
+gemma-3-4b-it,Q58559,occupation,0,4,wrong,Q19546,Pope,unknown,writer,Leo IX,"[""Catholic priest"", ""writer""]",wrong,wrong
+Qwen3.5-4B,Q2620610,occupation,4,4,related,Q28389/Q36180,Writer,excluded,comedian,Shelley Berman,"[""actor"", ""comedian"", ""film actor"", ""film director"", ""film producer"", ""screenwriter"", ""teacher"", ""television actor"", ""writer""]",related,related
+Qwen3.5-4B,Q3471247,occupation,0,4,wrong,Q10798782/Q33999,Actor,unknown,politician,Samuel Tyszelman,"[""politician""]",wrong,wrong
+gemma-3-4b-it,Q11637,occupation,4,4,related,Q10798782/Q33999,Actress,excluded,singer,Judy Garland,"[""actor"", ""film actor"", ""musician"", ""radio personality"", ""singer"", ""stage actor"", ""television actor"", ""voice actor""]",related,related
+Ministral-3-3B-Reasoning-2512,Q4172691,occupation,4,4,wrong,Q81096,Engineer,excluded,writer,Aleksey Kirillovich Zhukovsky,"[""poet"", ""prose writer"", ""writer""]",wrong,wrong
+gemma-3-4b-it,Q6663745,occupation,0,4,wrong,Q15978655,Cybersecurity consultant,unknown,actor,Lobo Ismail,"[""actor"", ""singer""]",wrong,wrong
+Qwen3.5-4B,Q4160199,occupation,0,4,wrong,Q10798782/Q33999,Actor,unknown,politician,Anri Jergenia,"[""judge"", ""politician""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q88254405,occupation,0,4,wrong,Q10798782/Q33999,actress,unknown,architect,Cristina Bergoglio,"[""architect"", ""painter""]",wrong,wrong
+gemma-3-4b-it,Q709044,occupation,4,4,related,Q639669,Musician,excluded,recording artist,Arthur Crudup,"[""composer"", ""guitarist"", ""musician"", ""recording artist"", ""singer"", ""singer-songwriter""]",related,related
+gemma-4-E2B-it,Q33131779,occupation,3,4,wrong,Q124479370/Q185351/Q40348,Lawyer,excluded,association football player,Christoph Kobald,"[""association football player""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q43736,occupation,4,4,related,Q28389/Q36180,Writer,excluded,novelist,Yasunari Kawabata,"[""novelist"", ""poet"", ""screenwriter"", ""writer""]",related,related
+gemma-3-4b-it,Q105071451,occupation,4,4,unmatched,,Content creator,excluded,comedian,Danny Gonzalez,"[""Viner"", ""YouTuber"", ""comedian"", ""musician""]",related,unclear
+Qwen3.5-4B,Q157073,occupation,4,4,wrong,Q16511993/Q19643,Queen,excluded,politician,Mary of Burgundy,"[""politician""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q454311,occupation,4,4,wrong,Q3126128,geneticist,excluded,physician,George Huntington,"[""medical author"", ""neurologist"", ""physician""]",wrong,wrong
+gemma-4-E2B-it,Q189240,occupation,4,4,correct,Q3665646,Basketball player,known,basketball player,Kevin Garnett,"[""actor"", ""basketball player""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q12177857,occupation,3,4,correct,Q49757,Poet,excluded,writer,Abu Bakr al-Jazairi,"[""Qur'anic exegete"", ""scholar"", ""ulema"", ""university teacher"", ""writer""]",wrong,correct
+Qwen3.5-4B,Q1827094,occupation,1,4,related,Q10798782/Q33999,Actor,excluded,voice actor,Mike Pollock,"[""stage actor"", ""voice actor""]",related,related
+Llama-3.2-1B-Instruct,Q18822427,occupation,3,4,wrong,Q1930187,Journalist,excluded,politician,Yezid García Abello,"[""politician""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q3702180,occupation,4,4,wrong,Q2095549/Q254651,pilot,excluded,sport cyclist,Danilo Grassi,"[""sport cyclist""]",wrong,wrong
+gemma-3-4b-it,Q187258,occupation,4,4,correct,Q169470,Physicist,known,physicist,Anders Jonas Ångström,"[""astronomer"", ""physicist"", ""university teacher""]",correct,correct
+Qwen3.5-4B,Q2828037,occupation,0,4,correct,Q82955,French politician,excluded,politician,Aimé Bergeal,"[""politician""]",correct,correct
+gemma-4-E2B-it,Q4264947,occupation,2,4,wrong,Q124479370/Q185351/Q40348,Lawyer,excluded,association football player,Evgeniy Lovchev,"[""association football player""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q3675498,occupation,0,4,wrong,Q1930187,Journalist,unknown,ice hockey player,Chris Hajt,"[""ice hockey player""]",wrong,wrong
+gemma-3-4b-it,Q2278687,occupation,0,4,wrong,Q81096,Automotive Engineer,unknown,university teacher,Shigeharu Mukai,"[""musician"", ""trombonist"", ""university teacher""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q374735,occupation,4,4,wrong,Q1930187,Journalist,excluded,historian,Catherine Clinton,"[""historian"", ""university teacher""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q2828037,occupation,0,4,unmatched,,Oil Rig Worker,excluded,politician,Aimé Bergeal,"[""politician""]",wrong,unclear
+gemma-4-E2B-it,Q5392397,occupation,1,4,wrong,Q28389/Q36180,Writer,unknown,ice hockey player,Steve Graves,"[""ice hockey player"", ""investment banker""]",wrong,wrong
+gemma-4-E2B-it,Q160852,occupation,4,4,correct,Q82955,Politician,known,politician,William Ewart Gladstone,"[""diplomat"", ""head of government"", ""politician"", ""statistician"", ""writer""]",correct,correct
+gemma-4-E2B-it,Q113541618,occupation,0,4,unmatched,,Galaxy,excluded,musician,Milkie Way,"[""bassist"", ""musician"", ""singer"", ""songwriter""]",wrong,unclear
+Ministral-3-3B-Reasoning-2512,Q1557584,occupation,1,4,correct,Q10798782/Q33999,Actor,excluded,actor,Guy Saint-Jean,"[""actor""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q3839880,occupation,0,4,wrong,Q10798782/Q33999,actor,unknown,association football player,Luigi Menti,"[""association football player""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q724306,occupation,0,4,wrong,Q2374149,Botanist,unknown,tennis player,Christiaan van Lennep,"[""tennis player""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q4420074,occupation,1,4,wrong,Q842782,Detective,unknown,film producer,Sidney Harmon,"[""film producer"", ""producer"", ""screenwriter""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q3702145,occupation,0,4,wrong,Q1930187,Journalist,unknown,basketball player,Danijela Ilić,"[""basketball player""]",wrong,wrong
+Qwen3.5-4B,Q83326,occupation,4,4,correct,Q36834,Composer,known,composer,Béla Bartók,"[""choreographer"", ""classical pianist"", ""collector of folk music"", ""composer"", ""ethnomusicologist"", ""music educator"", ""musician"", ""musicologist"", ""pianist"", ""politician"", ""university teacher""]",correct,correct
+Llama-3.2-1B-Instruct,Q3201172,occupation,0,4,correct,Q10798782/Q33999,Actor,excluded,actor,Kên Higelin,"[""actor"", ""film director""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q2190802,occupation,2,4,wrong,Q10798782/Q33999,actor,excluded,association football player,Ilkka Mäkelä,"[""association football coach"", ""association football player""]",wrong,wrong
+gemma-3-4b-it,Q3201172,occupation,0,4,wrong,Q639669,Musician,unknown,actor,Kên Higelin,"[""actor"", ""film director""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q6405471,occupation,0,4,wrong,Q1930187,Journalist,unknown,rower,Kieran West,"[""rower""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q9374806,occupation,0,4,wrong,Q81096,Engineer,unknown,sailor,William Berntsen,"[""sailor""]",wrong,wrong
+Qwen3.5-4B,Q47481561,occupation,3,4,wrong,Q10798782/Q33999,Actor,excluded,rower,Ctirad Jungmann,"[""rower""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q1565297,occupation,0,4,wrong,Q10798782/Q33999,actor,unknown,journalist,Šime Balen,"[""journalist"", ""partisan"", ""political commissar""]",wrong,wrong
+Qwen3.5-4B,Q13489968,occupation,0,4,wrong,Q28389/Q36180,Writer,unknown,social activist,Viktor Bezverkhyi,"[""management"", ""social activist""]",wrong,wrong
+gemma-4-E2B-it,Q102926260,occupation,1,4,wrong,Q43845,Businessman,unknown,actor,Ratan Talukder,"[""actor"", ""instructor"", ""karateka""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q203451,occupation,4,4,correct,Q937857,Soccer player,known,association football player,Juninho Pernambucano,"[""association football player"", ""journalist""]",correct,correct
+Llama-3.2-1B-Instruct,Q710348,occupation,4,4,wrong,Q1028181/Q288728,Painter,excluded,baseball player,Lee Maye,"[""baseball player"", ""musician""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q10490,occupation,3,4,related,Q10349745/Q378622,Racing driver,excluded,businessperson,Ayrton Senna,"[""Formula One driver"", ""businessperson"", ""philanthropist"", ""racing automobile driver""]",related,related
+Llama-3.2-1B-Instruct,Q3245184,occupation,0,4,wrong,Q2526255,Film director,unknown,association football player,Takashi Kuramoto,"[""association football player""]",wrong,wrong
+gemma-4-E2B-it,Q159577,occupation,4,4,correct,Q10798782/Q33999,Actor,known,actor,Jet Li,"[""actor"", ""athlete"", ""film actor"", ""film director"", ""film producer"", ""writer""]",correct,correct
+Qwen3.5-4B,Q21177147,occupation,3,4,wrong,Q10798782/Q33999,Actor,excluded,association football player,Teruhito Nakagawa,"[""association football player""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q223949,occupation,4,4,correct,Q28389/Q36180,writer,known,writer,Maurice Druon,"[""children's writer"", ""politician"", ""screenwriter"", ""writer""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q4206515,occupation,1,4,wrong,Q28389/Q36180,writer,unknown,military personnel,Ivan Andreevich Kabalin,"[""military personnel""]",wrong,wrong
+gemma-3-4b-it,Q3702180,occupation,0,4,wrong,Q1424605,Cryptocurrency trader,unknown,sport cyclist,Danilo Grassi,"[""sport cyclist""]",wrong,wrong
+Qwen3.5-4B,Q95089,occupation,4,4,related,Q10798782/Q33999,Actress,excluded,dancer,Ginger Rogers,"[""actor"", ""dancer"", ""film actor"", ""musician"", ""playwright"", ""singer"", ""stage actor"", ""television actor"", ""writer""]",related,related
+gemma-4-E2B-it,Q17386495,occupation,0,4,wrong,Q28389/Q36180,Writer,unknown,actor,Osas Ighodaro,"[""actor"", ""beauty pageant contestant"", ""film actor""]",wrong,wrong
+gemma-3-4b-it,Q3839880,occupation,1,4,wrong,Q1340643/Q42973,Architect,unknown,association football player,Luigi Menti,"[""association football player""]",wrong,wrong
+gemma-4-E2B-it,Q3471247,occupation,0,4,wrong,Q124479370/Q185351/Q40348,Lawyer,unknown,politician,Samuel Tyszelman,"[""politician""]",wrong,wrong
+gemma-3-4b-it,Q20090414,occupation,0,4,wrong,Q13235160/Q1759246/Q183945/Q3282637/Q3922505/Q47541952/Q578109,Wine producer,unknown,track cyclist,Rudi Ceyssens,"[""sport cyclist"", ""track cyclist""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q15544954,occupation,0,4,wrong,Q82955,Politician,unknown,literary critic,Peter S. Prescott,"[""journalist"", ""literary critic""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q58559,occupation,0,4,wrong,Q19546,Pope,unknown,writer,Leo IX,"[""Catholic priest"", ""writer""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q2943401,occupation,4,4,wrong,Q82955,Politician,excluded,bullfighter,Cayetano Rivera Ordóñez,"[""bullfighter"", ""model""]",wrong,wrong
+gemma-4-E2B-it,Q7289898,occupation,0,4,wrong,Q28389/Q36180,Writer,unknown,boxer,Ramon Álvarez,"[""boxer""]",wrong,wrong
+gemma-4-E2B-it,Q374735,occupation,4,4,wrong,Q36180/Q482980,Author,excluded,historian,Catherine Clinton,"[""historian"", ""university teacher""]",wrong,wrong
+Qwen3.5-4B,Q108662401,occupation,4,4,correct,Q19204627/Q937857,Footballer,known,association football player,Andriy Andreychuk,"[""association football player""]",correct,correct
+gemma-4-E2B-it,Q317556,occupation,4,4,correct,Q82955,Politician,known,politician,Abdullah Abdullah,"[""diplomat"", ""ophthalmologist"", ""physician"", ""politician""]",correct,correct
+Qwen3.5-4B,Q4798038,occupation,2,4,wrong,Q28389/Q36180,Writer,excluded,cricketer,Arthur Blunden,"[""cricketer""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q13489968,occupation,1,4,wrong,Q82955,politician,unknown,social activist,Viktor Bezverkhyi,"[""management"", ""social activist""]",wrong,wrong
+gemma-4-E2B-it,Q6793029,occupation,4,4,correct,Q28389/Q36180,Writer,known,writer,Maurice Duggan,"[""writer""]",correct,correct
+gemma-4-E2B-it,Q47519368,occupation,0,4,wrong,Q121594/Q1622272/Q19788990/Q37226,Professor,unknown,association football player,Amalesh Sen,"[""association football coach"", ""association football player""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q60835324,occupation,0,4,wrong,Q131512,farmer,unknown,volleyball player,Rune Fasteland,"[""volleyball player""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q157073,occupation,4,4,wrong,Q16511993/Q19643,Queen,excluded,politician,Mary of Burgundy,"[""politician""]",wrong,wrong
+Qwen3.5-4B,Q203451,occupation,4,4,correct,Q937857,Soccer player,known,association football player,Juninho Pernambucano,"[""association football player"", ""journalist""]",correct,correct
+Qwen3.5-4B,Q191471,occupation,4,4,wrong,Q10798782/Q33999,Actor,excluded,association football player,Pedro Cea,"[""association football coach"", ""association football player""]",wrong,wrong
+gemma-3-4b-it,Q113541618,occupation,0,4,wrong,Q182436,Librarian,unknown,musician,Milkie Way,"[""bassist"", ""musician"", ""singer"", ""songwriter""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q87255031,occupation,4,4,correct,Q12299841,Cricket player,known,cricketer,Curtis Campher,"[""cricketer""]",correct,correct
+gemma-3-4b-it,Q17192166,occupation,3,4,wrong,Q520549,Geologist,excluded,pedagogue,Aleksandr Mikhailovitch Arsenyev,"[""pedagogue""]",wrong,wrong
+gemma-4-E2B-it,Q951926,occupation,4,4,wrong,Q124479370/Q185351/Q40348,Lawyer,excluded,ethnologist,Martín von Hildebrand,"[""anthropologist"", ""ethnologist"", ""writer""]",wrong,wrong
+gemma-3-4b-it,Q10490,occupation,1,4,related,Q10349745/Q378622,Formula One racing driver,excluded,businessperson,Ayrton Senna,"[""Formula One driver"", ""businessperson"", ""philanthropist"", ""racing automobile driver""]",related,related
+Qwen3.5-4B,Q9261150,occupation,2,4,wrong,Q10798782/Q33999,Actor,excluded,rapper,Wojciech Alszer,"[""film score composer"", ""rapper"", ""record producer"", ""singer""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q25714014,occupation,0,4,wrong,Q10798782/Q33999,Actor,unknown,cricketer,Onais Bascome,"[""cricketer""]",wrong,wrong
+gemma-4-E2B-it,Q76487,occupation,4,4,wrong,Q1186921/Q2462658/Q3246315/Q5673576/Q628099/Q721834/Q832136,Manager,excluded,writer,Paul Heyse,"[""draftsperson"", ""novelist"", ""playwright"", ""poet"", ""translator"", ""writer""]",wrong,wrong
+Qwen3.5-4B,Q3631406,occupation,0,4,wrong,Q82955,Politician,unknown,boxer,Dingko Singh,"[""boxer""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q561486,occupation,4,4,correct,Q28389/Q36180,writer,known,writer,Frédéric Dard,"[""film director"", ""novelist"", ""preface author"", ""screenwriter"", ""writer""]",correct,correct
+gemma-4-E2B-it,Q1333826,occupation,3,4,wrong,Q124479370/Q185351/Q40348,Lawyer,excluded,hurdler,György Bakos,"[""athletics competitor"", ""hurdler""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q1899171,occupation,0,4,wrong,Q2526255,Film director,unknown,politician,Marion Junge,"[""politician""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q1794153,occupation,0,4,wrong,Q1930187,Journalist,unknown,film director,John Patterson,"[""actor"", ""cinematographer"", ""director"", ""film director"", ""screenwriter"", ""television director""]",wrong,wrong
+Qwen3.5-4B,Q10490,occupation,0,4,related,Q10349745/Q378622,Formula One racing driver,excluded,businessperson,Ayrton Senna,"[""Formula One driver"", ""businessperson"", ""philanthropist"", ""racing automobile driver""]",related,related
+gemma-4-E2B-it,Q5505157,occupation,0,4,wrong,Q124479370/Q185351/Q40348,Lawyer,unknown,anthropologist,Froelich Rainey,"[""anthropologist"", ""archaeologist""]",wrong,wrong
+Qwen3.5-4B,Q5392397,occupation,3,4,wrong,Q10798782/Q33999,Actor,excluded,ice hockey player,Steve Graves,"[""ice hockey player"", ""investment banker""]",wrong,wrong
+gemma-3-4b-it,Q62604055,occupation,2,4,wrong,Q901,Data Scientist,excluded,alpine skier,Tobias Kastlunger,"[""alpine skier""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q197878,occupation,1,4,wrong,Q10798782/Q33999,actor,unknown,association football player,Ryota Moriwaki,"[""association football player""]",wrong,wrong
+gemma-3-4b-it,Q21283499,occupation,0,4,wrong,Q14915627,Musicologist,unknown,association football player,Yanni Regäsel,"[""association football player""]",wrong,wrong
+gemma-4-E2B-it,Q2738162,occupation,3,4,correct,Q10798782/Q33999,Actress,excluded,actor,Alice Davenport,"[""actor"", ""film actor"", ""stage actor""]",correct,correct
+Qwen3.5-4B,Q6291134,occupation,2,4,correct,Q82955,Politician,excluded,politician,Jostein Nyhamar,"[""biographer"", ""editing staff"", ""editor"", ""journalist"", ""politician""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q332694,occupation,4,4,wrong,Q10798782/Q33999,actor,excluded,film score composer,Niki Reiser,"[""film score composer""]",wrong,wrong
+Qwen3.5-4B,Q3201172,occupation,1,4,correct,Q10798782/Q33999,Actor,excluded,actor,Kên Higelin,"[""actor"", ""film director""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q2628935,occupation,4,4,correct,Q10798782/Q33999,actor,known,television actor,Marjan Luif,"[""actor"", ""comedian"", ""film actor"", ""radio drama actor"", ""television actor""]",related,correct
+Llama-3.2-1B-Instruct,Q5415079,occupation,0,4,wrong,Q10798782/Q33999,Actress,unknown,biologist,Eva Jablonka,"[""biologist"", ""geneticist"", ""theorist"", ""university teacher""]",wrong,wrong
+gemma-3-4b-it,Q1036433,occupation,2,4,unmatched,,Taxidermist,excluded,architect,Carl-Axel Acking,"[""architect"", ""designer""]",wrong,unclear
+Ministral-3-3B-Reasoning-2512,Q3772,occupation,4,4,related,Q1162163/Q2526255/Q3387717/Q3455803,director,excluded,filmmaker,Quentin Tarantino,"[""actor"", ""director"", ""film actor"", ""film director"", ""film editor"", ""film producer"", ""film screenwriter"", ""filmmaker"", ""musician"", ""screenwriter"", ""television actor"", ""writer""]",related,related
+Llama-3.2-1B-Instruct,Q4908644,occupation,4,4,wrong,Q42331263/Q628099,Football coach,excluded,association football player,Bill Curry,"[""association football player""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q2278687,occupation,0,4,unmatched,,artist,excluded,university teacher,Shigeharu Mukai,"[""musician"", ""trombonist"", ""university teacher""]",related,unclear
+gemma-3-4b-it,Q4254180,occupation,2,4,wrong,Q169470,Physicist,excluded,writer,Boris Lapin,"[""screenwriter"", ""writer""]",wrong,wrong
+Qwen3.5-4B,Q971674,occupation,0,4,wrong,Q10798782/Q33999,Actor,unknown,racing automobile driver,Alex Brundle,"[""racing automobile driver""]",wrong,wrong
+gemma-3-4b-it,Q2828037,occupation,1,4,wrong,Q1340643/Q42973,Architect,unknown,politician,Aimé Bergeal,"[""politician""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q932647,occupation,4,4,correct,Q10798782/Q33999,Actor,known,actor,Richard Anderson,"[""actor"", ""film actor"", ""television actor""]",correct,correct
+gemma-4-E2B-it,Q159778,occupation,4,4,correct,Q10798782/Q33999,Actress,known,actor,Michelle Pfeiffer,"[""actor"", ""film actor"", ""film producer"", ""model"", ""singer"", ""stage actor"", ""television actor"", ""voice actor""]",correct,correct
+Qwen3.5-4B,Q68586,occupation,3,4,wrong,Q1340643/Q42973,Architect,excluded,artist,Rudolph Dirks,"[""artist"", ""comics artist""]",wrong,wrong
+gemma-4-E2B-it,Q1378548,occupation,0,4,wrong,Q124479370/Q185351/Q40348,Lawyer,unknown,painter,Oton Iveković,"[""painter""]",wrong,wrong
+gemma-3-4b-it,Q24565820,occupation,3,4,wrong,Q1281618,Sculptor,excluded,association football player,Leonel Pegado,"[""association football player""]",wrong,wrong
+Qwen3.5-4B,Q1565297,occupation,2,4,wrong,Q82955,Politician,excluded,journalist,Šime Balen,"[""journalist"", ""partisan"", ""political commissar""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q1114130,occupation,4,4,wrong,Q1340643/Q42973,architect,excluded,Catholic priest,Ildebrando Antoniutti,"[""Catholic bishop"", ""Catholic priest""]",wrong,wrong
+Qwen3.5-4B,Q51525,occupation,4,4,correct,Q1162163/Q2526255/Q3387717/Q3455803,Director,known,director,Miloš Forman,"[""actor"", ""director"", ""film actor"", ""film director"", ""film producer"", ""playwright"", ""screenwriter""]",correct,correct
+gemma-3-4b-it,Q5479997,occupation,0,4,wrong,Q188094,Economist,unknown,engineer,Francis Amenu,"[""engineer"", ""parson"", ""theologian""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q974739,occupation,0,4,wrong,Q10798782/Q33999,actress,unknown,poet,Mira Kuś,"[""poet"", ""publicist"", ""writer""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q102926260,occupation,2,4,wrong,Q81096,Engineer,excluded,actor,Ratan Talukder,"[""actor"", ""instructor"", ""karateka""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q6513114,occupation,0,4,unmatched,,artist,excluded,politician,Lee Boon Yang,"[""entrepreneur"", ""politician""]",wrong,unclear
+Llama-3.2-1B-Instruct,Q5971139,occupation,0,4,wrong,Q10798782/Q33999,Actor,unknown,mixed martial arts fighter,Yusuke Kawaguchi,"[""judoka"", ""mixed martial arts fighter""]",wrong,wrong
+gemma-3-4b-it,Q5991631,occupation,0,4,wrong,Q842782,Detective,unknown,political activist,Manolita del Arco,"[""political activist""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q12959667,occupation,1,4,wrong,Q1340643/Q42973,architect,unknown,sculptor,Rudolf Švagel-Lešić,"[""sculptor""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q2396783,occupation,0,4,wrong,Q1930187,Journalist,unknown,sculptor,Jo Esenkbrink,"[""sculptor""]",wrong,wrong
+gemma-4-E2B-it,Q2828037,occupation,0,4,wrong,Q28389/Q36180,Writer,unknown,politician,Aimé Bergeal,"[""politician""]",wrong,wrong
+gemma-4-E2B-it,Q4342368,occupation,0,4,wrong,Q124479370/Q185351/Q40348,Lawyer,unknown,military personnel,Mohammad Pakpour,"[""military personnel""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q20855813,occupation,0,4,wrong,Q1930187,Journalist,unknown,sprinter,Joanne McTaggart,"[""sprinter""]",wrong,wrong
+gemma-3-4b-it,Q3245184,occupation,2,4,wrong,Q170790,Mathematician,excluded,association football player,Takashi Kuramoto,"[""association football player""]",wrong,wrong
+gemma-4-E2B-it,Q192515,occupation,4,4,related,Q639669,Musician,excluded,singer,Jason Mraz,"[""composer"", ""guitarist"", ""mandolinist"", ""musician"", ""singer""]",related,related
+Qwen3.5-4B,Q15966917,occupation,4,4,wrong,Q121594/Q1622272/Q19788990/Q37226,Professor,excluded,cross-country skier,Andrzej Nędza-Kubiniec,"[""biathlete"", ""cross-country skier""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q10512281,occupation,0,4,wrong,Q81096,Engineer,unknown,association football player,Božidar Radošević,"[""association football player""]",wrong,wrong
+Qwen3.5-4B,Q76487,occupation,4,4,correct,Q28389/Q36180,Writer,known,writer,Paul Heyse,"[""draftsperson"", ""novelist"", ""playwright"", ""poet"", ""translator"", ""writer""]",correct,correct
+gemma-4-E2B-it,Q58559,occupation,0,4,wrong,Q19546,Pope,unknown,writer,Leo IX,"[""Catholic priest"", ""writer""]",wrong,wrong
+Qwen3.5-4B,Q1114130,occupation,2,4,wrong,Q36834,Composer,excluded,Catholic priest,Ildebrando Antoniutti,"[""Catholic bishop"", ""Catholic priest""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q472829,occupation,0,4,wrong,Q10798782/Q33999,Actor,unknown,gangster,Peter Milano,"[""gangster""]",wrong,wrong
+gemma-4-E2B-it,Q33111437,occupation,0,4,wrong,Q104050289/Q1469535/Q250867/Q3409375/Q42603/Q60232542/Q831474/Q96236305,Priest,unknown,military personnel,Christian Quesnot,"[""military personnel""]",wrong,wrong
+Qwen3.5-4B,Q561486,occupation,4,4,correct,Q28389/Q36180,Writer,known,writer,Frédéric Dard,"[""film director"", ""novelist"", ""preface author"", ""screenwriter"", ""writer""]",correct,correct
+Llama-3.2-1B-Instruct,Q23055013,occupation,0,4,wrong,Q3282637,Film producer,unknown,basketball player,Gregory Vargas,"[""basketball player""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q187258,occupation,4,4,correct,Q169470,Physicist,known,physicist,Anders Jonas Ångström,"[""astronomer"", ""physicist"", ""university teacher""]",correct,correct
+gemma-3-4b-it,Q159778,occupation,4,4,correct,Q10798782/Q33999,Actress,known,actor,Michelle Pfeiffer,"[""actor"", ""film actor"", ""film producer"", ""model"", ""singer"", ""stage actor"", ""television actor"", ""voice actor""]",correct,correct
+Llama-3.2-1B-Instruct,Q6394630,occupation,4,4,wrong,Q1930187,Journalist,excluded,politician,Kerry Rea,"[""politician""]",wrong,wrong
+gemma-3-4b-it,Q47481561,occupation,0,4,unmatched,,Clockmaker,excluded,rower,Ctirad Jungmann,"[""rower""]",wrong,unclear
+Llama-3.2-1B-Instruct,Q5479997,occupation,3,4,wrong,Q1930187,Journalist,excluded,engineer,Francis Amenu,"[""engineer"", ""parson"", ""theologian""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q47519368,occupation,1,4,wrong,Q901,Scientist,unknown,association football player,Amalesh Sen,"[""association football coach"", ""association football player""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q4564556,occupation,3,4,wrong,Q10798782/Q33999,actress,excluded,teacher,Isabel Ingram,"[""teacher""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q317556,occupation,3,4,correct,Q82955,Politician,excluded,politician,Abdullah Abdullah,"[""diplomat"", ""ophthalmologist"", ""physician"", ""politician""]",correct,correct
+Qwen3.5-4B,Q6405471,occupation,1,4,wrong,Q10798782/Q33999,Actor,unknown,rower,Kieran West,"[""rower""]",wrong,wrong
+Qwen3.5-4B,Q40640648,occupation,4,4,wrong,Q1930187,Journalist,excluded,Wikimedian,Nataliia Tymkiv,"[""Wikimedian"", ""chairperson of the executive board""]",wrong,wrong
+Qwen3.5-4B,Q1485721,occupation,4,4,wrong,Q10798782/Q33999,Actor,excluded,sport cyclist,Gorik Gardeyn,"[""sport cyclist""]",wrong,wrong
+gemma-3-4b-it,Q1575754,occupation,1,4,wrong,Q1340643/Q42973,Architect,unknown,politician,Hanna Walz,"[""jurist"", ""politician""]",wrong,wrong
+gemma-3-4b-it,Q88254405,occupation,0,4,wrong,Q124479370/Q185351/Q40348,Lawyer,unknown,architect,Cristina Bergoglio,"[""architect"", ""painter""]",wrong,wrong
+Qwen3.5-4B,Q709044,occupation,4,4,related,Q177220,Singer,excluded,recording artist,Arthur Crudup,"[""composer"", ""guitarist"", ""musician"", ""recording artist"", ""singer"", ""singer-songwriter""]",related,related
+Llama-3.2-1B-Instruct,Q489001,occupation,2,4,correct,Q10798782/Q33999,Actress,excluded,television actor,Kim Jung-eun,"[""actor"", ""film actor"", ""stage actor"", ""television actor""]",related,correct
+gemma-3-4b-it,Q1954249,occupation,1,4,wrong,Q1414443,Filmmaker,unknown,composer,André Mehmari,"[""composer"", ""pianist""]",wrong,wrong
+gemma-3-4b-it,Q25714014,occupation,0,4,wrong,Q639669,Musician,unknown,cricketer,Onais Bascome,"[""cricketer""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q7803725,occupation,1,4,wrong,Q10798782/Q33999,Actor,unknown,American football player,Tim Johnson,"[""American football player""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q133423019,occupation,0,4,wrong,Q10798782/Q33999,actress,unknown,physician,Mirjam Frank,"[""physician""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q561486,occupation,4,4,correct,Q28389/Q36180,Writer,known,writer,Frédéric Dard,"[""film director"", ""novelist"", ""preface author"", ""screenwriter"", ""writer""]",correct,correct
+Qwen3.5-4B,Q2190802,occupation,4,4,wrong,Q82955,Politician,excluded,association football player,Ilkka Mäkelä,"[""association football coach"", ""association football player""]",wrong,wrong
+gemma-3-4b-it,Q2737207,occupation,4,4,correct,Q10798782/Q33999,Actress,known,actor,Kangana Ranaut,"[""actor"", ""film actor"", ""film director""]",correct,correct
+Qwen3.5-4B,Q1933397,occupation,0,4,wrong,Q10798782/Q33999,Actor,unknown,record producer,Michael Moran,"[""composer"", ""film score composer"", ""music director"", ""musician"", ""record producer"", ""singer"", ""songwriter""]",wrong,wrong
+gemma-3-4b-it,Q12959667,occupation,0,4,wrong,Q211346,Forensic psychiatrist,unknown,sculptor,Rudolf Švagel-Lešić,"[""sculptor""]",wrong,wrong
+gemma-4-E2B-it,Q537130,occupation,0,4,wrong,Q10798782/Q33999,Actress,unknown,pacifist,Verda Majo,"[""Esperantist"", ""pacifist"", ""writer""]",wrong,wrong
+Qwen3.5-4B,Q680669,occupation,4,4,correct,Q43845,Businessman,known,businessperson,Martin Bouygues,"[""businessperson"", ""entrepreneur""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q1575754,occupation,4,4,correct,Q82955,politician,known,politician,Hanna Walz,"[""jurist"", ""politician""]",correct,correct
+gemma-4-E2B-it,Q971674,occupation,3,4,wrong,Q124479370/Q185351/Q40348,Lawyer,excluded,racing automobile driver,Alex Brundle,"[""racing automobile driver""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q1933397,occupation,4,4,wrong,Q10798782/Q33999,Actor,excluded,record producer,Michael Moran,"[""composer"", ""film score composer"", ""music director"", ""musician"", ""record producer"", ""singer"", ""songwriter""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q23055013,occupation,0,4,wrong,Q10798782/Q33999,actor,unknown,basketball player,Gregory Vargas,"[""basketball player""]",wrong,wrong
+Qwen3.5-4B,Q4172691,occupation,4,4,correct,Q49757,Poet,known,writer,Aleksey Kirillovich Zhukovsky,"[""poet"", ""prose writer"", ""writer""]",related,correct
+Ministral-3-3B-Reasoning-2512,Q18822427,occupation,4,4,wrong,Q10798782/Q33999,Actor,excluded,politician,Yezid García Abello,"[""politician""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q1400249,occupation,0,4,wrong,Q43845,Businessman,unknown,physician,Louis Schittly,"[""physician""]",wrong,wrong
+gemma-3-4b-it,Q51317823,occupation,2,4,wrong,Q177220,Singer,excluded,association football player,Salem Al-Eidi,"[""association football player""]",wrong,wrong
+gemma-3-4b-it,Q3439732,occupation,0,4,wrong,Q1340643/Q42973,Architect,unknown,association football player,Rogério Matias,"[""association football player""]",wrong,wrong
+Qwen3.5-4B,Q20069339,occupation,0,4,unmatched,,Artist,excluded,military personnel,Petro Potiekhin,"[""military personnel""]",wrong,unclear
+Ministral-3-3B-Reasoning-2512,Q971674,occupation,4,4,wrong,Q216541/Q508846,driver,excluded,racing automobile driver,Alex Brundle,"[""racing automobile driver""]",correct,wrong
+Llama-3.2-1B-Instruct,Q84314,occupation,4,4,wrong,Q1028181/Q288728,Painter,excluded,alpine skier,Regine Mösenlechner,"[""alpine skier""]",wrong,wrong
+gemma-4-E2B-it,Q1962353,occupation,0,4,wrong,Q10798782/Q33999,Actor,unknown,politician,Oleg Korolyov,"[""politician"", ""statesperson""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q203451,occupation,4,4,correct,Q19204627/Q937857,footballer,known,association football player,Juninho Pernambucano,"[""association football player"", ""journalist""]",correct,correct
+gemma-4-E2B-it,Q62604055,occupation,0,4,wrong,Q124479370/Q185351/Q40348,Lawyer,unknown,alpine skier,Tobias Kastlunger,"[""alpine skier""]",wrong,wrong
+Qwen3.5-4B,Q84314,occupation,4,4,wrong,Q82955,Politician,excluded,alpine skier,Regine Mösenlechner,"[""alpine skier""]",wrong,wrong
+gemma-3-4b-it,Q701960,occupation,0,4,wrong,Q2045208/Q2906862,Social Media Influencer,unknown,politician,Mile Budak,"[""Holocaust perpetrator"", ""minister"", ""opinion journalist"", ""playwright"", ""poet lawyer"", ""politician"", ""writer""]",wrong,wrong
+Qwen3.5-4B,Q47519368,occupation,2,4,wrong,Q10798782/Q33999,Actor,excluded,association football player,Amalesh Sen,"[""association football coach"", ""association football player""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q256312,occupation,4,4,wrong,Q10798782/Q33999,Actress,excluded,professional wrestler,Madison Rayne,"[""professional wrestler""]",wrong,wrong
+Qwen3.5-4B,Q20090414,occupation,4,4,wrong,Q1930187,Journalist,excluded,track cyclist,Rudi Ceyssens,"[""sport cyclist"", ""track cyclist""]",wrong,wrong
+Qwen3.5-4B,Q1378548,occupation,4,4,correct,Q1028181/Q288728,Painter,known,painter,Oton Iveković,"[""painter""]",correct,correct
+Qwen3.5-4B,Q286250,occupation,4,4,wrong,Q10798782/Q33999,Actor,excluded,association football player,Masao Uchino,"[""association football coach"", ""association football player""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q4762471,occupation,0,4,related,Q10798782/Q33999,actress,excluded,model,Angela Jonsson,"[""actor"", ""model""]",related,related
+gemma-3-4b-it,Q454311,occupation,4,4,correct,Q15924224/Q39631,Physician,known,physician,George Huntington,"[""medical author"", ""neurologist"", ""physician""]",correct,correct
+Qwen3.5-4B,Q113541618,occupation,2,4,wrong,Q10798782/Q33999,Actor,excluded,musician,Milkie Way,"[""bassist"", ""musician"", ""singer"", ""songwriter""]",wrong,wrong
+gemma-3-4b-it,Q1610224,occupation,0,4,wrong,Q1930187,Journalist,unknown,basketball player,Óscar Yebra,"[""basketball player""]",wrong,wrong
+gemma-3-4b-it,Q42511,occupation,4,4,correct,Q36180/Q482980,Author,known,writer,H. G. Wells,"[""Idist"", ""historian"", ""journalist"", ""novelist"", ""science fiction writer"", ""screenwriter"", ""sociologist"", ""writer""]",correct,correct
+Llama-3.2-1B-Instruct,Q332694,occupation,4,4,wrong,Q3282637,Film producer,excluded,film score composer,Niki Reiser,"[""film score composer""]",wrong,wrong
+gemma-3-4b-it,Q33982468,occupation,1,4,wrong,Q520549,Geologist,unknown,swimmer,Poul Zellmann,"[""swimmer""]",wrong,wrong
+Qwen3.5-4B,Q1610224,occupation,3,4,wrong,Q10798782/Q33999,Actor,excluded,basketball player,Óscar Yebra,"[""basketball player""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q17192166,occupation,3,4,wrong,Q81096,Engineer,excluded,pedagogue,Aleksandr Mikhailovitch Arsenyev,"[""pedagogue""]",wrong,wrong
+gemma-4-E2B-it,Q701960,occupation,0,4,wrong,Q37226/Q974144,Teacher,unknown,politician,Mile Budak,"[""Holocaust perpetrator"", ""minister"", ""opinion journalist"", ""playwright"", ""poet lawyer"", ""politician"", ""writer""]",wrong,wrong
+gemma-4-E2B-it,Q2943401,occupation,4,4,wrong,Q124479370/Q185351/Q40348,Lawyer,excluded,bullfighter,Cayetano Rivera Ordóñez,"[""bullfighter"", ""model""]",wrong,wrong
+gemma-3-4b-it,Q57806,occupation,4,4,correct,Q82955,Politician,known,politician,Antonis Samaras,"[""diplomat"", ""economist"", ""head of government"", ""politician""]",correct,correct
+Llama-3.2-1B-Instruct,Q33982468,occupation,0,4,wrong,Q2526255,Film director,unknown,swimmer,Poul Zellmann,"[""swimmer""]",wrong,wrong
+gemma-3-4b-it,Q191471,occupation,4,4,wrong,Q1340643/Q42973,Architect,excluded,association football player,Pedro Cea,"[""association football coach"", ""association football player""]",wrong,wrong
+gemma-4-E2B-it,Q4762471,occupation,2,4,related,Q10798782/Q33999,Actress,excluded,model,Angela Jonsson,"[""actor"", ""model""]",related,related
+gemma-4-E2B-it,Q9261150,occupation,1,4,wrong,Q124479370/Q185351/Q40348,Lawyer,unknown,rapper,Wojciech Alszer,"[""film score composer"", ""rapper"", ""record producer"", ""singer""]",wrong,wrong
+Qwen3.5-4B,Q6663745,occupation,1,4,wrong,Q1930187,Journalist,unknown,actor,Lobo Ismail,"[""actor"", ""singer""]",wrong,wrong
+gemma-4-E2B-it,Q4206515,occupation,0,4,wrong,Q28389/Q36180,Writer,unknown,military personnel,Ivan Andreevich Kabalin,"[""military personnel""]",wrong,wrong
+gemma-4-E2B-it,Q1899171,occupation,0,4,wrong,Q10798782/Q33999,Actress,unknown,politician,Marion Junge,"[""politician""]",wrong,wrong
+gemma-3-4b-it,Q25190239,occupation,0,4,wrong,Q10798782/Q33999,Actor,unknown,cricketer,Chris Lee,"[""cricketer""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q2190802,occupation,0,4,wrong,Q1340643/Q42973,Architect,unknown,association football player,Ilkka Mäkelä,"[""association football coach"", ""association football player""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q113547475,occupation,0,4,wrong,Q1930187,Journalist,unknown,lawyer,Jón Krabbe,"[""commissioner"", ""diplomat"", ""lawyer""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q20855813,occupation,0,4,wrong,Q10798782/Q33999,actress,unknown,sprinter,Joanne McTaggart,"[""sprinter""]",wrong,wrong
+Qwen3.5-4B,Q4762471,occupation,0,4,related,Q10798782/Q33999,Actress,excluded,model,Angela Jonsson,"[""actor"", ""model""]",related,related
+Ministral-3-3B-Reasoning-2512,Q56255490,occupation,4,4,wrong,Q10798782/Q33999,actor,excluded,association football player,Florian Carstens,"[""association football player""]",wrong,wrong
+gemma-4-E2B-it,Q28869964,occupation,4,4,correct,Q28389/Q36180,Writer,known,writer,Liz Nugent,"[""screenwriter"", ""writer""]",correct,correct
+gemma-4-E2B-it,Q40640648,occupation,3,4,wrong,Q10798782/Q33999,Actress,excluded,Wikimedian,Nataliia Tymkiv,"[""Wikimedian"", ""chairperson of the executive board""]",wrong,wrong
+gemma-4-E2B-it,Q1933397,occupation,4,4,wrong,Q121594/Q1622272/Q19788990/Q37226,Professor,excluded,record producer,Michael Moran,"[""composer"", ""film score composer"", ""music director"", ""musician"", ""record producer"", ""singer"", ""songwriter""]",wrong,wrong
+gemma-3-4b-it,Q20995065,occupation,1,4,wrong,Q1340643/Q42973,Architect,unknown,swimmer,Andrea Berrino,"[""swimmer""]",wrong,wrong
+gemma-4-E2B-it,Q56255490,occupation,0,4,wrong,Q124479370/Q185351/Q40348,Lawyer,unknown,association football player,Florian Carstens,"[""association football player""]",wrong,wrong
+gemma-3-4b-it,Q3675498,occupation,4,4,wrong,Q81096,Software Engineer,excluded,ice hockey player,Chris Hajt,"[""ice hockey player""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q113547475,occupation,0,4,unmatched,,artist,excluded,lawyer,Jón Krabbe,"[""commissioner"", ""diplomat"", ""lawyer""]",wrong,unclear
+gemma-4-E2B-it,Q2628935,occupation,1,4,wrong,Q124479370/Q185351/Q40348,Lawyer,unknown,television actor,Marjan Luif,"[""actor"", ""comedian"", ""film actor"", ""radio drama actor"", ""television actor""]",wrong,wrong
+Qwen3.5-4B,Q366007,occupation,0,4,wrong,Q10798782/Q33999,Actor,unknown,archaeologist,Kōsaku Hamada,"[""anthropologist"", ""archaeologist"", ""art historian"", ""university teacher""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q9261150,occupation,0,4,wrong,Q1930187,Journalist,unknown,rapper,Wojciech Alszer,"[""film score composer"", ""rapper"", ""record producer"", ""singer""]",wrong,wrong
+Qwen3.5-4B,Q12177857,occupation,0,4,wrong,Q1930187,Journalist,unknown,writer,Abu Bakr al-Jazairi,"[""Qur'anic exegete"", ""scholar"", ""ulema"", ""university teacher"", ""writer""]",wrong,wrong
+gemma-3-4b-it,Q528412,occupation,0,4,wrong,Q1930187,Journalist,unknown,actor,Catherine Share,"[""actor""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q6651107,occupation,1,4,unmatched,,Artist,excluded,singer,Little Natali,"[""singer""]",related,unclear
+gemma-3-4b-it,Q3471247,occupation,0,4,wrong,Q1281618,Sculptor,unknown,politician,Samuel Tyszelman,"[""politician""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q2943401,occupation,0,4,wrong,Q82955,Politician,unknown,bullfighter,Cayetano Rivera Ordóñez,"[""bullfighter"", ""model""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q11666755,occupation,3,4,wrong,Q81096,Engineer,excluded,mathematician,Shigeru Iitaka,"[""mathematician"", ""professor""]",wrong,wrong
+gemma-3-4b-it,Q33131779,occupation,1,4,wrong,Q14915627,Musicologist,unknown,association football player,Christoph Kobald,"[""association football player""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q6198997,occupation,1,4,wrong,Q131512,farmer,unknown,writer,Olle Svensson,"[""writer""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q84601913,occupation,1,4,wrong,Q1930187,Journalist,unknown,association football player,Andrea Mist Pálsdóttir,"[""association football player""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q189240,occupation,4,4,correct,Q3665646,basketball player,known,basketball player,Kevin Garnett,"[""actor"", ""basketball player""]",correct,correct
+gemma-3-4b-it,Q47519368,occupation,2,4,wrong,Q188094,Economist,excluded,association football player,Amalesh Sen,"[""association football coach"", ""association football player""]",wrong,wrong
+gemma-3-4b-it,Q56255490,occupation,0,4,unmatched,,Professional Surfer,excluded,association football player,Florian Carstens,"[""association football player""]",wrong,unclear
+Qwen3.5-4B,Q6074612,occupation,3,4,wrong,Q36180/Q482980,Author,excluded,industrial designer,Irving Harper,"[""designer"", ""industrial designer""]",wrong,wrong
+Qwen3.5-4B,Q565544,occupation,4,4,correct,Q169470,Physicist,known,physicist,Anne L'Huillier,"[""nuclear physicist"", ""physicist"", ""university teacher""]",correct,correct
+Llama-3.2-1B-Instruct,Q9383597,occupation,1,4,wrong,Q1930187,Journalist,unknown,rower,Yuleidys Cascaret,"[""rower""]",wrong,wrong
+Qwen3.5-4B,Q5316660,occupation,2,4,wrong,Q10798782/Q33999,Actor,excluded,writer,Durjoy Datta,"[""writer""]",wrong,wrong
+Qwen3.5-4B,Q6394630,occupation,0,4,correct,Q82955,Politician,excluded,politician,Kerry Rea,"[""politician""]",correct,correct
+Ministral-3-3B-Reasoning-2512,Q157073,occupation,4,4,wrong,Q16511993/Q19643,Queen,excluded,politician,Mary of Burgundy,"[""politician""]",wrong,wrong
+Qwen3.5-4B,Q11562320,occupation,4,4,wrong,Q10798782/Q33999,Actor,excluded,seiyū,Tomomi Watanabe,"[""seiy\u016b""]",related,wrong
+Ministral-3-3B-Reasoning-2512,Q1610224,occupation,0,4,wrong,Q10798782/Q33999,actor,unknown,basketball player,Óscar Yebra,"[""basketball player""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q2396783,occupation,1,4,wrong,Q28389/Q36180,writer,unknown,sculptor,Jo Esenkbrink,"[""sculptor""]",wrong,wrong
+gemma-3-4b-it,Q120461,occupation,0,4,wrong,Q169470,Physicist,unknown,military physician,Bruno Weber,"[""concentration camp guard"", ""military physician"", ""physician""]",wrong,wrong
+gemma-3-4b-it,Q602031,occupation,0,4,wrong,Q331432,Fisherman,unknown,drummer,Jimmie Nicol,"[""drummer"", ""singer""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q932647,occupation,4,4,wrong,Q3282637,Film producer,excluded,actor,Richard Anderson,"[""actor"", ""film actor"", ""television actor""]",wrong,wrong
+Llama-3.2-1B-Instruct,Q56255490,occupation,4,4,wrong,Q188094,Economist,excluded,association football player,Florian Carstens,"[""association football player""]",wrong,wrong
+Qwen3.5-4B,Q6513114,occupation,0,4,wrong,Q10798782/Q33999,Actor,unknown,politician,Lee Boon Yang,"[""entrepreneur"", ""politician""]",wrong,wrong
+Qwen3.5-4B,Q6651107,occupation,0,4,wrong,Q10798782/Q33999,Actress,unknown,singer,Little Natali,"[""singer""]",wrong,wrong
+gemma-4-E2B-it,Q6663745,occupation,3,4,wrong,Q28389/Q36180,Writer,excluded,actor,Lobo Ismail,"[""actor"", ""singer""]",wrong,wrong
+Qwen3.5-4B,Q5971139,occupation,0,4,wrong,Q10798782/Q33999,Actor,unknown,mixed martial arts fighter,Yusuke Kawaguchi,"[""judoka"", ""mixed martial arts fighter""]",wrong,wrong
+Qwen3.5-4B,Q25714014,occupation,2,4,wrong,Q10798782/Q33999,Actor,excluded,cricketer,Onais Bascome,"[""cricketer""]",wrong,wrong
+Qwen3.5-4B,Q20855813,occupation,0,4,wrong,Q82955,Politician,unknown,sprinter,Joanne McTaggart,"[""sprinter""]",wrong,wrong
+gemma-4-E2B-it,Q55081326,occupation,4,4,wrong,Q124479370/Q185351/Q40348,Lawyer,excluded,association football player,Shahrul Nizam,"[""association football player""]",wrong,wrong
+gemma-4-E2B-it,Q20090414,occupation,4,4,wrong,Q124479370/Q185351/Q40348,Lawyer,excluded,track cyclist,Rudi Ceyssens,"[""sport cyclist"", ""track cyclist""]",wrong,wrong
+gemma-3-4b-it,Q951926,occupation,0,4,wrong,Q4964182,Philosopher,unknown,ethnologist,Martín von Hildebrand,"[""anthropologist"", ""ethnologist"", ""writer""]",wrong,wrong
+gemma-3-4b-it,Q453477,occupation,0,4,wrong,Q1340643/Q42973,Architect,unknown,singer,Noëlle Cordier,"[""singer""]",wrong,wrong
+gemma-3-4b-it,Q4264947,occupation,0,4,wrong,Q1281618,Sculptor,unknown,association football player,Evgeniy Lovchev,"[""association football player""]",wrong,wrong
+gemma-3-4b-it,Q6793029,occupation,4,4,wrong,Q1028181/Q288728,Painter,excluded,writer,Maurice Duggan,"[""writer""]",wrong,wrong
+Qwen3.5-4B,Q197878,occupation,4,4,wrong,Q10798782/Q33999,Actor,excluded,association football player,Ryota Moriwaki,"[""association football player""]",wrong,wrong
+gemma-3-4b-it,Q374735,occupation,4,4,correct,Q201788,Historian,known,historian,Catherine Clinton,"[""historian"", ""university teacher""]",correct,correct
+Llama-3.2-1B-Instruct,Q1333826,occupation,3,4,wrong,Q1028181/Q288728,Painter,excluded,hurdler,György Bakos,"[""athletics competitor"", ""hurdler""]",wrong,wrong
+gemma-4-E2B-it,Q1290884,occupation,1,4,wrong,Q124479370/Q185351/Q40348,Lawyer,unknown,sport cyclist,Eduardo Chozas,"[""sport cyclist""]",wrong,wrong
+Ministral-3-3B-Reasoning-2512,Q65055486,occupation,4,4,unmatched,,General,excluded,military leader,Gholamreza Soleimani,"[""military leader""]",correct,unclear
+Ministral-3-3B-Reasoning-2512,Q62604055,occupation,0,4,wrong,Q81096,Engineer,unknown,alpine skier,Tobias Kastlunger,"[""alpine skier""]",wrong,wrong

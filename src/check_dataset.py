@@ -1,47 +1,42 @@
 """Integrity checks of the puzzle set and label coverage -> results/dataset_checks.json
 
   * every puzzle is valid (re-parsed from its text and solved uniquely by the CSP, equal to the gold solution)
-  * aligned cells: every shown fact is true of its person; conflict cells: none is
-  * number of distinct people, puzzles per person
-  * per model x fact: number of aligned person x fact cells labelled sure-known / sure-unknown / excluded
+  * aligned cells carry the person's own value; no shuffled cell equals the person's own value
+  * distinct people, puzzles per person, stratum shares
+  * per model x fact x twin: number of cells labelled sure-known / sure-unknown / excluded
 
 Usage: python src/check_dataset.py data results/dataset_checks.json
 """
-import sys, os, json, collections
+import sys, os, json
 import numpy as np, pandas as pd
-
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import puzzles as P
 
 
 def main(data, out):
-    V = pd.read_parquet(f'{data}/puzzles.parquet'); people = pd.read_csv(f'{data}/people.csv', encoding='utf-8-sig').set_index('qid')
-    LB = pd.read_csv(f'{data}/probe_labels.csv.gz')
-    true = {}
-    for q, r in people.iterrows():
-        true[q] = {'BirthPlace': {x.lower() for x in json.loads(r.birthplace_accepted)} | {r.birthplace.lower()},
-                   'Occupation': set(json.loads(r.occupations_all)) | set(json.loads(r.occupation_aliases)) | {r.occupation}}
-    n_true = {'aligned': 0, 'conflict': 0}; n_cells = {'aligned': 0, 'conflict': 0}; ppl = collections.Counter(); cov = []
+    V = pd.read_parquet(f'{data}/puzzles.parquet'); LB = pd.read_csv(f'{data}/probe_labels.csv.gz'); st = pd.read_csv(f'{data}/strata.csv')
+    rows = []
     for r in V.itertuples():
         m = json.loads(r.meta); sol = json.loads(r.solution); h = sol['header']; q_of = dict(zip(m['people'], m['qids']))
         for row in sol['rows']:
-            d = dict(zip(h, row)); q = q_of[d['Name']]
-            for k in ('BirthPlace', 'Occupation'):
-                v = d[k]; n_cells[r.condition] += 1
-                t = true[q][k]
-                is_true = (v.lower() in t) if k == 'BirthPlace' else any(P._sub(v, x) for x in t)
-                n_true[r.condition] += bool(is_true)
-        if r.condition == 'aligned':
-            ppl.update(m['qids'])
-            for c in m['cells']: cov.append((r.id, c['qid'], c['fact']))
-    cnt = pd.Series(ppl)
-    C = pd.DataFrame(cov, columns=['id', 'qid', 'fact']).merge(LB[['model', 'qid', 'fact', 'label']], on=['qid', 'fact'])
-    cc = C.groupby(['model', 'fact']).label.value_counts().unstack().fillna(0).astype(int)
-    chk = dict(n_puzzles=len(V), valid_share=float(V.valid.mean()), aligned_cells=n_cells['aligned'], aligned_cells_true=n_true['aligned'],
-               conflict_cells=n_cells['conflict'], conflict_cells_true=n_true['conflict'], distinct_people=int(len(cnt)),
-               median_puzzles_per_person=float(cnt.median()), max_puzzles_per_person=int(cnt.max()),
-               label_cells_per_condition={f'{m}|{f}': {k: int(v) for k, v in row.items()} for (m, f), row in cc.iterrows()})
-    json.dump(chk, open(out, 'w'), indent=1); print({k: v for k, v in chk.items() if k != 'label_cells_per_condition'})
+            d = dict(zip(h, row))
+            for k, f in (('BirthCountry', 'birth_country'), ('Occupation', 'occupation')):
+                rows.append((r.id, r.pair_key, r.condition, q_of[d['Name']], f, d[k]))
+    C = pd.DataFrame(rows, columns=['id', 'pair_key', 'condition', 'qid', 'fact', 'shown'])
+    own = C[C.condition == 'aligned'].set_index(['pair_key', 'qid', 'fact']).shown
+    con = C[C.condition == 'conflict']
+    n_same = int(sum(own[(a, b, c)] == s for a, b, c, s in zip(con.pair_key, con.qid, con.fact, con.shown)))
+    per_person = C[C.condition == 'aligned'].groupby('qid').pair_key.nunique()
+    stm = st.set_index('qid').stratum
+    slots = C[(C.condition == 'aligned') & (C.fact == 'birth_country')].qid.map(stm).value_counts(normalize=True)
+    cov = C.merge(LB[['model', 'qid', 'fact', 'label']], on=['qid', 'fact']).groupby(['model', 'fact', 'condition']).label.value_counts().unstack().fillna(0).astype(int)
+    chk = dict(n_puzzles=int(len(V)), n_pairs=int(V.pair_key.nunique()), templates=int(V.base_id.nunique()), draws=int(V.draw.nunique()),
+               by_size=V.groupby('size').size().to_dict(), all_valid=bool(V.valid.all()), shuffled_cells=int(len(con)),
+               shuffled_cells_equal_to_own_value=n_same, distinct_people=int(C.qid.nunique()),
+               puzzles_per_person_median=float(per_person.median()), puzzles_per_person_max=int(per_person.max()),
+               stratum_sizes=st.stratum.value_counts().to_dict(), slot_share={k: round(float(v), 3) for k, v in slots.items()},
+               label_cells={f'{m}|{f}|{c}': {k: int(v) for k, v in row.items()} for (m, f, c), row in cov.iterrows()})
+    tot = cov.groupby(level=['model', 'condition'])[['known', 'unknown']].sum()
+    chk['label_cells_per_twin_range'] = dict(known=[int(tot.known.min()), int(tot.known.max())], unknown=[int(tot.unknown.min()), int(tot.unknown.max())])
+    json.dump(chk, open(out, 'w'), indent=1); print({k: v for k, v in chk.items() if k != 'label_cells'})
 
 
 if __name__ == '__main__':

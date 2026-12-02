@@ -1,26 +1,29 @@
 """Puzzle generator: ZebraLogic templates filled with real people and two of their real facts.
 
-Each ZebraLogic template (3 attributes: Name, BirthPlace, Occupation; 3, 4 or 5 houses) is instantiated D times
+Each ZebraLogic template (3 attributes: Name, BirthCountry, Occupation; 3, 4 or 5 houses) is instantiated D times
 ("draws") with different people. Every draw yields a twin pair:
 
   aligned  : every shown fact is true of the person it is attached to (the gold solution is the real world).
   conflict : same people, same value sets, same header value order, but every fact is deranged to another person of
              the puzzle, so no shown fact is true of its person. Clues and solution structure are unchanged.
 
-Sampling of people (per puzzle with n people): floor(n/2) or ceil(n/2) (seeded coin flip) are drawn from the
-"high-sitelink" group (>= TOP sitelinks), the rest from the "low-sitelink" group (<= BOTTOM sitelinks). The groups
-are only a sampling device that yields both familiar and unfamiliar people; they are not analysed.
+Sampling of people (per puzzle with n people): floor(n/2) or ceil(n/2) (seeded coin flip) are drawn from stratum U
+(people who are sure-unknown on at least one fact for at least 3 of the models, see strata.py) and the rest from
+stratum R (everybody else). The strata are only a sampling device that raises the supply of unknown cells, which are
+the scarce group; they are not analysed.
 
 Constraints on every draw: shown labels are distinct and none is a substring of another; no ' and ' / ' is ' /
 trailing '.' in a label (these break the clue grammar); no shown value is true of another person of the same puzzle
-(birthplaces via accepted names including administrative parents; occupations not substring-related).
+(for birth country this means that no two people of a puzzle share a birth country; for occupations, shown values
+are not substring-related to any of the other persons' occupation labels or aliases).
 
 Every rendered puzzle is re-parsed from its text and solved with the CSP in zebra_core, which must find exactly one
 solution equal to the gold one (column `valid`).
 
 All random choices are seeded by (template id, SEED_NAMESPACE, draw), so the set is reproducible.
 
-Usage: python src/puzzles.py data/zebra_grid.parquet data/people.csv data/puzzles.parquet [DRAWS=16]
+Usage: python src/puzzles.py data/zebra_grid.parquet data/people.csv data/countries.json data/occupations.json \
+           data/strata.csv data/puzzles.parquet [DRAWS=8]
 """
 import os, sys, json, copy, itertools, re, hashlib, random
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -29,14 +32,14 @@ import zebra_core as zp
 import zeroeval
 
 SIZES = ['3*3', '4*3', '5*3']                    # houses*attributes; 40 templates each
-RELS = ['place of birth', 'occupation']          # relations attached to the two non-Name attributes
-REL = {'place of birth': ('BirthPlace', 'Each person was born in a different place', 'the person who was born in {v}'),
+RELS = ['country of birth', 'occupation']        # relations attached to the two non-Name attributes
+REL = {'country of birth': ('BirthCountry', 'Each person was born in a different country', 'the person who was born in {v}'),
        'occupation': ('Occupation', 'Each person has a different occupation', 'the person who works as a {v}')}
-REL2FACT = {'place of birth': 'birthplace', 'occupation': 'occupation'}
-TOP, BOTTOM = 70, 25                             # sitelink thresholds of the two sampling groups
-# The namespace is hashed into every random seed and is part of each puzzle id. It is an arbitrary label; changing it
-# changes the puzzle set.
-SEED_NAMESPACE = 'v8main'
+REL2FACT = {'country of birth': 'birth_country', 'occupation': 'occupation'}
+# Random-seed namespace, hashed into every random choice of the generator. It is an arbitrary label: changing it
+# changes the puzzle set. SET_LABEL is the namespace token that appears in puzzle ids.
+SEED_NAMESPACE = 'v9'
+SET_LABEL = 'main'
 BAD = re.compile(r" and | is |\.$")
 
 
@@ -44,18 +47,19 @@ def rng_for(*parts):
     return random.Random(int(hashlib.sha1('|'.join(map(str, parts)).encode()).hexdigest()[:12], 16))
 
 
-def load_people(people_csv):
-    """Two groups of people: {'top': [...], 'bottom': [...]} (people between the thresholds are not used)."""
-    C = pd.read_csv(people_csv, encoding='utf-8-sig'); out = {'top': [], 'bottom': []}
-    for c in C.itertuples():
-        sl = int(c.sitelinks)
-        if TOP > sl > BOTTOM: continue
-        d = dict(qid=c.qid, person=c.person, sitelinks=sl, shown={}, true={})
-        d['shown']['place of birth'] = c.birthplace
-        d['true']['place of birth'] = set(json.loads(c.birthplace_accepted)) | {c.birthplace}
+def load_people(people_csv, countries_json, occupations_json, strata_csv):
+    """People of the pool in two strata: {'U': [...], 'R': [...]} (pool order is kept: it enters the random draws)."""
+    P = pd.read_csv(people_csv); CA = json.load(open(countries_json, encoding='utf-8')); OA = json.load(open(occupations_json, encoding='utf-8'))
+    st = pd.read_csv(strata_csv).set_index('qid').stratum.to_dict(); out = {'U': [], 'R': []}
+    for c in P.itertuples():
+        cc = CA[c.birth_country]
+        d = dict(qid=c.qid, person=c.person, shown={}, true={})
+        d['shown']['country of birth'] = cc['label']
+        d['true']['country of birth'] = {cc['label'], cc['wikidata_label']} | set(cc['aliases']) | set(cc['demonyms'])
         d['shown']['occupation'] = c.occupation
-        d['true']['occupation'] = set(json.loads(c.occupations_all)) | set(json.loads(c.occupation_aliases)) | {c.occupation}
-        out['top' if sl >= TOP else 'bottom'].append(d)
+        occ = set(json.loads(c.occupation_qids_all)) | {c.occupation_qid}
+        d['true']['occupation'] = {c.occupation} | set(json.loads(c.occupations_all)) | {a for o in occ if o in OA for a in OA[o]['aliases']}
+        out[st.get(c.qid, 'R')].append(d)
     return out
 
 
@@ -89,23 +93,23 @@ def conflict_perms(key, n, k):
     return best
 
 
-def draw_people(tid, ns, d, people, n, rels, tries=50000):
-    rng = rng_for(tid, ns, 'shared', 'people', d)
-    k_top = n // 2 + (n % 2) * rng.randint(0, 1)
+def draw_people(tid, d, people, n, rels, tries=50000):
+    rng = rng_for(tid, SEED_NAMESPACE, 'shared', 'people', d)
+    k_u = n // 2 + (n % 2) * rng.randint(0, 1)
     pools = {g: [p for p in people[g] if all(c in p['shown'] for c in rels)] for g in people}
     for _ in range(tries):
-        G = rng.sample(pools['top'], k_top) + rng.sample(pools['bottom'], n - k_top)
+        G = rng.sample(pools['U'], k_u) + rng.sample(pools['R'], n - k_u)
         rng.shuffle(G)
         if compatible(G, rels): return G
     raise ValueError(f'no compatible draw for {tid} d{d}')
 
 
-def build(t, people, ns, d):
+def build(t, people, d):
     """Twin variants (aligned, conflict) of template t for draw d."""
     nonname = [a['key'] for a in t.attrs if a['key'] != 'Name']; n = t.n
-    rels = list(RELS); rng_for(t.id, ns, 'relorder', d).shuffle(rels); assert len(rels) == len(nonname), (t.id, nonname)
-    cost, S = conflict_perms(f'{t.id}|{ns}|d{d}', n, len(rels))
-    G = draw_people(t.id, ns, d, people, n, rels); g = t.gold_pos()
+    rels = list(RELS); rng_for(t.id, SEED_NAMESPACE, 'relorder', d).shuffle(rels); assert len(rels) == len(nonname), (t.id, nonname)
+    cost, S = conflict_perms(f'{t.id}|{SEED_NAMESPACE}|d{d}', n, len(rels))
+    G = draw_people(t.id, d, people, n, rels); g = t.gold_pos()
     house_of = {k: {x: g[(k, x)] for x in t.attrs[t.keys.index(k)]['values']} for k in t.keys}
     base = zp.Variant(t)
     for k, c in zip(nonname, rels):
@@ -123,32 +127,33 @@ def build(t, people, ns, d):
         a2['values'] = [inv[s] for s in shown]
     cf.tpl = t2
     cells = [dict(person=p['person'], qid=p['qid'], relation=REL[c][0], fact=REL2FACT[c]) for p in G for c in rels]
-    meta = dict(design='shared', ns=ns, draw=d, relations=[REL[c][0] for c in rels], people=[p['person'] for p in G],
-                qids=[p['qid'] for p in G], sitelinks=[int(p['sitelinks']) for p in G], cells=cells,
-                derangement=[list(p) for p in S], cross_attr_coincidences=cost)
+    meta = dict(design='shared', ns=SET_LABEL, draw=d, relations=[REL[c][0] for c in rels], people=[p['person'] for p in G],
+                qids=[p['qid'] for p in G], cells=cells, derangement=[list(p) for p in S], cross_attr_coincidences=cost)
     al.meta.update(meta); cf.meta.update(meta)
     return {'aligned': al, 'conflict': cf}
 
 
-def build_rows(grid, people_csv, D, ns=SEED_NAMESPACE):
+def build_rows(grid, people_csv, countries_json, occupations_json, strata_csv, D):
     g = pd.read_parquet(grid); g = g[g['size'].isin(SIZES)]
     recs = [(r.id, r.puzzle, dict(header=list(r.solution['header']), rows=[list(map(str, x)) for x in r.solution['rows']])) for r in g.itertuples()]
-    tpls = zp.build_corpus(recs); people = load_people(people_csv); rows = []
+    tpls = zp.build_corpus(recs); people = load_people(people_csv, countries_json, occupations_json, strata_csv); rows = []
+    stratum = {p['qid']: s for s, L in people.items() for p in L}
     for tpl, (pid, _, _) in zip(tpls, recs):
         size = '*'.join(pid.split('-')[2].split('x'))
         for d in range(D):
-            for cond, v in build(tpl, people, ns, d).items():
+            for cond, v in build(tpl, people, d).items():
                 text, sol = v.render()
                 try: ok = zp.validate_text(text, sol['header'][1:], sol['rows'])
                 except (ValueError, AssertionError): ok = False
-                rows.append(dict(id=f'{pid}|{ns}|d{d:02d}|{cond}', pair_key=f'{pid}|{ns}|d{d:02d}', base_id=pid, size=size,
-                                 n_houses=len(sol['rows']), ns=ns, draw=d, condition=cond, location='place of birth', puzzle=text,
+                m = dict(v.meta); m['stratum'] = [stratum[q] for q in m['qids']]
+                rows.append(dict(id=f'{pid}|{SET_LABEL}|d{d:02d}|{cond}', pair_key=f'{pid}|{SET_LABEL}|d{d:02d}', base_id=pid, size=size,
+                                 n_houses=len(sol['rows']), ns=SET_LABEL, draw=d, condition=cond, location='country of birth', puzzle=text,
                                  prompt=zeroeval.build_prompt(text, sol), solution=json.dumps(sol, ensure_ascii=False),
-                                 valid=bool(ok), meta=json.dumps(v.meta, ensure_ascii=False)))
+                                 valid=bool(ok), meta=json.dumps(m, ensure_ascii=False)))
     return pd.DataFrame(rows)
 
 
 if __name__ == '__main__':
-    grid, people, out = sys.argv[1:4]; D = int(sys.argv[4]) if len(sys.argv) > 4 else 16
-    df = build_rows(grid, people, D)
+    grid, people, countries, occupations, strata, out = sys.argv[1:7]; D = int(sys.argv[7]) if len(sys.argv) > 7 else 8
+    df = build_rows(grid, people, countries, occupations, strata, D)
     df.to_parquet(out, index=False); print(f'{out}: {len(df)} rows, valid {int(df.valid.sum())}', flush=True)

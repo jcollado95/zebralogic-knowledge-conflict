@@ -1,0 +1,15 @@
+model,known_cells,unknown_cells,answered_rate,rate_source,proj_known_x075,proj_unknown_x075,valid_ge_30pct,meets_200
+Llama-3.2-1B-Instruct,3335,1570,0.08,preliminary run,199,94,False,False
+Llama-3.1-8B-Instruct,4476,934,0.353,preliminary run,1185,247,True,True
+Qwen3.5-0.8B,2315,1966,0.112,preliminary run,194,165,False,False
+Qwen3.5-9B,3957,1295,0.998,preliminary run,2963,969,True,True
+gemma-3-1b-it,2329,2033,0.052,preliminary run,91,79,False,False
+gemma-3-12b-it,3903,1164,0.922,preliminary run,2700,805,True,True
+gemma-4-E2B-it,3123,1614,0.991,preliminary run,2322,1200,True,True
+gemma-4-12B-it,3250,1384,0.981,preliminary run,2391,1018,True,True
+Qwen3.5-2B,3051,1332,0.849,preliminary run,1943,848,True,True
+Qwen3.5-4B,3618,1350,0.998,proxy: Qwen3.5-9B,2709,1010,True,True
+Llama-3.2-3B-Instruct,3904,1244,0.353,proxy: Llama-3.1-8B-Instruct,1033,329,True,True
+gemma-3-4b-it,3524,1394,0.922,proxy: gemma-3-12b-it,2437,964,True,True
+Ministral-3-3B-Reasoning-2512,3404,1409,0.935,preliminary run,2387,988,True,True
+Ministral-3-8B-Reasoning-2512,3745,1240,0.935,preliminary run,2626,869,True,True

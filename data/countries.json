@@ -1,0 +1,1984 @@
+{
+"Q30": {
+"label": "United States",
+"wikidata_label": "United States",
+"aliases": [
+"'Murica",
+"Merica",
+"Murica",
+"U. S.",
+"U. S. A.",
+"U.S. of America",
+"US of A",
+"US of America",
+"United States of America",
+"the States",
+"the U.S.",
+"the U.S. of A",
+"the U.S. of America",
+"the U.S.A.",
+"the US",
+"the US of A",
+"the US of America",
+"the USA",
+"the United States",
+"the United States of America"
+],
+"demonyms": [
+"American",
+"Americans"
+]
+},
+"Q145": {
+"label": "United Kingdom",
+"wikidata_label": "United Kingdom",
+"aliases": [
+"G B",
+"Great Britain",
+"Great Britain and Northern Ireland",
+"U K",
+"United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"the United Kingdom",
+"the United Kingdom of Great Britain and Northern Ireland"
+],
+"demonyms": [
+"British",
+"Briton"
+]
+},
+"Q183": {
+"label": "Germany",
+"wikidata_label": "Germany",
+"aliases": [
+"BRD",
+"DE",
+"DEU",
+"FRG",
+"Federal Republic of Germany"
+],
+"demonyms": [
+"German"
+]
+},
+"Q142": {
+"label": "France",
+"wikidata_label": "France",
+"aliases": [
+"French Republic"
+],
+"demonyms": [
+"French"
+]
+},
+"Q38": {
+"label": "Italy",
+"wikidata_label": "Italy",
+"aliases": [
+"Italian Republic",
+"Republic of Italy"
+],
+"demonyms": [
+"Italian"
+]
+},
+"Q159": {
+"label": "Russia",
+"wikidata_label": "Russia",
+"aliases": [
+"Russian Federation"
+],
+"demonyms": [
+"Russian"
+]
+},
+"Q17": {
+"label": "Japan",
+"wikidata_label": "Japan",
+"aliases": [
+"Iapan",
+"Iapon",
+"Land of Rising Sun",
+"Land of the Rising Sun",
+"Nihon-koku",
+"Nippon-koku",
+"State of Japan"
+],
+"demonyms": [
+"Japanese"
+]
+},
+"Q29": {
+"label": "Spain",
+"wikidata_label": "Spain",
+"aliases": [
+"Kingdom of Spain"
+],
+"demonyms": [
+"Spaniard",
+"Spanish"
+]
+},
+"Q668": {
+"label": "India",
+"wikidata_label": "India",
+"aliases": [
+"Al Hind",
+"Bharat Ganarajya",
+"Bharata",
+"Bharatvarsh",
+"Hindoostan",
+"Hindustan",
+"Indostan",
+"Republic of India",
+"Tenjiku",
+"Tianzhu"
+],
+"demonyms": [
+"Indian"
+]
+},
+"Q16": {
+"label": "Canada",
+"wikidata_label": "Canada",
+"aliases": [
+"CA",
+"CAN"
+],
+"demonyms": [
+"Canadian",
+"Canadians"
+]
+},
+"Q36": {
+"label": "Poland",
+"wikidata_label": "Poland",
+"aliases": [
+"Republic of Poland"
+],
+"demonyms": [
+"Polish"
+]
+},
+"Q34": {
+"label": "Sweden",
+"wikidata_label": "Sweden",
+"aliases": [
+"Kingdom of Sweden",
+"Swedish Kingdom",
+"se"
+],
+"demonyms": [
+"Swedish"
+]
+},
+"Q212": {
+"label": "Ukraine",
+"wikidata_label": "Ukraine",
+"aliases": [
+"Ukr.",
+"Ukrainia",
+"Ukraïna"
+],
+"demonyms": []
+},
+"Q55": {
+"label": "Netherlands",
+"wikidata_label": "Netherlands",
+"aliases": [
+"Nederlanden",
+"de Nederlanden",
+"the Netherlands"
+],
+"demonyms": [
+"Dutch"
+]
+},
+"Q155": {
+"label": "Brazil",
+"wikidata_label": "Brazil",
+"aliases": [
+"Federative Republic of Brazil"
+],
+"demonyms": [
+"Brazilian",
+"Brazilians"
+]
+},
+"Q148": {
+"label": "China",
+"wikidata_label": "People's Republic of China",
+"aliases": [
+"China PR",
+"Communist China",
+"P.R.C.",
+"PR China",
+"Red China",
+"The PRC",
+"cn",
+"the People's Republic of China"
+],
+"demonyms": [
+"Chinese"
+]
+},
+"Q213": {
+"label": "Czech Republic",
+"wikidata_label": "Czech Republic",
+"aliases": [
+"Czechia",
+"the Czech Republic"
+],
+"demonyms": [
+"Czech"
+]
+},
+"Q40": {
+"label": "Austria",
+"wikidata_label": "Austria",
+"aliases": [
+"Republic of Austria"
+],
+"demonyms": [
+"Austrian"
+]
+},
+"Q43": {
+"label": "Turkey",
+"wikidata_label": "Turkey",
+"aliases": [
+"Republic of Turkey",
+"Republic of Türkiye"
+],
+"demonyms": [
+"Turkish"
+]
+},
+"Q408": {
+"label": "Australia",
+"wikidata_label": "Australia",
+"aliases": [
+"'Straya",
+"Aussieland",
+"Commonwealth of Australia",
+"Down Under",
+"New Holland",
+"New Hollandia",
+"Nova Hollandia",
+"Oz",
+"Stralia",
+"Straya",
+"Stria",
+"The Commonwealth of Australia"
+],
+"demonyms": [
+"Aussie",
+"Aussies",
+"Australian",
+"Australians"
+]
+},
+"Q39": {
+"label": "Switzerland",
+"wikidata_label": "Switzerland",
+"aliases": [
+"Confoederatio Helvetica",
+"Swiss",
+"Swiss Confederation"
+],
+"demonyms": [
+"Swiss"
+]
+},
+"Q414": {
+"label": "Argentina",
+"wikidata_label": "Argentina",
+"aliases": [
+"Argentine Republic",
+"Republic of Argentina",
+"Republica Argentina"
+],
+"demonyms": [
+"Argentine",
+"Argentinian"
+]
+},
+"Q31": {
+"label": "Belgium",
+"wikidata_label": "Belgium",
+"aliases": [
+"Kingdom of Belgium"
+],
+"demonyms": [
+"Belgian"
+]
+},
+"Q28": {
+"label": "Hungary",
+"wikidata_label": "Hungary",
+"aliases": [],
+"demonyms": [
+"Hungarian"
+]
+},
+"Q20": {
+"label": "Norway",
+"wikidata_label": "Norway",
+"aliases": [
+"Kingdom of Norway"
+],
+"demonyms": [
+"Norwegian"
+]
+},
+"Q96": {
+"label": "Mexico",
+"wikidata_label": "Mexico",
+"aliases": [
+"MXN",
+"Mexican Republic",
+"Mexican United States",
+"US of M",
+"United Mexican States",
+"United States of Mexico",
+"mx"
+],
+"demonyms": [
+"Mexican",
+"Mexicans"
+]
+},
+"Q218": {
+"label": "Romania",
+"wikidata_label": "Romania",
+"aliases": [
+"Roumania",
+"Rumania"
+],
+"demonyms": [
+"Romanian"
+]
+},
+"Q35": {
+"label": "Denmark",
+"wikidata_label": "Denmark",
+"aliases": [
+"Danemark",
+"Dania",
+"Danmark",
+"Denmark proper",
+"TAN",
+"dk",
+"metropolitan Denmark"
+],
+"demonyms": [
+"Dane",
+"Danish"
+]
+},
+"Q33": {
+"label": "Finland",
+"wikidata_label": "Finland",
+"aliases": [
+"Finnia",
+"Land of Thousand Lakes",
+"Republic of Finland",
+"Republiken Finland",
+"Suomen tasavalta",
+"fi"
+],
+"demonyms": [
+"Finn",
+"Finnish"
+]
+},
+"Q41": {
+"label": "Greece",
+"wikidata_label": "Greece",
+"aliases": [
+"Greek Republic",
+"Hellas, Greece",
+"Hellenic Republic",
+"el",
+"gr"
+],
+"demonyms": [
+"Greek"
+]
+},
+"Q27": {
+"label": "Ireland",
+"wikidata_label": "Ireland",
+"aliases": [
+"Irish Republic",
+"Republic of Ireland",
+"Southern Ireland"
+],
+"demonyms": [
+"Irish"
+]
+},
+"Q884": {
+"label": "South Korea",
+"wikidata_label": "South Korea",
+"aliases": [
+"Choson",
+"Daehan Minguk",
+"Daehanminguk",
+"Hanguk",
+"Korea (South)",
+"Korea Republic",
+"Rep. Korea",
+"Republic of Korea",
+"S. Korea",
+"Silla"
+],
+"demonyms": [
+"South Korean"
+]
+},
+"Q1033": {
+"label": "Nigeria",
+"wikidata_label": "Nigeria",
+"aliases": [
+"Federal Republic of Nigeria",
+"Naija"
+],
+"demonyms": [
+"Nigerian",
+"Nigerians"
+]
+},
+"Q224": {
+"label": "Croatia",
+"wikidata_label": "Croatia",
+"aliases": [
+"RH",
+"Republic of Croatia"
+],
+"demonyms": [
+"Croatian"
+]
+},
+"Q79": {
+"label": "Egypt",
+"wikidata_label": "Egypt",
+"aliases": [
+"Arab Rep. Egypt",
+"Arab Republic of Egypt",
+"Misr",
+"Rep. Egypt",
+"Republic of Egypt"
+],
+"demonyms": [
+"Egyptian"
+]
+},
+"Q258": {
+"label": "South Africa",
+"wikidata_label": "South Africa",
+"aliases": [
+"R.S.A.",
+"RSA",
+"Republic of South Africa",
+"SA",
+"zaf"
+],
+"demonyms": [
+"South African"
+]
+},
+"Q794": {
+"label": "Iran",
+"wikidata_label": "Iran",
+"aliases": [
+"IRI",
+"Islamic Rep. Iran",
+"Islamic Republic of Iran",
+"ir"
+],
+"demonyms": [
+"Iranian",
+"Persian"
+]
+},
+"Q215": {
+"label": "Slovenia",
+"wikidata_label": "Slovenia",
+"aliases": [
+"Republic of Slovenia",
+"Slovenija",
+"si",
+"slo",
+"svn"
+],
+"demonyms": [
+"Slovene",
+"Slovenian"
+]
+},
+"Q191": {
+"label": "Estonia",
+"wikidata_label": "Estonia",
+"aliases": [
+"Eesti Vabariik",
+"Estland",
+"Republic of Estonia",
+"ee"
+],
+"demonyms": [
+"Estonian"
+]
+},
+"Q230": {
+"label": "Georgia",
+"wikidata_label": "Georgia",
+"aliases": [
+"Georgia (Sakartvelo)",
+"Georgia (country)",
+"Republic of Georgia",
+"Sakartvelo"
+],
+"demonyms": [
+"Georgian"
+]
+},
+"Q225": {
+"label": "Bosnia and Herzegovina",
+"wikidata_label": "Bosnia and Herzegovina",
+"aliases": [
+"B&H",
+"Bosnia & Herzegovina",
+"Bosnia and Hercegovina",
+"Bosnia-Herzegovina",
+"ba"
+],
+"demonyms": [
+"Bosnian",
+"Herzegovinian"
+]
+},
+"Q214": {
+"label": "Slovakia",
+"wikidata_label": "Slovakia",
+"aliases": [
+"SK",
+"SVK",
+"Slovak Republic"
+],
+"demonyms": [
+"Slovak"
+]
+},
+"Q262": {
+"label": "Algeria",
+"wikidata_label": "Algeria",
+"aliases": [
+"Djazaïr",
+"Dzayer",
+"People's Democratic Republic of Algeria"
+],
+"demonyms": [
+"Algerian"
+]
+},
+"Q184": {
+"label": "Belarus",
+"wikidata_label": "Belarus",
+"aliases": [
+"Belorussia",
+"Bielaruś",
+"Bielorussia",
+"Byeloruss",
+"Byelorussia",
+"Republic of Belarus",
+"Respublika Belarus'",
+"Respublika Bielaruś",
+"White Russia",
+"White Ruthenia",
+"by"
+],
+"demonyms": [
+"Belarusian"
+]
+},
+"Q851": {
+"label": "Saudi Arabia",
+"wikidata_label": "Saudi Arabia",
+"aliases": [
+"Kingdom of Saudi Arabia",
+"Saudi"
+],
+"demonyms": []
+},
+"Q843": {
+"label": "Pakistan",
+"wikidata_label": "Pakistan",
+"aliases": [
+"Hồi Quốc",
+"Islamic Republic of Pakistan",
+"Republic of Pakistan",
+"Tây Hồi",
+"pk"
+],
+"demonyms": [
+"Pakistani"
+]
+},
+"Q403": {
+"label": "Serbia",
+"wikidata_label": "Serbia",
+"aliases": [
+"RS",
+"Republic of Serbia"
+],
+"demonyms": [
+"Serbian"
+]
+},
+"Q298": {
+"label": "Chile",
+"wikidata_label": "Chile",
+"aliases": [
+"CHI",
+"Republic of Chile"
+],
+"demonyms": [
+"Chilean"
+]
+},
+"Q45": {
+"label": "Portugal",
+"wikidata_label": "Portugal",
+"aliases": [
+"POR",
+"Portuguese Republic"
+],
+"demonyms": [
+"Portuguese"
+]
+},
+"Q252": {
+"label": "Indonesia",
+"wikidata_label": "Indonesia",
+"aliases": [
+"Republic of Indonesia",
+"id"
+],
+"demonyms": [
+"Indonesian"
+]
+},
+"Q211": {
+"label": "Latvia",
+"wikidata_label": "Latvia",
+"aliases": [
+"Latveja",
+"Latvejas Republika",
+"Latvian Republic",
+"Latvija",
+"Latvijas Republika",
+"Leţmо̄",
+"Leţmо̄ Vabāmо̄",
+"Republic of Latvia",
+"lv"
+],
+"demonyms": [
+"Latvian",
+"Latvians"
+]
+},
+"Q739": {
+"label": "Colombia",
+"wikidata_label": "Colombia",
+"aliases": [
+"Colombiá",
+"Republic of Colombia",
+"The Republic of Colombia"
+],
+"demonyms": [
+"Colombian"
+]
+},
+"Q419": {
+"label": "Peru",
+"wikidata_label": "Peru",
+"aliases": [
+"Republic of Peru",
+"Republica del Peru",
+"pe",
+"per"
+],
+"demonyms": [
+"Peruvian"
+]
+},
+"Q77": {
+"label": "Uruguay",
+"wikidata_label": "Uruguay",
+"aliases": [
+"Eastern Republic of Uruguay",
+"Oriental Republic of Uruguay",
+"URU",
+"uy"
+],
+"demonyms": [
+"Uruguayan"
+]
+},
+"Q37": {
+"label": "Lithuania",
+"wikidata_label": "Lithuania",
+"aliases": [
+"Republic of Lithuania"
+],
+"demonyms": [
+"Lithuanian"
+]
+},
+"Q227": {
+"label": "Azerbaijan",
+"wikidata_label": "Azerbaijan",
+"aliases": [
+"Republic of Azerbaijan"
+],
+"demonyms": [
+"Azerbaijani",
+"Azerbaijanis",
+"Azeri",
+"Azeris"
+]
+},
+"Q1028": {
+"label": "Morocco",
+"wikidata_label": "Morocco",
+"aliases": [
+"Kingdom of Morocco",
+"Lmaġrib",
+"Maroc",
+"Marocco",
+"al-Maġrib"
+],
+"demonyms": [
+"Moroccan"
+]
+},
+"Q664": {
+"label": "New Zealand",
+"wikidata_label": "New Zealand",
+"aliases": [
+"Aotearoa New Zealand",
+"Dominion of New Zealand",
+"nz"
+],
+"demonyms": [
+"New Zealand",
+"New Zealander"
+]
+},
+"Q801": {
+"label": "Israel",
+"wikidata_label": "Israel",
+"aliases": [
+"State of Israel",
+"Yisrael",
+"il"
+],
+"demonyms": [
+"Israeli",
+"Israelis"
+]
+},
+"Q232": {
+"label": "Kazakhstan",
+"wikidata_label": "Kazakhstan",
+"aliases": [
+"Republic of Kazakhstan",
+"Republic of Qazaqstan",
+"kz"
+],
+"demonyms": [
+"Kazakh",
+"Kazakhstani"
+]
+},
+"Q241": {
+"label": "Cuba",
+"wikidata_label": "Cuba",
+"aliases": [
+"Republic of Cuba",
+"cu"
+],
+"demonyms": [
+"Cuban"
+]
+},
+"Q858": {
+"label": "Syria",
+"wikidata_label": "Syria",
+"aliases": [
+"Syrian Arab Republic",
+"Sūriyā"
+],
+"demonyms": [
+"Syrian"
+]
+},
+"Q796": {
+"label": "Iraq",
+"wikidata_label": "Iraq",
+"aliases": [
+"Republic of Iraq",
+"iq"
+],
+"demonyms": [
+"Iraqi"
+]
+},
+"Q1041": {
+"label": "Senegal",
+"wikidata_label": "Senegal",
+"aliases": [
+"Republic of Senegal"
+],
+"demonyms": [
+"Senegalese"
+]
+},
+"Q117": {
+"label": "Ghana",
+"wikidata_label": "Ghana",
+"aliases": [],
+"demonyms": [
+"Ghanaian"
+]
+},
+"Q222": {
+"label": "Albania",
+"wikidata_label": "Albania",
+"aliases": [
+"People's Republic of Albania",
+"People's Socialist Republic of Albania",
+"Republic of Albania",
+"Republika Popullore Socialiste e Shqiperise",
+"Republika Popullore e Shqiperise",
+"Shqipërisë"
+],
+"demonyms": [
+"Albanian",
+"Albanians"
+]
+},
+"Q717": {
+"label": "Venezuela",
+"wikidata_label": "Venezuela",
+"aliases": [
+"BR Venezuela",
+"Bolivarian Republic of Venezuela",
+"Republic of Venezuela"
+],
+"demonyms": [
+"Venezuelan",
+"Venezuelans"
+]
+},
+"Q865": {
+"label": "Taiwan",
+"wikidata_label": "Taiwan",
+"aliases": [
+"China, Republic of",
+"Chinese Republic",
+"Chinese Taipei",
+"Chunghwa Minkuo",
+"Chunghwa Minkwo",
+"Free China",
+"Nationalist China",
+"ROC",
+"Republic of China",
+"Republic of China (Taiwan)",
+"TW",
+"TWN",
+"Taiwan",
+"Taiwan ROC",
+"The ROC"
+],
+"demonyms": [
+"Taiwan",
+"Taiwanese",
+"taiwanese"
+]
+},
+"Q916": {
+"label": "Angola",
+"wikidata_label": "Angola",
+"aliases": [
+"Ngola",
+"Republic of Angola",
+"ao"
+],
+"demonyms": [
+"Angolan"
+]
+},
+"Q221": {
+"label": "North Macedonia",
+"wikidata_label": "North Macedonia",
+"aliases": [
+"FYR Macedonia",
+"Former Yugoslav Republic of Macedonia",
+"MK",
+"MKD",
+"Macedonia",
+"Makedonia",
+"NM",
+"Republic of Macedonia",
+"Republic of North Macedonia"
+],
+"demonyms": [
+"Macedonian"
+]
+},
+"Q219": {
+"label": "Bulgaria",
+"wikidata_label": "Bulgaria",
+"aliases": [
+"Bulgarian Republic",
+"Republic of Bulgaria"
+],
+"demonyms": [
+"Bulgarian"
+]
+},
+"Q928": {
+"label": "Philippines",
+"wikidata_label": "Philippines",
+"aliases": [
+"Philippine Islands",
+"RP",
+"Republic of the Philippines",
+"The Philippines"
+],
+"demonyms": [
+"Filipina",
+"Filipino",
+"Philippine"
+]
+},
+"Q766": {
+"label": "Jamaica",
+"wikidata_label": "Jamaica",
+"aliases": [
+"Commonwealth of Jamaica",
+"JA"
+],
+"demonyms": [
+"Jamaican"
+]
+},
+"Q1008": {
+"label": "Ivory Coast",
+"wikidata_label": "Ivory Coast",
+"aliases": [
+"Cote Ivoire",
+"Cote d'Ivoire",
+"Cote d'lvoire",
+"Cote-d'Ivoire",
+"Côte-d'Ivoire",
+"Republic of Cote d'Ivoire",
+"Republic of Côte d'Ivoire",
+"Republic of Ivory Coast",
+"Republic of the Ivory Coast",
+"The Ivory Coast",
+"ci"
+],
+"demonyms": [
+"Ivoirian",
+"Ivorian"
+]
+},
+"Q854": {
+"label": "Sri Lanka",
+"wikidata_label": "Sri Lanka",
+"aliases": [
+"Ceylan",
+"Democratic Socialist Republic of Sri Lanka",
+"Lanka, Sri",
+"SRI",
+"Serendib",
+"Srilanka",
+"Taprobane",
+"ce",
+"lk",
+"lke",
+"sri"
+],
+"demonyms": [
+"Sri Lankan"
+]
+},
+"Q833": {
+"label": "Malaysia",
+"wikidata_label": "Malaysia",
+"aliases": [
+"Federation of Malaysia",
+"Malaysia Federation"
+],
+"demonyms": [
+"Malaysian"
+]
+},
+"Q869": {
+"label": "Thailand",
+"wikidata_label": "Thailand",
+"aliases": [
+"Kingdom of Siam",
+"Kingdom of Thailand",
+"Prathet Thai",
+"Ratcha-anachak Thai",
+"Thai",
+"The Kingdom of Siam",
+"The Kingdom of Thailand",
+"th"
+],
+"demonyms": [
+"Thai"
+]
+},
+"Q265": {
+"label": "Uzbekistan",
+"wikidata_label": "Uzbekistan",
+"aliases": [
+"Republic of Uzbekistan"
+],
+"demonyms": [
+"Uzbek",
+"Uzbekistani"
+]
+},
+"Q217": {
+"label": "Moldova",
+"wikidata_label": "Moldova",
+"aliases": [
+"Moldavia",
+"Republic of Moldova",
+"Republica Moldova"
+],
+"demonyms": [
+"Moldavian",
+"Moldovan"
+]
+},
+"Q189": {
+"label": "Iceland",
+"wikidata_label": "Iceland",
+"aliases": [
+"Icelandic republic",
+"Isl.",
+"Republic of Iceland",
+"Ysland"
+],
+"demonyms": []
+},
+"Q822": {
+"label": "Lebanon",
+"wikidata_label": "Lebanon",
+"aliases": [
+"Lebanese Republic",
+"Lubnan",
+"Republic of Lebanon",
+"State of Lebanon",
+"lb"
+],
+"demonyms": [
+"Lebanese"
+]
+},
+"Q792": {
+"label": "El Salvador",
+"wikidata_label": "El Salvador",
+"aliases": [
+"ESA",
+"Republic of El Salvador",
+"Salvador",
+"sv"
+],
+"demonyms": [
+"Salvadoran"
+]
+},
+"Q902": {
+"label": "Bangladesh",
+"wikidata_label": "Bangladesh",
+"aliases": [
+"Bangla Desh",
+"Country of Bengal",
+"Land of Bengal",
+"People's Republic of Bangladesh",
+"bd"
+],
+"demonyms": [
+"Bangladeshi"
+]
+},
+"Q974": {
+"label": "Democratic Republic of the Congo",
+"wikidata_label": "Democratic Republic of the Congo",
+"aliases": [
+"COD",
+"Congo (Kinshasa)",
+"D.R.C.",
+"DR Congo",
+"DRC",
+"Dem. Rep. Congo",
+"Dem. Republic of Congo",
+"Dem. Republic of the Congo",
+"Democratic Republic of Congo",
+"cd"
+],
+"demonyms": [
+"Congolese"
+]
+},
+"Q236": {
+"label": "Montenegro",
+"wikidata_label": "Montenegro",
+"aliases": [
+"Republic of Montenegro"
+],
+"demonyms": [
+"Montenegrin"
+]
+},
+"Q399": {
+"label": "Armenia",
+"wikidata_label": "Armenia",
+"aliases": [
+"Hayastani Hanrapetut’yun",
+"Republic of Armenia",
+"Հայաստան"
+],
+"demonyms": [
+"Armenian"
+]
+},
+"Q889": {
+"label": "Afghanistan",
+"wikidata_label": "Afghanistan",
+"aliases": [
+"Affghanistan",
+"Affghanisthan",
+"Affghaunistan",
+"Afghania",
+"Afghanisthan",
+"Afghaunistan",
+"Afghaunistaun"
+],
+"demonyms": [
+"Afghan"
+]
+},
+"Q229": {
+"label": "Cyprus",
+"wikidata_label": "Cyprus",
+"aliases": [
+"Greek Administration of Southern Cyprus",
+"Greek Cypriot State",
+"Republic of Cyprus"
+],
+"demonyms": [
+"Cypriot"
+]
+},
+"Q948": {
+"label": "Tunisia",
+"wikidata_label": "Tunisia",
+"aliases": [
+"Republic of Tunisia",
+"Tunisian Republic",
+"tn"
+],
+"demonyms": [
+"Tunisian"
+]
+},
+"Q912": {
+"label": "Mali",
+"wikidata_label": "Mali",
+"aliases": [
+"Republic of Mali",
+"ml"
+],
+"demonyms": [
+"Malian"
+]
+},
+"Q881": {
+"label": "Vietnam",
+"wikidata_label": "Vietnam",
+"aliases": [
+"SRV",
+"Socialist Republic of Viet Nam",
+"VIE",
+"VNM"
+],
+"demonyms": [
+"Vietnamese"
+]
+},
+"Q836": {
+"label": "Myanmar",
+"wikidata_label": "Myanmar",
+"aliases": [
+"Birmania",
+"MM",
+"MMR",
+"Republic of the Union of Myanmar",
+"Union of Burma"
+],
+"demonyms": [
+"Burmese",
+"Myanma"
+]
+},
+"Q810": {
+"label": "Jordan",
+"wikidata_label": "Jordan",
+"aliases": [
+"Giordania",
+"HKJ",
+"Hashemite Kingdom of Jordan",
+"ISO 3166-1:JO",
+"Kingdom of Jordan",
+"State of Jordan",
+"Yarden"
+],
+"demonyms": [
+"Jordanian"
+]
+},
+"Q733": {
+"label": "Paraguay",
+"wikidata_label": "Paraguay",
+"aliases": [
+"Heart of South America",
+"Republic of Paraguay"
+],
+"demonyms": [
+"Paraguayan"
+]
+},
+"Q711": {
+"label": "Mongolia",
+"wikidata_label": "Mongolia",
+"aliases": [
+"Mongol State",
+"State of Mongolia"
+],
+"demonyms": [
+"Mongol",
+"Mongolian"
+]
+},
+"Q863": {
+"label": "Tajikistan",
+"wikidata_label": "Tajikistan",
+"aliases": [
+"Republic of Tajikistan",
+"tj"
+],
+"demonyms": [
+"Tajikistani"
+]
+},
+"Q219060": {
+"label": "Palestine",
+"wikidata_label": "Palestine",
+"aliases": [
+"PSE",
+"State of Palestine"
+],
+"demonyms": [
+"Palestinian"
+]
+},
+"Q736": {
+"label": "Ecuador",
+"wikidata_label": "Ecuador",
+"aliases": [
+"Republic of Ecuador",
+"Republic of Equator",
+"Republic of the Equator",
+"The Ecuadorian State"
+],
+"demonyms": [
+"Ecuadoran",
+"Ecuadorian"
+]
+},
+"Q115": {
+"label": "Ethiopia",
+"wikidata_label": "Ethiopia",
+"aliases": [
+"Federal Democratic Republic of Ethiopia",
+"et"
+],
+"demonyms": [
+"Ethiopian"
+]
+},
+"Q244": {
+"label": "Barbados",
+"wikidata_label": "Barbados",
+"aliases": [
+"BAR",
+"Barbadoes",
+"bb"
+],
+"demonyms": [
+"Barbadian"
+]
+},
+"Q1036": {
+"label": "Uganda",
+"wikidata_label": "Uganda",
+"aliases": [
+"+256",
+"Ouganda",
+"Pearl of Africa",
+"Republic of Uganda",
+"The Republic of Uganda",
+"Ugandah",
+"ug"
+],
+"demonyms": [
+"Ugandan"
+]
+},
+"Q1013": {
+"label": "Lesotho",
+"wikidata_label": "Lesotho",
+"aliases": [
+"Kingdom of Lesotho",
+"LES",
+"The Mountain Kingdom",
+"ls"
+],
+"demonyms": [
+"Basotho",
+"Mosotho"
+]
+},
+"Q114": {
+"label": "Kenya",
+"wikidata_label": "Kenya",
+"aliases": [
+"Republic of Kenya",
+"ke"
+],
+"demonyms": [
+"Kenyan"
+]
+},
+"Q1246": {
+"label": "Kosovo",
+"wikidata_label": "Kosovo",
+"aliases": [
+"RKS",
+"Republic of Kosovo"
+],
+"demonyms": [
+"Kosovan",
+"Kosovar"
+]
+},
+"Q1029": {
+"label": "Mozambique",
+"wikidata_label": "Mozambique",
+"aliases": [
+"Moçambique",
+"Republic of Mozambique",
+"República de Moçambique",
+"mz"
+],
+"demonyms": [
+"Mozambican"
+]
+},
+"Q1016": {
+"label": "Libya",
+"wikidata_label": "Libya",
+"aliases": [
+"LBA",
+"State of Libya",
+"ly"
+],
+"demonyms": [
+"Libyan"
+]
+},
+"Q813": {
+"label": "Kyrgyzstan",
+"wikidata_label": "Kyrgyzstan",
+"aliases": [
+"Kyrgyz Republic",
+"kg"
+],
+"demonyms": [
+"Kyrgyz",
+"Kyrgyzstani"
+]
+},
+"Q754": {
+"label": "Trinidad and Tobago",
+"wikidata_label": "Trinidad and Tobago",
+"aliases": [
+"Republic of Trinidad and Tobago",
+"Trinidad & Tobago",
+"tt"
+],
+"demonyms": [
+"Trinidadian"
+]
+},
+"Q804": {
+"label": "Panama",
+"wikidata_label": "Panama",
+"aliases": [
+"Republic of Panama",
+"pa"
+],
+"demonyms": [
+"Panamanian"
+]
+},
+"Q986": {
+"label": "Eritrea",
+"wikidata_label": "Eritrea",
+"aliases": [
+"Ertrā",
+"Iritriyā",
+"State of Eritrea",
+"er"
+],
+"demonyms": [
+"Eritrean"
+]
+},
+"Q971": {
+"label": "Republic of the Congo",
+"wikidata_label": "Republic of the Congo",
+"aliases": [
+"Congo (Brazzaville)",
+"Congo Republic",
+"Rep. Congo",
+"Republic of Congo",
+"Republique du Congo",
+"République du Congo",
+"cg"
+],
+"demonyms": [
+"Congolese"
+]
+},
+"Q805": {
+"label": "Yemen",
+"wikidata_label": "Yemen",
+"aliases": [
+"Rep. Yemen",
+"Republic of Yemen",
+"ye"
+],
+"demonyms": [
+"Yemeni"
+]
+},
+"Q924": {
+"label": "Tanzania",
+"wikidata_label": "Tanzania",
+"aliases": [
+"Tanzania, United Republic of",
+"United Republic of Tanganyika and Zanzibar",
+"United Republic of Tanzania",
+"tz",
+"tza"
+],
+"demonyms": [
+"Tanzanian"
+]
+},
+"Q783": {
+"label": "Honduras",
+"wikidata_label": "Honduras",
+"aliases": [
+"HON",
+"Honduran Republic",
+"Republic of Honduras",
+"hn"
+],
+"demonyms": [
+"Honduran"
+]
+},
+"Q423": {
+"label": "North Korea",
+"wikidata_label": "North Korea",
+"aliases": [
+"DPR Korea",
+"DPRK",
+"Democratic People's Republic of Korea",
+"N. Korea",
+"kp"
+],
+"demonyms": [
+"North Korean"
+]
+},
+"Q817": {
+"label": "Kuwait",
+"wikidata_label": "Kuwait",
+"aliases": [
+"State of Kuwait",
+"kw"
+],
+"demonyms": [
+"Kuwaiti"
+]
+},
+"Q1007": {
+"label": "Guinea-Bissau",
+"wikidata_label": "Guinea-Bissau",
+"aliases": [
+"GBS",
+"Republic of Guinea-Bissau",
+"gw"
+],
+"demonyms": [
+"Bissau-Guinean",
+"Guinea-Bissauan"
+]
+},
+"Q1009": {
+"label": "Cameroon",
+"wikidata_label": "Cameroon",
+"aliases": [
+"Republic of Cameroon"
+],
+"demonyms": [
+"Cameroonian"
+]
+},
+"Q1006": {
+"label": "Guinea",
+"wikidata_label": "Guinea",
+"aliases": [
+"GUI",
+"Guinea-Conakry",
+"Republic of Guinea",
+"gn"
+],
+"demonyms": [
+"Guinean"
+]
+},
+"Q1037": {
+"label": "Rwanda",
+"wikidata_label": "Rwanda",
+"aliases": [
+"Republic of Rwanda",
+"The Land of a Thousand Hills"
+],
+"demonyms": [
+"Rwandan",
+"Rwandese"
+]
+},
+"Q1044": {
+"label": "Sierra Leone",
+"wikidata_label": "Sierra Leone",
+"aliases": [
+"Republic of Sierra Leone",
+"SLE",
+"sl"
+],
+"demonyms": [
+"Sierra Leonean"
+]
+},
+"Q1050": {
+"label": "Eswatini",
+"wikidata_label": "Eswatini",
+"aliases": [
+"Kingdom of Swaziland",
+"Umbuso weSwatini",
+"eSwatini",
+"sz"
+],
+"demonyms": [
+"Swazi",
+"Swazis",
+"emaSwati",
+"liSwati"
+]
+},
+"Q235": {
+"label": "Monaco",
+"wikidata_label": "Monaco",
+"aliases": [
+"Fort-Hercule",
+"Mùnegu",
+"Principality and Diocese of Monaco",
+"Principality of Monaco",
+"Principato di Monaco",
+"Principatu de Mu̍negu",
+"Principauté de Monaco",
+"Prinçipatu de Mùnegu",
+"mc"
+],
+"demonyms": [
+"Monacan",
+"Monegasque",
+"Monégasque"
+]
+},
+"Q424": {
+"label": "Cambodia",
+"wikidata_label": "Cambodia",
+"aliases": [
+"Camboya",
+"Campuchia",
+"Kambodzha",
+"Kamboja",
+"Kampuchea",
+"Kingdom of Cambodia",
+"kh"
+],
+"demonyms": [
+"Cambodian"
+]
+},
+"Q26988": {
+"label": "Cook Islands",
+"wikidata_label": "Cook Islands",
+"aliases": [
+"Cook Group",
+"Hervey Islands",
+"ck"
+],
+"demonyms": [
+"Cook Islander"
+]
+},
+"Q32": {
+"label": "Luxembourg",
+"wikidata_label": "Luxembourg",
+"aliases": [
+"Grand Duchy of Luxembourg"
+],
+"demonyms": [
+"Luxembourgian",
+"Luxembourgish"
+]
+},
+"Q242": {
+"label": "Belize",
+"wikidata_label": "Belize",
+"aliases": [
+"bz"
+],
+"demonyms": [
+"Belizean"
+]
+},
+"Q223": {
+"label": "Greenland",
+"wikidata_label": "Greenland",
+"aliases": [
+"Greenlandia",
+"Groenland"
+],
+"demonyms": [
+"Greenlandic"
+]
+},
+"Q233": {
+"label": "Malta",
+"wikidata_label": "Malta",
+"aliases": [
+"Republic of Malta"
+],
+"demonyms": [
+"Maltese"
+]
+},
+"Q750": {
+"label": "Bolivia",
+"wikidata_label": "Bolivia",
+"aliases": [
+"Bolivia (Plurinational State of)",
+"Plurinational State of Bolivia",
+"Republic of Bolivia"
+],
+"demonyms": [
+"Bolivian"
+]
+},
+"Q763": {
+"label": "Saint Kitts and Nevis",
+"wikidata_label": "Saint Kitts and Nevis",
+"aliases": [
+"Federation of Saint Christopher and Nevis",
+"Federation of Saint Kitts and Nevis",
+"Kitts & Nevis",
+"Kitts and Nevis",
+"Saint Christopher and Nevis",
+"St Kitts & Nevis",
+"St Kitts and Nevis",
+"St. Kitts & Nevis",
+"St. Kitts and Nevis"
+],
+"demonyms": [
+"Kittitian",
+"Nevisian"
+]
+},
+"Q819": {
+"label": "Laos",
+"wikidata_label": "Laos",
+"aliases": [
+"Lao PDR",
+"Lao People's Democratic Republic",
+"la"
+],
+"demonyms": [
+"Lao",
+"Laos",
+"Laotian",
+"Laotians"
+]
+},
+"Q774": {
+"label": "Guatemala",
+"wikidata_label": "Guatemala",
+"aliases": [
+"GT",
+"GTM",
+"Republic of Guatemala",
+"gt"
+],
+"demonyms": [
+"Guatemalan"
+]
+},
+"Q786": {
+"label": "Dominican Republic",
+"wikidata_label": "Dominican Republic",
+"aliases": [
+"DomRep",
+"Dominicana",
+"RD",
+"Republica Dominicana",
+"República Dominicana"
+],
+"demonyms": [
+"Dominican"
+]
+},
+"Q710": {
+"label": "Kiribati",
+"wikidata_label": "Kiribati",
+"aliases": [
+"Republic of Kiribati",
+"ki"
+],
+"demonyms": [
+"I-Kiribati"
+]
+},
+"Q712": {
+"label": "Fiji",
+"wikidata_label": "Fiji",
+"aliases": [
+"Fijī",
+"Fijī Gaṇarājya",
+"Matanitu Tugalala o Viti",
+"Republic of Fiji",
+"Republic of the Fiji Islands",
+"Viti",
+"fj"
+],
+"demonyms": [
+"Fijian"
+]
+},
+"Q734": {
+"label": "Guyana",
+"wikidata_label": "Guyana",
+"aliases": [
+"Co-operative Republic of Guyana",
+"Republic of Guyana",
+"gy"
+],
+"demonyms": [
+"Guyanese"
+]
+},
+"Q842": {
+"label": "Oman",
+"wikidata_label": "Oman",
+"aliases": [
+"Sultanate of Oman",
+"Uman",
+"om",
+"omn"
+],
+"demonyms": [
+"Omani"
+]
+},
+"Q837": {
+"label": "Nepal",
+"wikidata_label": "Nepal",
+"aliases": [
+"Bal-bo",
+"Bal-po'i yul",
+"Bal-yul",
+"Balbo",
+"Balpo",
+"Balpo-yul",
+"Federal Democratic Republic of Nepal",
+"Naipala",
+"Naipál",
+"Naipála",
+"Ne-pel",
+"Necbal",
+"Nehpal",
+"Nei-pal",
+"Nekbal",
+"Nekpal",
+"Nepall",
+"Nepaul",
+"Nepál",
+"Nercerri",
+"Ni-po-lo",
+"Ni-po-louo",
+"Niepal",
+"Nipal",
+"Népaal",
+"Népál",
+"Pa-eul-pou",
+"Pa-le-pou",
+"Pa-lo-pou",
+"Pai-pou",
+"Palpa",
+"Palpou",
+"Paï-pou"
+],
+"demonyms": [
+"Nepalese",
+"Nepali"
+]
+},
+"Q878": {
+"label": "United Arab Emirates",
+"wikidata_label": "United Arab Emirates",
+"aliases": [
+"Emirates",
+"U.A.E.",
+"ae",
+"the Emirates",
+"the U.A.E.",
+"the UAE",
+"the United Arab Emirates"
+],
+"demonyms": [
+"Emirati",
+"Emiri",
+"Emirian"
+]
+},
+"Q953": {
+"label": "Zambia",
+"wikidata_label": "Zambia",
+"aliases": [
+"Republic of Zambia",
+"Zed"
+],
+"demonyms": [
+"Zambian",
+"Zambians"
+]
+},
+"Q917": {
+"label": "Bhutan",
+"wikidata_label": "Bhutan",
+"aliases": [
+"BHU",
+"Kingdom of Bhutan"
+],
+"demonyms": [
+"Bhutanese"
+]
+},
+"Q929": {
+"label": "Central African Republic",
+"wikidata_label": "Central African Republic",
+"aliases": [
+"Central Africa",
+"cf"
+],
+"demonyms": [
+"Central African"
+]
+},
+"Q965": {
+"label": "Burkina Faso",
+"wikidata_label": "Burkina Faso",
+"aliases": [
+"Republic of Burkina Faso",
+"Republic of Upper Volta (-1984)",
+"bf"
+],
+"demonyms": [
+"Burkinabe",
+"Burkinabè",
+"Burkinabé"
+]
+},
+"Q962": {
+"label": "Benin",
+"wikidata_label": "Benin",
+"aliases": [
+"Republic of Benin"
+],
+"demonyms": [
+"Beninese"
+]
+},
+"Q954": {
+"label": "Zimbabwe",
+"wikidata_label": "Zimbabwe",
+"aliases": [
+"Republic of Zimbabwe",
+"Rhodesia",
+"Southern Rhodesia",
+"Zimbabwe Rhodesia"
+],
+"demonyms": [
+"Zimbabwean",
+"Zimbabweans"
+]
+},
+"Q967": {
+"label": "Burundi",
+"wikidata_label": "Burundi",
+"aliases": [
+"Gouvernement du Burundi",
+"Republic of Burundi",
+"Republika y'Uburundi",
+"bi"
+],
+"demonyms": [
+"Burundian"
+]
+}
+}
